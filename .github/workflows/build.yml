@@ -12,30 +12,26 @@ jobs:
   
     strategy:
       matrix:
-        go-version: [1.15.x]
+        go-version: [stable]
         os: [ubuntu-latest]
     runs-on: ${{ matrix.os }}
     
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
 
     - name: Setup Go
-      uses: actions/setup-go@v2
+      uses: actions/setup-go@v6
       with:
         go-version: ${{ matrix.go-version }}
 
     - name: Install dependencies
-      run: |
-        go version
-        go get -u golang.org/x/lint/golint
+      run: go mod download
 
     - name: Build
       run: go build -v ./...
 
-    - name: Run vet & lint
-      run: |
-        go vet ./...
-        golint ./...
+    - name: Run vet
+      run: go vet ./...
 
     - name: Run testing
       run: go test -v ./...

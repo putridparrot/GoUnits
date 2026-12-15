@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownGigahertzToHertz(t * testing.T) {
+func TestConvertKnownGigahertzToHertz(t *testing.T) {
     if !cmp.Equal(Gigahertz.ToHertz(0.009), 9000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000000.0, Gigahertz.ToHertz(0.009));
     }
@@ -31,19 +31,19 @@ func TestConvertKnownGigahertzToHertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigahertzToKilohertz(t * testing.T) {
+func TestConvertKnownGigahertzToKilohertz(t *testing.T) {
     if !cmp.Equal(Gigahertz.ToKilohertz(0.009), 9000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000.0, Gigahertz.ToKilohertz(0.009));
     }
-    if !cmp.Equal(Gigahertz.ToKilohertz(1e-5), 10.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 10.0, Gigahertz.ToKilohertz(1e-5));
+    if !cmp.Equal(Gigahertz.ToKilohertz(1.0e-5), 10.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10.0, Gigahertz.ToKilohertz(1.0e-5));
     }
     if !cmp.Equal(Gigahertz.ToKilohertz(0.000065), 65.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 65.0, Gigahertz.ToKilohertz(0.000065));
     }
 }
 
-func TestConvertKnownGigahertzToMegahertz(t * testing.T) {
+func TestConvertKnownGigahertzToMegahertz(t *testing.T) {
     if !cmp.Equal(Gigahertz.ToMegahertz(0.9), 900.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900.0, Gigahertz.ToMegahertz(0.9));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownGigahertzToMegahertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownHertzToKilohertz(t * testing.T) {
+func TestConvertKnownHertzToKilohertz(t *testing.T) {
     if !cmp.Equal(Hertz.ToKilohertz(800.0), 0.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.8, Hertz.ToKilohertz(800.0));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownHertzToKilohertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownHertzToMegahertz(t * testing.T) {
+func TestConvertKnownHertzToMegahertz(t *testing.T) {
     if !cmp.Equal(Hertz.ToMegahertz(900009.0), 0.900009, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.900009, Hertz.ToMegahertz(900009.0));
     }
@@ -79,19 +79,19 @@ func TestConvertKnownHertzToMegahertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownHertzToGigahertz(t * testing.T) {
+func TestConvertKnownHertzToGigahertz(t *testing.T) {
     if !cmp.Equal(Hertz.ToGigahertz(100900900.0), 0.1009009, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1009009, Hertz.ToGigahertz(100900900.0));
     }
-    if !cmp.Equal(Hertz.ToGigahertz(9.0), 9e-9, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 9e-9, Hertz.ToGigahertz(9.0));
+    if !cmp.Equal(Hertz.ToGigahertz(9.0), 9.0e-9, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.0e-9, Hertz.ToGigahertz(9.0));
     }
     if !cmp.Equal(Hertz.ToGigahertz(90909090.0), 0.09090909, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.09090909, Hertz.ToGigahertz(90909090.0));
     }
 }
 
-func TestConvertKnownKilohertzToHertz(t * testing.T) {
+func TestConvertKnownKilohertzToHertz(t *testing.T) {
     if !cmp.Equal(Kilohertz.ToHertz(90.90909), 90909.09, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 90909.09, Kilohertz.ToHertz(90.90909));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownKilohertzToHertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilohertzToMegahertz(t * testing.T) {
+func TestConvertKnownKilohertzToMegahertz(t *testing.T) {
     if !cmp.Equal(Kilohertz.ToMegahertz(909.0), 0.909, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.909, Kilohertz.ToMegahertz(909.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownKilohertzToMegahertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilohertzToGigahertz(t * testing.T) {
+func TestConvertKnownKilohertzToGigahertz(t *testing.T) {
     if !cmp.Equal(Kilohertz.ToGigahertz(987654.0), 0.987654, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.987654, Kilohertz.ToGigahertz(987654.0));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownKilohertzToGigahertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegahertzToHertz(t * testing.T) {
+func TestConvertKnownMegahertzToHertz(t *testing.T) {
     if !cmp.Equal(Megahertz.ToHertz(0.9), 900000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900000.0, Megahertz.ToHertz(0.9));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownMegahertzToHertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegahertzToKilohertz(t * testing.T) {
+func TestConvertKnownMegahertzToKilohertz(t *testing.T) {
     if !cmp.Equal(Megahertz.ToKilohertz(0.87), 870.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 870.0, Megahertz.ToKilohertz(0.87));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownMegahertzToKilohertz(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegahertzToGigahertz(t * testing.T) {
+func TestConvertKnownMegahertzToGigahertz(t *testing.T) {
     if !cmp.Equal(Megahertz.ToGigahertz(798.0), 0.798, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.798, Megahertz.ToGigahertz(798.0));
     }

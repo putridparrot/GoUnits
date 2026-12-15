@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownKilometrePerLitreToUSMilesPerGallon(t * testing.T) {
+func TestConvertKnownKilometrePerLitreToUSMilesPerGallon(t *testing.T) {
     if !cmp.Equal(KilometrePerLitre.ToUSMilesPerGallon(109.0), 256.384, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 256.384, KilometrePerLitre.ToUSMilesPerGallon(109.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownKilometrePerLitreToUSMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometrePerLitreToMilesPerGallon(t * testing.T) {
+func TestConvertKnownKilometrePerLitreToMilesPerGallon(t *testing.T) {
     if !cmp.Equal(KilometrePerLitre.ToMilesPerGallon(5.0), 14.124, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14.124, KilometrePerLitre.ToMilesPerGallon(5.0));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownKilometrePerLitreToMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometrePerLitreToLitresPer100Kilometres(t * testing.T) {
+func TestConvertKnownKilometrePerLitreToLitresPer100Kilometres(t *testing.T) {
     if !cmp.Equal(KilometrePerLitre.ToLitresPer100Kilometres(109.0), 0.917431, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.917431, KilometrePerLitre.ToLitresPer100Kilometres(109.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownKilometrePerLitreToLitresPer100Kilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresPer100KilometresToKilometrePerLitre(t * testing.T) {
+func TestConvertKnownLitresPer100KilometresToKilometrePerLitre(t *testing.T) {
     if !cmp.Equal(LitresPer100Kilometres.ToKilometrePerLitre(0.7), 142.857, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 142.857, LitresPer100Kilometres.ToKilometrePerLitre(0.7));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownLitresPer100KilometresToKilometrePerLitre(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresPer100KilometresToMilesPerGallon(t * testing.T) {
+func TestConvertKnownLitresPer100KilometresToMilesPerGallon(t *testing.T) {
     if !cmp.Equal(LitresPer100Kilometres.ToMilesPerGallon(107.0), 2.64001, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.64001, LitresPer100Kilometres.ToMilesPerGallon(107.0));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownLitresPer100KilometresToMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresPer100KilometresToUSMilesPerGallon(t * testing.T) {
+func TestConvertKnownLitresPer100KilometresToUSMilesPerGallon(t *testing.T) {
     if !cmp.Equal(LitresPer100Kilometres.ToUSMilesPerGallon(12.0), 19.6012, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 19.6012, LitresPer100Kilometres.ToUSMilesPerGallon(12.0));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownLitresPer100KilometresToUSMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerGallonToKilometrePerLitre(t * testing.T) {
+func TestConvertKnownMilesPerGallonToKilometrePerLitre(t *testing.T) {
     if !cmp.Equal(MilesPerGallon.ToKilometrePerLitre(12.0), 4.24807, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.24807, MilesPerGallon.ToKilometrePerLitre(12.0));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownMilesPerGallonToKilometrePerLitre(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerGallonToUSMilesPerGallon(t * testing.T) {
+func TestConvertKnownMilesPerGallonToUSMilesPerGallon(t *testing.T) {
     if !cmp.Equal(MilesPerGallon.ToUSMilesPerGallon(1.4), 1.16574, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.16574, MilesPerGallon.ToUSMilesPerGallon(1.4));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownMilesPerGallonToUSMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerGallonToLitresPer100Kilometres(t * testing.T) {
+func TestConvertKnownMilesPerGallonToLitresPer100Kilometres(t *testing.T) {
     if !cmp.Equal(MilesPerGallon.ToLitresPer100Kilometres(22.3), 12.66731, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.66731, MilesPerGallon.ToLitresPer100Kilometres(22.3));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownMilesPerGallonToLitresPer100Kilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSMilesPerGallonToKilometrePerLitre(t * testing.T) {
+func TestConvertKnownUSMilesPerGallonToKilometrePerLitre(t *testing.T) {
     if !cmp.Equal(USMilesPerGallon.ToKilometrePerLitre(23.0), 9.77831, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.77831, USMilesPerGallon.ToKilometrePerLitre(23.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownUSMilesPerGallonToKilometrePerLitre(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSMilesPerGallonToMilesPerGallon(t * testing.T) {
+func TestConvertKnownUSMilesPerGallonToMilesPerGallon(t *testing.T) {
     if !cmp.Equal(USMilesPerGallon.ToMilesPerGallon(109.0), 130.9036, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 130.9036, USMilesPerGallon.ToMilesPerGallon(109.0));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownUSMilesPerGallonToMilesPerGallon(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSMilesPerGallonToLitresPer100Kilometres(t * testing.T) {
+func TestConvertKnownUSMilesPerGallonToLitresPer100Kilometres(t *testing.T) {
     if !cmp.Equal(USMilesPerGallon.ToLitresPer100Kilometres(111.0), 2.11905, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.11905, USMilesPerGallon.ToLitresPer100Kilometres(111.0));
     }

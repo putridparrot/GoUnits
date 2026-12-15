@@ -19,7 +19,163 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownDaysToMilliseconds(t * testing.T) {
+func TestConvertKnownCenturiesToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Centuries.ToNanoseconds(5.555e-14), 175182.48, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 175182.48, Centuries.ToNanoseconds(5.555e-14));
+    }
+    if !cmp.Equal(Centuries.ToNanoseconds(3.33e-14), 105014.88, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 105014.88, Centuries.ToNanoseconds(3.33e-14));
+    }
+    if !cmp.Equal(Centuries.ToNanoseconds(5.08e-14), 160202.88, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 160202.88, Centuries.ToNanoseconds(5.08e-14));
+    }
+}
+
+func TestConvertKnownCenturiesToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Centuries.ToMicroseconds(6.7e-11), 211291.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 211291.2, Centuries.ToMicroseconds(6.7e-11));
+    }
+    if !cmp.Equal(Centuries.ToMicroseconds(1.7e-10), 536112.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 536112.0, Centuries.ToMicroseconds(1.7e-10));
+    }
+    if !cmp.Equal(Centuries.ToMicroseconds(6.4e-11), 201830.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 201830.4, Centuries.ToMicroseconds(6.4e-11));
+    }
+}
+
+func TestConvertKnownCenturiesToMilliseconds(t *testing.T) {
+    if !cmp.Equal(Centuries.ToMilliseconds(3.66e-8), 115421.76, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115421.76, Centuries.ToMilliseconds(3.66e-8));
+    }
+    if !cmp.Equal(Centuries.ToMilliseconds(1.7e-7), 536112.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 536112.0, Centuries.ToMilliseconds(1.7e-7));
+    }
+    if !cmp.Equal(Centuries.ToMilliseconds(2.5e-7), 788400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788400.0, Centuries.ToMilliseconds(2.5e-7));
+    }
+}
+
+func TestConvertKnownCenturiesToSeconds(t *testing.T) {
+    if !cmp.Equal(Centuries.ToSeconds(0.00017), 536112.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 536112.0, Centuries.ToSeconds(0.00017));
+    }
+    if !cmp.Equal(Centuries.ToSeconds(0.00025), 788400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788400.0, Centuries.ToSeconds(0.00025));
+    }
+    if !cmp.Equal(Centuries.ToSeconds(0.0000713), 224851.68, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 224851.68, Centuries.ToSeconds(0.0000713));
+    }
+}
+
+func TestConvertKnownCenturiesToMinutes(t *testing.T) {
+    if !cmp.Equal(Centuries.ToMinutes(0.017), 893520.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 893520.0, Centuries.ToMinutes(0.017));
+    }
+    if !cmp.Equal(Centuries.ToMinutes(0.00789), 414698.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 414698.4, Centuries.ToMinutes(0.00789));
+    }
+    if !cmp.Equal(Centuries.ToMinutes(0.01234), 648590.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 648590.4, Centuries.ToMinutes(0.01234));
+    }
+}
+
+func TestConvertKnownCenturiesToHours(t *testing.T) {
+    if !cmp.Equal(Centuries.ToHours(0.9876), 865137.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 865137.6, Centuries.ToHours(0.9876));
+    }
+    if !cmp.Equal(Centuries.ToHours(0.25), 219000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 219000.0, Centuries.ToHours(0.25));
+    }
+    if !cmp.Equal(Centuries.ToHours(0.7), 613200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 613200.0, Centuries.ToHours(0.7));
+    }
+}
+
+func TestConvertKnownCenturiesToDays(t *testing.T) {
+    if !cmp.Equal(Centuries.ToDays(9.876), 360474.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 360474.0, Centuries.ToDays(9.876));
+    }
+    if !cmp.Equal(Centuries.ToDays(12.0), 438000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 438000.0, Centuries.ToDays(12.0));
+    }
+    if !cmp.Equal(Centuries.ToDays(9.09), 331785.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 331785.0, Centuries.ToDays(9.09));
+    }
+}
+
+func TestConvertKnownCenturiesToWeeks(t *testing.T) {
+    if !cmp.Equal(Centuries.ToWeeks(6.7), 34935.71428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 34935.71428571, Centuries.ToWeeks(6.7));
+    }
+    if !cmp.Equal(Centuries.ToWeeks(71.3), 371778.5714286, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 371778.5714286, Centuries.ToWeeks(71.3));
+    }
+    if !cmp.Equal(Centuries.ToWeeks(98.76), 514962.8571429, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 514962.8571429, Centuries.ToWeeks(98.76));
+    }
+}
+
+func TestConvertKnownCenturiesToMonths(t *testing.T) {
+    if !cmp.Equal(Centuries.ToMonths(19.99), 23988.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 23988.0, Centuries.ToMonths(19.99));
+    }
+    if !cmp.Equal(Centuries.ToMonths(36.6), 43920.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 43920.0, Centuries.ToMonths(36.6));
+    }
+    if !cmp.Equal(Centuries.ToMonths(7.89), 9468.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9468.0, Centuries.ToMonths(7.89));
+    }
+}
+
+func TestConvertKnownCenturiesToYears(t *testing.T) {
+    if !cmp.Equal(Centuries.ToYears(25.0), 2500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2500.0, Centuries.ToYears(25.0));
+    }
+    if !cmp.Equal(Centuries.ToYears(55.55), 5555.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5555.0, Centuries.ToYears(55.55));
+    }
+    if !cmp.Equal(Centuries.ToYears(36.6), 3660.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3660.0, Centuries.ToYears(36.6));
+    }
+}
+
+func TestConvertKnownCenturiesToDecades(t *testing.T) {
+    if !cmp.Equal(Centuries.ToDecades(6.7), 67.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 67.0, Centuries.ToDecades(6.7));
+    }
+    if !cmp.Equal(Centuries.ToDecades(333.0), 3330.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3330.0, Centuries.ToDecades(333.0));
+    }
+    if !cmp.Equal(Centuries.ToDecades(2.5), 25.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25.0, Centuries.ToDecades(2.5));
+    }
+}
+
+func TestConvertKnownDaysToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Days.ToNanoseconds(6.4e-9), 552960.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 552960.0, Days.ToNanoseconds(6.4e-9));
+    }
+    if !cmp.Equal(Days.ToNanoseconds(4.5e-9), 388800.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 388800.0, Days.ToNanoseconds(4.5e-9));
+    }
+    if !cmp.Equal(Days.ToNanoseconds(4.2195e-9), 364564.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 364564.8, Days.ToNanoseconds(4.2195e-9));
+    }
+}
+
+func TestConvertKnownDaysToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Days.ToMicroseconds(0.000001999), 172713.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 172713.6, Days.ToMicroseconds(0.000001999));
+    }
+    if !cmp.Equal(Days.ToMicroseconds(0.0000015), 129600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 129600.0, Days.ToMicroseconds(0.0000015));
+    }
+    if !cmp.Equal(Days.ToMicroseconds(0.000005555), 479952.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 479952.0, Days.ToMicroseconds(0.000005555));
+    }
+}
+
+func TestConvertKnownDaysToMilliseconds(t *testing.T) {
     if !cmp.Equal(Days.ToMilliseconds(0.0009), 77760.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 77760.0, Days.ToMilliseconds(0.0009));
     }
@@ -31,7 +187,7 @@ func TestConvertKnownDaysToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToSeconds(t * testing.T) {
+func TestConvertKnownDaysToSeconds(t *testing.T) {
     if !cmp.Equal(Days.ToSeconds(1.4), 120960.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 120960.0, Days.ToSeconds(1.4));
     }
@@ -43,7 +199,7 @@ func TestConvertKnownDaysToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToMinutes(t * testing.T) {
+func TestConvertKnownDaysToMinutes(t *testing.T) {
     if !cmp.Equal(Days.ToMinutes(34.0), 48960.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 48960.0, Days.ToMinutes(34.0));
     }
@@ -55,7 +211,7 @@ func TestConvertKnownDaysToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToHours(t * testing.T) {
+func TestConvertKnownDaysToHours(t *testing.T) {
     if !cmp.Equal(Days.ToHours(8.1), 194.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 194.4, Days.ToHours(8.1));
     }
@@ -67,7 +223,7 @@ func TestConvertKnownDaysToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToWeeks(t * testing.T) {
+func TestConvertKnownDaysToWeeks(t *testing.T) {
     if !cmp.Equal(Days.ToWeeks(121.0), 17.2857, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 17.2857, Days.ToWeeks(121.0));
     }
@@ -79,7 +235,7 @@ func TestConvertKnownDaysToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToMonths(t * testing.T) {
+func TestConvertKnownDaysToMonths(t *testing.T) {
     if !cmp.Equal(Days.ToMonths(0.9), 0.029589, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.029589, Days.ToMonths(0.9));
     }
@@ -91,7 +247,7 @@ func TestConvertKnownDaysToMonths(t * testing.T) {
     }
 }
 
-func TestConvertKnownDaysToYears(t * testing.T) {
+func TestConvertKnownDaysToYears(t *testing.T) {
     if !cmp.Equal(Days.ToYears(55.0), 0.150685, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.150685, Days.ToYears(55.0));
     }
@@ -103,7 +259,187 @@ func TestConvertKnownDaysToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToMilliseconds(t * testing.T) {
+func TestConvertKnownDaysToDecades(t *testing.T) {
+    if !cmp.Equal(Days.ToDecades(5555.0), 1.521917808219, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.521917808219, Days.ToDecades(5555.0));
+    }
+    if !cmp.Equal(Days.ToDecades(4500.0), 1.232876712329, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.232876712329, Days.ToDecades(4500.0));
+    }
+    if !cmp.Equal(Days.ToDecades(25000.0), 6.849315068493, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.849315068493, Days.ToDecades(25000.0));
+    }
+}
+
+func TestConvertKnownDaysToCenturies(t *testing.T) {
+    if !cmp.Equal(Days.ToCenturies(78900.0), 2.161643835616, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.161643835616, Days.ToCenturies(78900.0));
+    }
+    if !cmp.Equal(Days.ToCenturies(333000.0), 9.123287671233, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.123287671233, Days.ToCenturies(333000.0));
+    }
+    if !cmp.Equal(Days.ToCenturies(250000.0), 6.849315068493, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.849315068493, Days.ToCenturies(250000.0));
+    }
+}
+
+func TestConvertKnownDecadesToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Decades.ToNanoseconds(6.4e-13), 201830.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 201830.4, Decades.ToNanoseconds(6.4e-13));
+    }
+    if !cmp.Equal(Decades.ToNanoseconds(3.3e-13), 104068.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104068.8, Decades.ToNanoseconds(3.3e-13));
+    }
+    if !cmp.Equal(Decades.ToNanoseconds(2.5e-12), 788400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788400.0, Decades.ToNanoseconds(2.5e-12));
+    }
+}
+
+func TestConvertKnownDecadesToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Decades.ToMicroseconds(7.0e-10), 220752.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 220752.0, Decades.ToMicroseconds(7.0e-10));
+    }
+    if !cmp.Equal(Decades.ToMicroseconds(9.876e-10), 311449.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 311449.536, Decades.ToMicroseconds(9.876e-10));
+    }
+    if !cmp.Equal(Decades.ToMicroseconds(3.66e-10), 115421.76, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115421.76, Decades.ToMicroseconds(3.66e-10));
+    }
+}
+
+func TestConvertKnownDecadesToMilliseconds(t *testing.T) {
+    if !cmp.Equal(Decades.ToMilliseconds(9.876e-7), 311449.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 311449.536, Decades.ToMilliseconds(9.876e-7));
+    }
+    if !cmp.Equal(Decades.ToMilliseconds(9.09e-7), 286662.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 286662.24, Decades.ToMilliseconds(9.09e-7));
+    }
+    if !cmp.Equal(Decades.ToMilliseconds(0.0000012), 378432.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 378432.0, Decades.ToMilliseconds(0.0000012));
+    }
+}
+
+func TestConvertKnownDecadesToSeconds(t *testing.T) {
+    if !cmp.Equal(Decades.ToSeconds(0.000789), 248819.04, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 248819.04, Decades.ToSeconds(0.000789));
+    }
+    if !cmp.Equal(Decades.ToSeconds(0.000366), 115421.76, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115421.76, Decades.ToSeconds(0.000366));
+    }
+    if !cmp.Equal(Decades.ToSeconds(0.0009876), 311449.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 311449.536, Decades.ToSeconds(0.0009876));
+    }
+}
+
+func TestConvertKnownDecadesToMinutes(t *testing.T) {
+    if !cmp.Equal(Decades.ToMinutes(0.1234), 648590.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 648590.4, Decades.ToMinutes(0.1234));
+    }
+    if !cmp.Equal(Decades.ToMinutes(0.08125), 427050.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 427050.0, Decades.ToMinutes(0.08125));
+    }
+    if !cmp.Equal(Decades.ToMinutes(0.064), 336384.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 336384.0, Decades.ToMinutes(0.064));
+    }
+}
+
+func TestConvertKnownDecadesToHours(t *testing.T) {
+    if !cmp.Equal(Decades.ToHours(4.5), 394200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 394200.0, Decades.ToHours(4.5));
+    }
+    if !cmp.Equal(Decades.ToHours(9.876), 865137.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 865137.6, Decades.ToHours(9.876));
+    }
+    if !cmp.Equal(Decades.ToHours(0.7), 61320.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 61320.0, Decades.ToHours(0.7));
+    }
+}
+
+func TestConvertKnownDecadesToDays(t *testing.T) {
+    if !cmp.Equal(Decades.ToDays(5.08), 18542.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 18542.0, Decades.ToDays(5.08));
+    }
+    if !cmp.Equal(Decades.ToDays(19.99), 72963.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 72963.5, Decades.ToDays(19.99));
+    }
+    if !cmp.Equal(Decades.ToDays(0.7), 2555.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2555.0, Decades.ToDays(0.7));
+    }
+}
+
+func TestConvertKnownDecadesToWeeks(t *testing.T) {
+    if !cmp.Equal(Decades.ToWeeks(5.08), 2648.857142857, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2648.857142857, Decades.ToWeeks(5.08));
+    }
+    if !cmp.Equal(Decades.ToWeeks(90.9), 47397.85714286, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 47397.85714286, Decades.ToWeeks(90.9));
+    }
+    if !cmp.Equal(Decades.ToWeeks(6.7), 3493.571428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3493.571428571, Decades.ToWeeks(6.7));
+    }
+}
+
+func TestConvertKnownDecadesToMonths(t *testing.T) {
+    if !cmp.Equal(Decades.ToMonths(123.4), 14808.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 14808.0, Decades.ToMonths(123.4));
+    }
+    if !cmp.Equal(Decades.ToMonths(12.0), 1440.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1440.0, Decades.ToMonths(12.0));
+    }
+    if !cmp.Equal(Decades.ToMonths(19.99), 2398.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2398.8, Decades.ToMonths(19.99));
+    }
+}
+
+func TestConvertKnownDecadesToYears(t *testing.T) {
+    if !cmp.Equal(Decades.ToYears(2.5), 25.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25.0, Decades.ToYears(2.5));
+    }
+    if !cmp.Equal(Decades.ToYears(12.0), 120.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120.0, Decades.ToYears(12.0));
+    }
+    if !cmp.Equal(Decades.ToYears(7.89), 78.9, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 78.9, Decades.ToYears(7.89));
+    }
+}
+
+func TestConvertKnownDecadesToCenturies(t *testing.T) {
+    if !cmp.Equal(Decades.ToCenturies(333.0), 33.3, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 33.3, Decades.ToCenturies(333.0));
+    }
+    if !cmp.Equal(Decades.ToCenturies(12.0), 1.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2, Decades.ToCenturies(12.0));
+    }
+    if !cmp.Equal(Decades.ToCenturies(19.99), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, Decades.ToCenturies(19.99));
+    }
+}
+
+func TestConvertKnownHoursToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Hours.ToNanoseconds(7.13e-8), 256680.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 256680.0, Hours.ToNanoseconds(7.13e-8));
+    }
+    if !cmp.Equal(Hours.ToNanoseconds(9.876e-8), 355536.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 355536.0, Hours.ToNanoseconds(9.876e-8));
+    }
+    if !cmp.Equal(Hours.ToNanoseconds(6.4e-8), 230400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 230400.0, Hours.ToNanoseconds(6.4e-8));
+    }
+}
+
+func TestConvertKnownHoursToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Hours.ToMicroseconds(0.00015), 540000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 540000.0, Hours.ToMicroseconds(0.00015));
+    }
+    if !cmp.Equal(Hours.ToMicroseconds(0.00008125), 292500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 292500.0, Hours.ToMicroseconds(0.00008125));
+    }
+    if !cmp.Equal(Hours.ToMicroseconds(0.0000713), 256680.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 256680.0, Hours.ToMicroseconds(0.0000713));
+    }
+}
+
+func TestConvertKnownHoursToMilliseconds(t *testing.T) {
     if !cmp.Equal(Hours.ToMilliseconds(0.006), 21600.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 21600.0, Hours.ToMilliseconds(0.006));
     }
@@ -115,7 +451,7 @@ func TestConvertKnownHoursToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToSeconds(t * testing.T) {
+func TestConvertKnownHoursToSeconds(t *testing.T) {
     if !cmp.Equal(Hours.ToSeconds(12.0), 43200.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 43200.0, Hours.ToSeconds(12.0));
     }
@@ -127,7 +463,7 @@ func TestConvertKnownHoursToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToMinutes(t * testing.T) {
+func TestConvertKnownHoursToMinutes(t *testing.T) {
     if !cmp.Equal(Hours.ToMinutes(0.3), 18.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 18.0, Hours.ToMinutes(0.3));
     }
@@ -139,7 +475,7 @@ func TestConvertKnownHoursToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToDays(t * testing.T) {
+func TestConvertKnownHoursToDays(t *testing.T) {
     if !cmp.Equal(Hours.ToDays(4.8), 0.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2, Hours.ToDays(4.8));
     }
@@ -151,7 +487,7 @@ func TestConvertKnownHoursToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToWeeks(t * testing.T) {
+func TestConvertKnownHoursToWeeks(t *testing.T) {
     if !cmp.Equal(Hours.ToWeeks(800.0), 4.7619, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.7619, Hours.ToWeeks(800.0));
     }
@@ -163,7 +499,7 @@ func TestConvertKnownHoursToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToMonths(t * testing.T) {
+func TestConvertKnownHoursToMonths(t *testing.T) {
     if !cmp.Equal(Hours.ToMonths(102.0), 0.139726, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.139726, Hours.ToMonths(102.0));
     }
@@ -175,7 +511,7 @@ func TestConvertKnownHoursToMonths(t * testing.T) {
     }
 }
 
-func TestConvertKnownHoursToYears(t * testing.T) {
+func TestConvertKnownHoursToYears(t *testing.T) {
     if !cmp.Equal(Hours.ToYears(9000.0), 1.027397, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.027397, Hours.ToYears(9000.0));
     }
@@ -187,7 +523,187 @@ func TestConvertKnownHoursToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToSeconds(t * testing.T) {
+func TestConvertKnownHoursToDecades(t *testing.T) {
+    if !cmp.Equal(Hours.ToDecades(810000.0), 9.246575342466, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.246575342466, Hours.ToDecades(810000.0));
+    }
+    if !cmp.Equal(Hours.ToDecades(450000.0), 5.13698630137, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.13698630137, Hours.ToDecades(450000.0));
+    }
+    if !cmp.Equal(Hours.ToDecades(640000.0), 7.305936073059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.305936073059, Hours.ToDecades(640000.0));
+    }
+}
+
+func TestConvertKnownHoursToCenturies(t *testing.T) {
+    if !cmp.Equal(Hours.ToCenturies(5.555e+6), 6.341324200913, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.341324200913, Hours.ToCenturies(5.555e+6));
+    }
+    if !cmp.Equal(Hours.ToCenturies(8.1e+6), 9.246575342466, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.246575342466, Hours.ToCenturies(8.1e+6));
+    }
+    if !cmp.Equal(Hours.ToCenturies(1.2e+6), 1.369863013699, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.369863013699, Hours.ToCenturies(1.2e+6));
+    }
+}
+
+func TestConvertKnownMicrosecondsToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToNanoseconds(8.1), 8100.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8100.0, Microseconds.ToNanoseconds(8.1));
+    }
+    if !cmp.Equal(Microseconds.ToNanoseconds(2.5), 2500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2500.0, Microseconds.ToNanoseconds(2.5));
+    }
+    if !cmp.Equal(Microseconds.ToNanoseconds(6.7), 6700.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6700.0, Microseconds.ToNanoseconds(6.7));
+    }
+}
+
+func TestConvertKnownMicrosecondsToMilliseconds(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToMilliseconds(5555.0), 5.555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.555, Microseconds.ToMilliseconds(5555.0));
+    }
+    if !cmp.Equal(Microseconds.ToMilliseconds(3330.0), 3.33, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.33, Microseconds.ToMilliseconds(3330.0));
+    }
+    if !cmp.Equal(Microseconds.ToMilliseconds(9876.0), 9.876, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.876, Microseconds.ToMilliseconds(9876.0));
+    }
+}
+
+func TestConvertKnownMicrosecondsToSeconds(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToSeconds(3.66e+6), 3.66, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.66, Microseconds.ToSeconds(3.66e+6));
+    }
+    if !cmp.Equal(Microseconds.ToSeconds(6.7e+6), 6.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7, Microseconds.ToSeconds(6.7e+6));
+    }
+    if !cmp.Equal(Microseconds.ToSeconds(1.1e+6), 1.1, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.1, Microseconds.ToSeconds(1.1e+6));
+    }
+}
+
+func TestConvertKnownMicrosecondsToMinutes(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToMinutes(1.7e+8), 2.833333333333, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.833333333333, Microseconds.ToMinutes(1.7e+8));
+    }
+    if !cmp.Equal(Microseconds.ToMinutes(1.5e+8), 2.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.5, Microseconds.ToMinutes(1.5e+8));
+    }
+    if !cmp.Equal(Microseconds.ToMinutes(1.1e+8), 1.833333333333, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.833333333333, Microseconds.ToMinutes(1.1e+8));
+    }
+}
+
+func TestConvertKnownMicrosecondsToHours(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToHours(2.5e+10), 6.944444444444, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.944444444444, Microseconds.ToHours(2.5e+10));
+    }
+    if !cmp.Equal(Microseconds.ToHours(6.4e+9), 1.777777777778, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.777777777778, Microseconds.ToHours(6.4e+9));
+    }
+    if !cmp.Equal(Microseconds.ToHours(4.5e+9), 1.25, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.25, Microseconds.ToHours(4.5e+9));
+    }
+}
+
+func TestConvertKnownMicrosecondsToDays(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToDays(1.5e+11), 1.736111111111, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.736111111111, Microseconds.ToDays(1.5e+11));
+    }
+    if !cmp.Equal(Microseconds.ToDays(7.0e+11), 8.101851851852, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.101851851852, Microseconds.ToDays(7.0e+11));
+    }
+    if !cmp.Equal(Microseconds.ToDays(1.234e+11), 1.428240740741, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.428240740741, Microseconds.ToDays(1.234e+11));
+    }
+}
+
+func TestConvertKnownMicrosecondsToWeeks(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToWeeks(1.999e+12), 3.305224867725, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.305224867725, Microseconds.ToWeeks(1.999e+12));
+    }
+    if !cmp.Equal(Microseconds.ToWeeks(8.125e+11), 1.343419312169, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.343419312169, Microseconds.ToWeeks(8.125e+11));
+    }
+    if !cmp.Equal(Microseconds.ToWeeks(7.13e+11), 1.178902116402, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.178902116402, Microseconds.ToWeeks(7.13e+11));
+    }
+}
+
+func TestConvertKnownMicrosecondsToMonths(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToMonths(2.5e+13), 9.512937595129, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.512937595129, Microseconds.ToMonths(2.5e+13));
+    }
+    if !cmp.Equal(Microseconds.ToMonths(5.555e+12), 2.113774733638, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.113774733638, Microseconds.ToMonths(5.555e+12));
+    }
+    if !cmp.Equal(Microseconds.ToMonths(3.66e+12), 1.392694063927, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.392694063927, Microseconds.ToMonths(3.66e+12));
+    }
+}
+
+func TestConvertKnownMicrosecondsToYears(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToYears(3.66e+13), 1.160578386606, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.160578386606, Microseconds.ToYears(3.66e+13));
+    }
+    if !cmp.Equal(Microseconds.ToYears(3.33e+13), 1.055936073059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.055936073059, Microseconds.ToYears(3.33e+13));
+    }
+    if !cmp.Equal(Microseconds.ToYears(4.5e+13), 1.426940639269, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.426940639269, Microseconds.ToYears(4.5e+13));
+    }
+}
+
+func TestConvertKnownMicrosecondsToDecades(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToDecades(9.09e+14), 2.882420091324, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.882420091324, Microseconds.ToDecades(9.09e+14));
+    }
+    if !cmp.Equal(Microseconds.ToDecades(5.555e+14), 1.761478944698, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.761478944698, Microseconds.ToDecades(5.555e+14));
+    }
+    if !cmp.Equal(Microseconds.ToDecades(3.33e+14), 1.055936073059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.055936073059, Microseconds.ToDecades(3.33e+14));
+    }
+}
+
+func TestConvertKnownMicrosecondsToCenturies(t *testing.T) {
+    if !cmp.Equal(Microseconds.ToCenturies(7.0e+15), 2.219685438864, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.219685438864, Microseconds.ToCenturies(7.0e+15));
+    }
+    if !cmp.Equal(Microseconds.ToCenturies(1.234e+16), 3.912988330797, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.912988330797, Microseconds.ToCenturies(1.234e+16));
+    }
+    if !cmp.Equal(Microseconds.ToCenturies(1.5e+16), 4.756468797565, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.756468797565, Microseconds.ToCenturies(1.5e+16));
+    }
+}
+
+func TestConvertKnownMillisecondsToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Milliseconds.ToNanoseconds(0.789), 789000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 789000.0, Milliseconds.ToNanoseconds(0.789));
+    }
+    if !cmp.Equal(Milliseconds.ToNanoseconds(0.45), 450000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 450000.0, Milliseconds.ToNanoseconds(0.45));
+    }
+    if !cmp.Equal(Milliseconds.ToNanoseconds(0.67), 670000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 670000.0, Milliseconds.ToNanoseconds(0.67));
+    }
+}
+
+func TestConvertKnownMillisecondsToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Milliseconds.ToMicroseconds(4.5), 4500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4500.0, Milliseconds.ToMicroseconds(4.5));
+    }
+    if !cmp.Equal(Milliseconds.ToMicroseconds(25.0), 25000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25000.0, Milliseconds.ToMicroseconds(25.0));
+    }
+    if !cmp.Equal(Milliseconds.ToMicroseconds(812.5), 812500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 812500.0, Milliseconds.ToMicroseconds(812.5));
+    }
+}
+
+func TestConvertKnownMillisecondsToSeconds(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToSeconds(8.0), 0.008, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.008, Milliseconds.ToSeconds(8.0));
     }
@@ -199,7 +715,7 @@ func TestConvertKnownMillisecondsToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToMinutes(t * testing.T) {
+func TestConvertKnownMillisecondsToMinutes(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToMinutes(900.0), 0.015, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.015, Milliseconds.ToMinutes(900.0));
     }
@@ -211,7 +727,7 @@ func TestConvertKnownMillisecondsToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToHours(t * testing.T) {
+func TestConvertKnownMillisecondsToHours(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToHours(1234567.0), 0.3429352778, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3429352778, Milliseconds.ToHours(1234567.0));
     }
@@ -223,7 +739,7 @@ func TestConvertKnownMillisecondsToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToDays(t * testing.T) {
+func TestConvertKnownMillisecondsToDays(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToDays(9000000.0), 0.1041666667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1041666667, Milliseconds.ToDays(9000000.0));
     }
@@ -235,7 +751,7 @@ func TestConvertKnownMillisecondsToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToWeeks(t * testing.T) {
+func TestConvertKnownMillisecondsToWeeks(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToWeeks(89008900.0), 0.14717080026, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.14717080026, Milliseconds.ToWeeks(89008900.0));
     }
@@ -247,31 +763,79 @@ func TestConvertKnownMillisecondsToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillisecondsToMonths(t * testing.T) {
-    if !cmp.Equal(Milliseconds.ToMonths(100200300400.0), 38.102653412154631, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 38.102653412154631, Milliseconds.ToMonths(100200300400.0));
-    }
+func TestConvertKnownMillisecondsToMonths(t *testing.T) {
     if !cmp.Equal(Milliseconds.ToMonths(90001000.0), 0.034246918329, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.034246918329, Milliseconds.ToMonths(90001000.0));
     }
     if !cmp.Equal(Milliseconds.ToMonths(8888888888.0), 3.382374104552, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.382374104552, Milliseconds.ToMonths(8888888888.0));
     }
-}
-
-func TestConvertKnownMillisecondsToYears(t * testing.T) {
-    if !cmp.Equal(Milliseconds.ToYears(8888888888.0), 0.28167767558793383, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.28167767558793383, Milliseconds.ToYears(8888888888.0));
-    }
-    if !cmp.Equal(Milliseconds.ToYears(123456789123.0), 3.9121899074093087, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 3.9121899074093087, Milliseconds.ToYears(123456789123.0));
-    }
-    if !cmp.Equal(Milliseconds.ToYears(900080007000.0), 28.522399977032002, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 28.522399977032002, Milliseconds.ToYears(900080007000.0));
+    if !cmp.Equal(Milliseconds.ToMonths(5.555e+9), 2.113774733638, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.113774733638, Milliseconds.ToMonths(5.555e+9));
     }
 }
 
-func TestConvertKnownMinutesToMilliseconds(t * testing.T) {
+func TestConvertKnownMillisecondsToYears(t *testing.T) {
+    if !cmp.Equal(Milliseconds.ToYears(1.1e+11), 3.488077118214, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.488077118214, Milliseconds.ToYears(1.1e+11));
+    }
+    if !cmp.Equal(Milliseconds.ToYears(3.66e+10), 1.160578386606, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.160578386606, Milliseconds.ToYears(3.66e+10));
+    }
+    if !cmp.Equal(Milliseconds.ToYears(2.5e+11), 7.927447995941, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.927447995941, Milliseconds.ToYears(2.5e+11));
+    }
+}
+
+func TestConvertKnownMillisecondsToDecades(t *testing.T) {
+    if !cmp.Equal(Milliseconds.ToDecades(2.5e+12), 7.927447995941, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.927447995941, Milliseconds.ToDecades(2.5e+12));
+    }
+    if !cmp.Equal(Milliseconds.ToDecades(7.89e+11), 2.501902587519, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.501902587519, Milliseconds.ToDecades(7.89e+11));
+    }
+    if !cmp.Equal(Milliseconds.ToDecades(1.2e+12), 3.805175038052, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.805175038052, Milliseconds.ToDecades(1.2e+12));
+    }
+}
+
+func TestConvertKnownMillisecondsToCenturies(t *testing.T) {
+    if !cmp.Equal(Milliseconds.ToCenturies(1.999e+13), 6.338787417555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.338787417555, Milliseconds.ToCenturies(1.999e+13));
+    }
+    if !cmp.Equal(Milliseconds.ToCenturies(1.2e+13), 3.805175038052, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.805175038052, Milliseconds.ToCenturies(1.2e+13));
+    }
+    if !cmp.Equal(Milliseconds.ToCenturies(9.09e+12), 2.882420091324, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.882420091324, Milliseconds.ToCenturies(9.09e+12));
+    }
+}
+
+func TestConvertKnownMinutesToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Minutes.ToNanoseconds(0.0000064), 384000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 384000.0, Minutes.ToNanoseconds(0.0000064));
+    }
+    if !cmp.Equal(Minutes.ToNanoseconds(0.0000025), 150000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 150000.0, Minutes.ToNanoseconds(0.0000025));
+    }
+    if !cmp.Equal(Minutes.ToNanoseconds(0.000009876), 592560.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 592560.0, Minutes.ToNanoseconds(0.000009876));
+    }
+}
+
+func TestConvertKnownMinutesToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Minutes.ToMicroseconds(0.00333), 199800.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 199800.0, Minutes.ToMicroseconds(0.00333));
+    }
+    if !cmp.Equal(Minutes.ToMicroseconds(0.00789), 473400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 473400.0, Minutes.ToMicroseconds(0.00789));
+    }
+    if !cmp.Equal(Minutes.ToMicroseconds(0.008125), 487500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 487500.0, Minutes.ToMicroseconds(0.008125));
+    }
+}
+
+func TestConvertKnownMinutesToMilliseconds(t *testing.T) {
     if !cmp.Equal(Minutes.ToMilliseconds(0.007), 420.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 420.0, Minutes.ToMilliseconds(0.007));
     }
@@ -283,7 +847,7 @@ func TestConvertKnownMinutesToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToSeconds(t * testing.T) {
+func TestConvertKnownMinutesToSeconds(t *testing.T) {
     if !cmp.Equal(Minutes.ToSeconds(90.0), 5400.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5400.0, Minutes.ToSeconds(90.0));
     }
@@ -295,7 +859,7 @@ func TestConvertKnownMinutesToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToHours(t * testing.T) {
+func TestConvertKnownMinutesToHours(t *testing.T) {
     if !cmp.Equal(Minutes.ToHours(123.0), 2.05, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.05, Minutes.ToHours(123.0));
     }
@@ -307,7 +871,7 @@ func TestConvertKnownMinutesToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToDays(t * testing.T) {
+func TestConvertKnownMinutesToDays(t *testing.T) {
     if !cmp.Equal(Minutes.ToDays(800.0), 0.555556, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.555556, Minutes.ToDays(800.0));
     }
@@ -319,7 +883,7 @@ func TestConvertKnownMinutesToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToWeeks(t * testing.T) {
+func TestConvertKnownMinutesToWeeks(t *testing.T) {
     if !cmp.Equal(Minutes.ToWeeks(1900.0), 0.1884921, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1884921, Minutes.ToWeeks(1900.0));
     }
@@ -331,7 +895,7 @@ func TestConvertKnownMinutesToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToMonths(t * testing.T) {
+func TestConvertKnownMinutesToMonths(t *testing.T) {
     if !cmp.Equal(Minutes.ToMonths(1234.0), 0.02817349, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.02817349, Minutes.ToMonths(1234.0));
     }
@@ -343,7 +907,7 @@ func TestConvertKnownMinutesToMonths(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinutesToYears(t * testing.T) {
+func TestConvertKnownMinutesToYears(t *testing.T) {
     if !cmp.Equal(Minutes.ToYears(900800.0), 1.71385084, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.71385084, Minutes.ToYears(900800.0));
     }
@@ -355,19 +919,67 @@ func TestConvertKnownMinutesToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownMonthsToMilliseconds(t * testing.T) {
-    if !cmp.Equal(Months.ToMilliseconds(0.00034), 894113.64, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 894113.64, Months.ToMilliseconds(0.00034));
+func TestConvertKnownMinutesToDecades(t *testing.T) {
+    if !cmp.Equal(Minutes.ToDecades(1.234e+7), 2.347792998478, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.347792998478, Minutes.ToDecades(1.234e+7));
     }
-    if !cmp.Equal(Months.ToMilliseconds(0.001), 2629746.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 2629746.0, Months.ToMilliseconds(0.001));
+    if !cmp.Equal(Minutes.ToDecades(1.7e+7), 3.234398782344, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.234398782344, Minutes.ToDecades(1.7e+7));
     }
-    if !cmp.Equal(Months.ToMilliseconds(0.006), 15778476.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 15778476.0, Months.ToMilliseconds(0.006));
+    if !cmp.Equal(Minutes.ToDecades(5.08e+7), 9.665144596651, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.665144596651, Minutes.ToDecades(5.08e+7));
     }
 }
 
-func TestConvertKnownMonthsToSeconds(t * testing.T) {
+func TestConvertKnownMinutesToCenturies(t *testing.T) {
+    if !cmp.Equal(Minutes.ToCenturies(1.7e+8), 3.234398782344, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.234398782344, Minutes.ToCenturies(1.7e+8));
+    }
+    if !cmp.Equal(Minutes.ToCenturies(3.66e+8), 6.963470319635, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.963470319635, Minutes.ToCenturies(3.66e+8));
+    }
+    if !cmp.Equal(Minutes.ToCenturies(7.89e+7), 1.501141552511, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.501141552511, Minutes.ToCenturies(7.89e+7));
+    }
+}
+
+func TestConvertKnownMonthsToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Months.ToNanoseconds(6.4e-11), 168192.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 168192.0, Months.ToNanoseconds(6.4e-11));
+    }
+    if !cmp.Equal(Months.ToNanoseconds(9.09e-11), 238885.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 238885.2, Months.ToNanoseconds(9.09e-11));
+    }
+    if !cmp.Equal(Months.ToNanoseconds(4.2195e-11), 110888.46, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 110888.46, Months.ToNanoseconds(4.2195e-11));
+    }
+}
+
+func TestConvertKnownMonthsToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Months.ToMicroseconds(1.234e-7), 324295.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 324295.2, Months.ToMicroseconds(1.234e-7));
+    }
+    if !cmp.Equal(Months.ToMicroseconds(7.89e-8), 207349.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 207349.2, Months.ToMicroseconds(7.89e-8));
+    }
+    if !cmp.Equal(Months.ToMicroseconds(6.4e-8), 168192.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 168192.0, Months.ToMicroseconds(6.4e-8));
+    }
+}
+
+func TestConvertKnownMonthsToMilliseconds(t *testing.T) {
+    if !cmp.Equal(Months.ToMilliseconds(0.0000713), 187376.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 187376.4, Months.ToMilliseconds(0.0000713));
+    }
+    if !cmp.Equal(Months.ToMilliseconds(0.00017), 446760.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 446760.0, Months.ToMilliseconds(0.00017));
+    }
+    if !cmp.Equal(Months.ToMilliseconds(0.00025), 657000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 657000.0, Months.ToMilliseconds(0.00025));
+    }
+}
+
+func TestConvertKnownMonthsToSeconds(t *testing.T) {
     if !cmp.Equal(Months.ToSeconds(0.03), 78840.00, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 78840.00, Months.ToSeconds(0.03));
     }
@@ -379,19 +991,19 @@ func TestConvertKnownMonthsToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownMonthsToMinutes(t * testing.T) {
+func TestConvertKnownMonthsToMinutes(t *testing.T) {
     if !cmp.Equal(Months.ToMinutes(0.7), 30660.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30660.0, Months.ToMinutes(0.7));
-    }
-    if !cmp.Equal(Months.ToMinutes(1.4), 61319.99, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 61319.99, Months.ToMinutes(1.4));
     }
     if !cmp.Equal(Months.ToMinutes(5.0), 219000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 219000.0, Months.ToMinutes(5.0));
     }
+    if !cmp.Equal(Months.ToMinutes(9.876), 432568.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 432568.8, Months.ToMinutes(9.876));
+    }
 }
 
-func TestConvertKnownMonthsToHours(t * testing.T) {
+func TestConvertKnownMonthsToHours(t *testing.T) {
     if !cmp.Equal(Months.ToHours(4.0), 2920.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2920.0, Months.ToHours(4.0));
     }
@@ -403,7 +1015,7 @@ func TestConvertKnownMonthsToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownMonthsToDays(t * testing.T) {
+func TestConvertKnownMonthsToDays(t *testing.T) {
     if !cmp.Equal(Months.ToDays(4.5), 136.875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 136.875, Months.ToDays(4.5));
     }
@@ -415,7 +1027,7 @@ func TestConvertKnownMonthsToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownMonthsToWeeks(t * testing.T) {
+func TestConvertKnownMonthsToWeeks(t *testing.T) {
     if !cmp.Equal(Months.ToWeeks(0.5), 2.17262, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.17262, Months.ToWeeks(0.5));
     }
@@ -427,7 +1039,7 @@ func TestConvertKnownMonthsToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownMonthsToYears(t * testing.T) {
+func TestConvertKnownMonthsToYears(t *testing.T) {
     if !cmp.Equal(Months.ToYears(12.6), 1.050001, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.050001, Months.ToYears(12.6));
     }
@@ -439,7 +1051,31 @@ func TestConvertKnownMonthsToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownNanosecondsToMicroseconds(t * testing.T) {
+func TestConvertKnownMonthsToDecades(t *testing.T) {
+    if !cmp.Equal(Months.ToDecades(199.9), 1.665833333333, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.665833333333, Months.ToDecades(199.9));
+    }
+    if !cmp.Equal(Months.ToDecades(1100.0), 9.166666666667, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.166666666667, Months.ToDecades(1100.0));
+    }
+    if !cmp.Equal(Months.ToDecades(713.0), 5.941666666667, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.941666666667, Months.ToDecades(713.0));
+    }
+}
+
+func TestConvertKnownMonthsToCenturies(t *testing.T) {
+    if !cmp.Equal(Months.ToCenturies(2500.0), 2.083333333333, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.083333333333, Months.ToCenturies(2500.0));
+    }
+    if !cmp.Equal(Months.ToCenturies(1200.0), 1.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.0, Months.ToCenturies(1200.0));
+    }
+    if !cmp.Equal(Months.ToCenturies(3660.0), 3.05, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.05, Months.ToCenturies(3660.0));
+    }
+}
+
+func TestConvertKnownNanosecondsToMicroseconds(t *testing.T) {
     if !cmp.Equal(Nanoseconds.ToMicroseconds(1234.0), 1.234, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.234, Nanoseconds.ToMicroseconds(1234.0));
     }
@@ -451,7 +1087,7 @@ func TestConvertKnownNanosecondsToMicroseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownNanosecondsToMilliseconds(t * testing.T) {
+func TestConvertKnownNanosecondsToMilliseconds(t *testing.T) {
     if !cmp.Equal(Nanoseconds.ToMilliseconds(70000.0), 0.07, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.07, Nanoseconds.ToMilliseconds(70000.0));
     }
@@ -463,7 +1099,7 @@ func TestConvertKnownNanosecondsToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownNanosecondsToSeconds(t * testing.T) {
+func TestConvertKnownNanosecondsToSeconds(t *testing.T) {
     if !cmp.Equal(Nanoseconds.ToSeconds(900000000.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, Nanoseconds.ToSeconds(900000000.0));
     }
@@ -475,7 +1111,7 @@ func TestConvertKnownNanosecondsToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownNanosecondsToMinutes(t * testing.T) {
+func TestConvertKnownNanosecondsToMinutes(t *testing.T) {
     if !cmp.Equal(Nanoseconds.ToMinutes(1234567890.0), 0.0205761315, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0205761315, Nanoseconds.ToMinutes(1234567890.0));
     }
@@ -487,7 +1123,7 @@ func TestConvertKnownNanosecondsToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownNanosecondsToHours(t * testing.T) {
+func TestConvertKnownNanosecondsToHours(t *testing.T) {
     if !cmp.Equal(Nanoseconds.ToHours(1234567890123.0), 0.3429355250341667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3429355250341667, Nanoseconds.ToHours(1234567890123.0));
     }
@@ -499,7 +1135,103 @@ func TestConvertKnownNanosecondsToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToMilliseconds(t * testing.T) {
+func TestConvertKnownNanosecondsToDays(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToDays(1.234e+14), 1.428240740741, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.428240740741, Nanoseconds.ToDays(1.234e+14));
+    }
+    if !cmp.Equal(Nanoseconds.ToDays(3.66e+14), 4.236111111111, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.236111111111, Nanoseconds.ToDays(3.66e+14));
+    }
+    if !cmp.Equal(Nanoseconds.ToDays(5.08e+14), 5.87962962963, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.87962962963, Nanoseconds.ToDays(5.08e+14));
+    }
+}
+
+func TestConvertKnownNanosecondsToWeeks(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToWeeks(4.5e+15), 7.440476190476, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.440476190476, Nanoseconds.ToWeeks(4.5e+15));
+    }
+    if !cmp.Equal(Nanoseconds.ToWeeks(2.5e+15), 4.133597883598, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.133597883598, Nanoseconds.ToWeeks(2.5e+15));
+    }
+    if !cmp.Equal(Nanoseconds.ToWeeks(9.09e+14), 1.502976190476, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.502976190476, Nanoseconds.ToWeeks(9.09e+14));
+    }
+}
+
+func TestConvertKnownNanosecondsToMonths(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToMonths(3.66e+15), 1.392694063927, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.392694063927, Nanoseconds.ToMonths(3.66e+15));
+    }
+    if !cmp.Equal(Nanoseconds.ToMonths(2.5e+16), 9.512937595129, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.512937595129, Nanoseconds.ToMonths(2.5e+16));
+    }
+    if !cmp.Equal(Nanoseconds.ToMonths(9.876e+15), 3.75799086758, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.75799086758, Nanoseconds.ToMonths(9.876e+15));
+    }
+}
+
+func TestConvertKnownNanosecondsToYears(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToYears(1.7e+17), 5.39066463724, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.39066463724, Nanoseconds.ToYears(1.7e+17));
+    }
+    if !cmp.Equal(Nanoseconds.ToYears(5.555e+16), 1.761478944698, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.761478944698, Nanoseconds.ToYears(5.555e+16));
+    }
+    if !cmp.Equal(Nanoseconds.ToYears(9.876e+16), 3.131659056317, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.131659056317, Nanoseconds.ToYears(9.876e+16));
+    }
+}
+
+func TestConvertKnownNanosecondsToDecades(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToDecades(1.7e+18), 5.39066463724, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.39066463724, Nanoseconds.ToDecades(1.7e+18));
+    }
+    if !cmp.Equal(Nanoseconds.ToDecades(5.555e+17), 1.761478944698, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.761478944698, Nanoseconds.ToDecades(5.555e+17));
+    }
+    if !cmp.Equal(Nanoseconds.ToDecades(421950000000000000.0), 1.337994672755, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.337994672755, Nanoseconds.ToDecades(421950000000000000.0));
+    }
+}
+
+func TestConvertKnownNanosecondsToCenturies(t *testing.T) {
+    if !cmp.Equal(Nanoseconds.ToCenturies(3.33e+18), 1.055936073059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.055936073059, Nanoseconds.ToCenturies(3.33e+18));
+    }
+    if !cmp.Equal(Nanoseconds.ToCenturies(4.5e+18), 1.426940639269, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.426940639269, Nanoseconds.ToCenturies(4.5e+18));
+    }
+    if !cmp.Equal(Nanoseconds.ToCenturies(3.3e+18), 1.046423135464, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.046423135464, Nanoseconds.ToCenturies(3.3e+18));
+    }
+}
+
+func TestConvertKnownSecondsToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Seconds.ToNanoseconds(0.0009876), 987600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987600.0, Seconds.ToNanoseconds(0.0009876));
+    }
+    if !cmp.Equal(Seconds.ToNanoseconds(0.000366), 366000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 366000.0, Seconds.ToNanoseconds(0.000366));
+    }
+    if !cmp.Equal(Seconds.ToNanoseconds(0.0001999), 199900.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 199900.0, Seconds.ToNanoseconds(0.0001999));
+    }
+}
+
+func TestConvertKnownSecondsToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Seconds.ToMicroseconds(0.45), 450000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 450000.0, Seconds.ToMicroseconds(0.45));
+    }
+    if !cmp.Equal(Seconds.ToMicroseconds(0.67), 670000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 670000.0, Seconds.ToMicroseconds(0.67));
+    }
+    if !cmp.Equal(Seconds.ToMicroseconds(0.333), 333000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 333000.0, Seconds.ToMicroseconds(0.333));
+    }
+}
+
+func TestConvertKnownSecondsToMilliseconds(t *testing.T) {
     if !cmp.Equal(Seconds.ToMilliseconds(9.0), 9000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000.0, Seconds.ToMilliseconds(9.0));
     }
@@ -511,7 +1243,7 @@ func TestConvertKnownSecondsToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToMinutes(t * testing.T) {
+func TestConvertKnownSecondsToMinutes(t *testing.T) {
     if !cmp.Equal(Seconds.ToMinutes(100.0), 1.66667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.66667, Seconds.ToMinutes(100.0));
     }
@@ -523,7 +1255,7 @@ func TestConvertKnownSecondsToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToHours(t * testing.T) {
+func TestConvertKnownSecondsToHours(t *testing.T) {
     if !cmp.Equal(Seconds.ToHours(2300.0), 0.6388889, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.6388889, Seconds.ToHours(2300.0));
     }
@@ -535,7 +1267,7 @@ func TestConvertKnownSecondsToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToDays(t * testing.T) {
+func TestConvertKnownSecondsToDays(t *testing.T) {
     if !cmp.Equal(Seconds.ToDays(36000.0), 0.41666667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.41666667, Seconds.ToDays(36000.0));
     }
@@ -547,7 +1279,7 @@ func TestConvertKnownSecondsToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToWeeks(t * testing.T) {
+func TestConvertKnownSecondsToWeeks(t *testing.T) {
     if !cmp.Equal(Seconds.ToWeeks(190000.0), 0.314153439, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.314153439, Seconds.ToWeeks(190000.0));
     }
@@ -559,7 +1291,7 @@ func TestConvertKnownSecondsToWeeks(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToMonths(t * testing.T) {
+func TestConvertKnownSecondsToMonths(t *testing.T) {
     if !cmp.Equal(Seconds.ToMonths(1000000.0), 0.380517087, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.380517087, Seconds.ToMonths(1000000.0));
     }
@@ -571,7 +1303,7 @@ func TestConvertKnownSecondsToMonths(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsToYears(t * testing.T) {
+func TestConvertKnownSecondsToYears(t *testing.T) {
     if !cmp.Equal(Seconds.ToYears(123456789.0), 3.91478909817, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.91478909817, Seconds.ToYears(123456789.0));
     }
@@ -583,7 +1315,55 @@ func TestConvertKnownSecondsToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToMilliseconds(t * testing.T) {
+func TestConvertKnownSecondsToDecades(t *testing.T) {
+    if !cmp.Equal(Seconds.ToDecades(1.999e+9), 6.338787417555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.338787417555, Seconds.ToDecades(1.999e+9));
+    }
+    if !cmp.Equal(Seconds.ToDecades(4.5e+8), 1.426940639269, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.426940639269, Seconds.ToDecades(4.5e+8));
+    }
+    if !cmp.Equal(Seconds.ToDecades(1.234e+9), 3.912988330797, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.912988330797, Seconds.ToDecades(1.234e+9));
+    }
+}
+
+func TestConvertKnownSecondsToCenturies(t *testing.T) {
+    if !cmp.Equal(Seconds.ToCenturies(3.33e+9), 1.055936073059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.055936073059, Seconds.ToCenturies(3.33e+9));
+    }
+    if !cmp.Equal(Seconds.ToCenturies(1.7e+10), 5.39066463724, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.39066463724, Seconds.ToCenturies(1.7e+10));
+    }
+    if !cmp.Equal(Seconds.ToCenturies(7.89e+9), 2.501902587519, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.501902587519, Seconds.ToCenturies(7.89e+9));
+    }
+}
+
+func TestConvertKnownWeeksToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Weeks.ToNanoseconds(6.4e-10), 387072.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 387072.0, Weeks.ToNanoseconds(6.4e-10));
+    }
+    if !cmp.Equal(Weeks.ToNanoseconds(8.1e-10), 489888.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 489888.0, Weeks.ToNanoseconds(8.1e-10));
+    }
+    if !cmp.Equal(Weeks.ToNanoseconds(1.2e-9), 725760.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 725760.0, Weeks.ToNanoseconds(1.2e-9));
+    }
+}
+
+func TestConvertKnownWeeksToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Weeks.ToMicroseconds(1.7e-7), 102816.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 102816.0, Weeks.ToMicroseconds(1.7e-7));
+    }
+    if !cmp.Equal(Weeks.ToMicroseconds(5.08e-7), 307238.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 307238.4, Weeks.ToMicroseconds(5.08e-7));
+    }
+    if !cmp.Equal(Weeks.ToMicroseconds(1.999e-7), 120899.52, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120899.52, Weeks.ToMicroseconds(1.999e-7));
+    }
+}
+
+func TestConvertKnownWeeksToMilliseconds(t *testing.T) {
     if !cmp.Equal(Weeks.ToMilliseconds(0.001), 604800.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 604800.0, Weeks.ToMilliseconds(0.001));
     }
@@ -595,7 +1375,7 @@ func TestConvertKnownWeeksToMilliseconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToSeconds(t * testing.T) {
+func TestConvertKnownWeeksToSeconds(t *testing.T) {
     if !cmp.Equal(Weeks.ToSeconds(0.1), 60480.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 60480.0, Weeks.ToSeconds(0.1));
     }
@@ -607,7 +1387,7 @@ func TestConvertKnownWeeksToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToMinutes(t * testing.T) {
+func TestConvertKnownWeeksToMinutes(t *testing.T) {
     if !cmp.Equal(Weeks.ToMinutes(2.0), 20160.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 20160.0, Weeks.ToMinutes(2.0));
     }
@@ -619,7 +1399,7 @@ func TestConvertKnownWeeksToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToHours(t * testing.T) {
+func TestConvertKnownWeeksToHours(t *testing.T) {
     if !cmp.Equal(Weeks.ToHours(0.02), 3.36, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.36, Weeks.ToHours(0.02));
     }
@@ -631,7 +1411,7 @@ func TestConvertKnownWeeksToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToDays(t * testing.T) {
+func TestConvertKnownWeeksToDays(t *testing.T) {
     if !cmp.Equal(Weeks.ToDays(9.2), 64.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 64.4, Weeks.ToDays(9.2));
     }
@@ -643,7 +1423,7 @@ func TestConvertKnownWeeksToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToMonths(t * testing.T) {
+func TestConvertKnownWeeksToMonths(t *testing.T) {
     if !cmp.Equal(Weeks.ToMonths(4.0), 0.920547, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.920547, Weeks.ToMonths(4.0));
     }
@@ -655,7 +1435,7 @@ func TestConvertKnownWeeksToMonths(t * testing.T) {
     }
 }
 
-func TestConvertKnownWeeksToYears(t * testing.T) {
+func TestConvertKnownWeeksToYears(t *testing.T) {
     if !cmp.Equal(Weeks.ToYears(3.0), 0.0575342, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0575342, Weeks.ToYears(3.0));
     }
@@ -667,19 +1447,67 @@ func TestConvertKnownWeeksToYears(t * testing.T) {
     }
 }
 
-func TestConvertKnownYearsToMilliseconds(t * testing.T) {
-    if !cmp.Equal(Years.ToMilliseconds(0.001), 31556952.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 31556952.0, Years.ToMilliseconds(0.001));
+func TestConvertKnownWeeksToDecades(t *testing.T) {
+    if !cmp.Equal(Weeks.ToDecades(1700.0), 3.260273972603, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.260273972603, Weeks.ToDecades(1700.0));
     }
-    if !cmp.Equal(Years.ToMilliseconds(0.0009), 28401256.8, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 28401256.8, Years.ToMilliseconds(0.0009));
+    if !cmp.Equal(Weeks.ToDecades(1234.0), 2.366575342466, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.366575342466, Weeks.ToDecades(1234.0));
     }
-    if !cmp.Equal(Years.ToMilliseconds(0.00034), 10729363.680000002, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 10729363.680000002, Years.ToMilliseconds(0.00034));
+    if !cmp.Equal(Weeks.ToDecades(4219.5), 8.092191780822, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.092191780822, Weeks.ToDecades(4219.5));
     }
 }
 
-func TestConvertKnownYearsToSeconds(t * testing.T) {
+func TestConvertKnownWeeksToCenturies(t *testing.T) {
+    if !cmp.Equal(Weeks.ToCenturies(15000.0), 2.876712328767, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.876712328767, Weeks.ToCenturies(15000.0));
+    }
+    if !cmp.Equal(Weeks.ToCenturies(36600.0), 7.019178082192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.019178082192, Weeks.ToCenturies(36600.0));
+    }
+    if !cmp.Equal(Weeks.ToCenturies(25000.0), 4.794520547945, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.794520547945, Weeks.ToCenturies(25000.0));
+    }
+}
+
+func TestConvertKnownYearsToNanoseconds(t *testing.T) {
+    if !cmp.Equal(Years.ToNanoseconds(3.3e-12), 104068.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104068.8, Years.ToNanoseconds(3.3e-12));
+    }
+    if !cmp.Equal(Years.ToNanoseconds(4.2195e-12), 133066.152, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 133066.152, Years.ToNanoseconds(4.2195e-12));
+    }
+    if !cmp.Equal(Years.ToNanoseconds(2.5e-11), 788400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788400.0, Years.ToNanoseconds(2.5e-11));
+    }
+}
+
+func TestConvertKnownYearsToMicroseconds(t *testing.T) {
+    if !cmp.Equal(Years.ToMicroseconds(3.3e-9), 104068.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104068.8, Years.ToMicroseconds(3.3e-9));
+    }
+    if !cmp.Equal(Years.ToMicroseconds(5.555e-9), 175182.48, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 175182.48, Years.ToMicroseconds(5.555e-9));
+    }
+    if !cmp.Equal(Years.ToMicroseconds(9.09e-9), 286662.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 286662.24, Years.ToMicroseconds(9.09e-9));
+    }
+}
+
+func TestConvertKnownYearsToMilliseconds(t *testing.T) {
+    if !cmp.Equal(Years.ToMilliseconds(0.00001234), 389154.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 389154.24, Years.ToMilliseconds(0.00001234));
+    }
+    if !cmp.Equal(Years.ToMilliseconds(0.0000033), 104068.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104068.8, Years.ToMilliseconds(0.0000033));
+    }
+    if !cmp.Equal(Years.ToMilliseconds(0.000025), 788400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788400.0, Years.ToMilliseconds(0.000025));
+    }
+}
+
+func TestConvertKnownYearsToSeconds(t *testing.T) {
     if !cmp.Equal(Years.ToSeconds(0.06), 1892160.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1892160.0, Years.ToSeconds(0.06));
     }
@@ -691,7 +1519,7 @@ func TestConvertKnownYearsToSeconds(t * testing.T) {
     }
 }
 
-func TestConvertKnownYearsToMinutes(t * testing.T) {
+func TestConvertKnownYearsToMinutes(t *testing.T) {
     if !cmp.Equal(Years.ToMinutes(0.02), 10512.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10512.0, Years.ToMinutes(0.02));
     }
@@ -703,7 +1531,7 @@ func TestConvertKnownYearsToMinutes(t * testing.T) {
     }
 }
 
-func TestConvertKnownYearsToHours(t * testing.T) {
+func TestConvertKnownYearsToHours(t *testing.T) {
     if !cmp.Equal(Years.ToHours(0.001), 8.76, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.76, Years.ToHours(0.001));
     }
@@ -715,7 +1543,7 @@ func TestConvertKnownYearsToHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownYearsToDays(t * testing.T) {
+func TestConvertKnownYearsToDays(t *testing.T) {
     if !cmp.Equal(Years.ToDays(2.0), 730.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 730.0, Years.ToDays(2.0));
     }
@@ -727,19 +1555,19 @@ func TestConvertKnownYearsToDays(t * testing.T) {
     }
 }
 
-func TestConvertKnownYearsToWeeks(t * testing.T) {
+func TestConvertKnownYearsToWeeks(t *testing.T) {
     if !cmp.Equal(Years.ToWeeks(7.0), 365.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 365.0, Years.ToWeeks(7.0));
     }
     if !cmp.Equal(Years.ToWeeks(1.3), 67.7857, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 67.7857, Years.ToWeeks(1.3));
     }
-    if !cmp.Equal(Years.ToWeeks(88.0), 4588.5839, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 4588.5839, Years.ToWeeks(88.0));
+    if !cmp.Equal(Years.ToWeeks(8.1), 422.3571428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 422.3571428571, Years.ToWeeks(8.1));
     }
 }
 
-func TestConvertKnownYearsToMonths(t * testing.T) {
+func TestConvertKnownYearsToMonths(t *testing.T) {
     if !cmp.Equal(Years.ToMonths(6.0), 71.9999, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 71.9999, Years.ToMonths(6.0));
     }
@@ -748,6 +1576,30 @@ func TestConvertKnownYearsToMonths(t * testing.T) {
     }
     if !cmp.Equal(Years.ToMonths(0.3), 3.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.6, Years.ToMonths(0.3));
+    }
+}
+
+func TestConvertKnownYearsToDecades(t *testing.T) {
+    if !cmp.Equal(Years.ToDecades(25.0), 2.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.5, Years.ToDecades(25.0));
+    }
+    if !cmp.Equal(Years.ToDecades(42.195), 4.2195, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.2195, Years.ToDecades(42.195));
+    }
+    if !cmp.Equal(Years.ToDecades(90.9), 9.09, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.09, Years.ToDecades(90.9));
+    }
+}
+
+func TestConvertKnownYearsToCenturies(t *testing.T) {
+    if !cmp.Equal(Years.ToCenturies(987.6), 9.876, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.876, Years.ToCenturies(987.6));
+    }
+    if !cmp.Equal(Years.ToCenturies(700.0), 7.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0, Years.ToCenturies(700.0));
+    }
+    if !cmp.Equal(Years.ToCenturies(812.5), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, Years.ToCenturies(812.5));
     }
 }
 

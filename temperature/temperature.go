@@ -21,6 +21,10 @@ func (value Celsius) ToKelvin() float64 {
 func (value Celsius) ToRankine() float64 { 
 	return float64(value * 9.0/5.0 + 491.67)
 }
+// ToReaumur converts the supplied Celsius value to Reaumur
+func (value Celsius) ToReaumur() float64 { 
+	return float64(value / 1.25)
+}
 
 // Fahrenheit (Fahrenheit) conversion functions
 type Fahrenheit float64
@@ -36,6 +40,10 @@ func (value Fahrenheit) ToKelvin() float64 {
 // ToRankine converts the supplied Fahrenheit value to Rankine
 func (value Fahrenheit) ToRankine() float64 { 
 	return float64(value + 459.67)
+}
+// ToReaumur converts the supplied Fahrenheit value to Reaumur
+func (value Fahrenheit) ToReaumur() float64 { 
+	return float64((value - 32.0) / 2.25)
 }
 
 // Kelvin (Kelvin) conversion functions
@@ -53,6 +61,10 @@ func (value Kelvin) ToFahrenheit() float64 {
 func (value Kelvin) ToRankine() float64 { 
 	return float64(value * 1.8)
 }
+// ToReaumur converts the supplied Kelvin value to Reaumur
+func (value Kelvin) ToReaumur() float64 { 
+	return float64((value - 273.15) / 1.25)
+}
 
 // Rankine (Rankine) conversion functions
 type Rankine float64
@@ -68,4 +80,28 @@ func (value Rankine) ToFahrenheit() float64 {
 // ToKelvin converts the supplied Rankine value to Kelvin
 func (value Rankine) ToKelvin() float64 { 
 	return float64(value / 1.8)
+}
+// ToReaumur converts the supplied Rankine value to Reaumur
+func (value Rankine) ToReaumur() float64 { 
+	return float64((value - 491.67) / 2.25)
+}
+
+// Reaumur (Reaumur) conversion functions
+type Reaumur float64
+
+// ToKelvin converts the supplied Reaumur value to Kelvin
+func (value Reaumur) ToKelvin() float64 { 
+	return float64(value * 1.25 + 273.15)
+}
+// ToCelsius converts the supplied Reaumur value to Celsius
+func (value Reaumur) ToCelsius() float64 { 
+	return float64(value * 1.25)
+}
+// ToFahrenheit converts the supplied Reaumur value to Fahrenheit
+func (value Reaumur) ToFahrenheit() float64 { 
+	return float64(value * 2.25 + 32.0)
+}
+// ToRankine converts the supplied Reaumur value to Rankine
+func (value Reaumur) ToRankine() float64 { 
+	return float64(value * 2.25 + 491.67)
 }

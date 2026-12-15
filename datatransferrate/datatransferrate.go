@@ -15,15 +15,19 @@ func (value BitsPerSecond) ToKiloBitsPerSecond() float64 {
 }
 // ToMegaBitsPerSecond converts the supplied Bits Per Second value to MegaBits Per Second
 func (value BitsPerSecond) ToMegaBitsPerSecond() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToGigaBitsPerSecond converts the supplied Bits Per Second value to GigaBits Per Second
 func (value BitsPerSecond) ToGigaBitsPerSecond() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
 }
 // ToTeraBitsPerSecond converts the supplied Bits Per Second value to TeraBits Per Second
 func (value BitsPerSecond) ToTeraBitsPerSecond() float64 { 
-	return float64(value / 1e+12)
+	return float64(value / 1.0e+12)
+}
+// ToPetaBitsPerSecond converts the supplied Bits Per Second value to PetaBits Per Second
+func (value BitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.0e+15)
 }
 // ToKiloBytesPerSecond converts the supplied Bits Per Second value to KiloBytes Per Second
 func (value BitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -31,15 +35,19 @@ func (value BitsPerSecond) ToKiloBytesPerSecond() float64 {
 }
 // ToMegaBytesPerSecond converts the supplied Bits Per Second value to MegaBytes Per Second
 func (value BitsPerSecond) ToMegaBytesPerSecond() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
 }
 // ToGigaBytesPerSecond converts the supplied Bits Per Second value to GigaBytes Per Second
 func (value BitsPerSecond) ToGigaBytesPerSecond() float64 { 
-	return float64(value / 8e+9)
+	return float64(value / 8.0e+9)
 }
 // ToTeraBytesPerSecond converts the supplied Bits Per Second value to TeraBytes Per Second
 func (value BitsPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value / 8e+12)
+	return float64(value / 8.0e+12)
+}
+// ToPetaBytesPerSecond converts the supplied Bits Per Second value to PetaBytes Per Second
+func (value BitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8.0e+15)
 }
 // ToKibibitsPerSecond converts the supplied Bits Per Second value to Kibibits Per Second
 func (value BitsPerSecond) ToKibibitsPerSecond() float64 { 
@@ -49,17 +57,217 @@ func (value BitsPerSecond) ToKibibitsPerSecond() float64 {
 func (value BitsPerSecond) ToMebibitsPerSecond() float64 { 
 	return float64(value / 1048576.0)
 }
+// ToGibibitsPerSecond converts the supplied Bits Per Second value to Gibibits Per Second
+func (value BitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToTebibitsPerSecond converts the supplied Bits Per Second value to Tebibits Per Second
+func (value BitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1099511627776.0)
+}
+// ToPebibitsPerSecond converts the supplied Bits Per Second value to Pebibits Per Second
+func (value BitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1125899906842624.0)
+}
+// ToKibibytesPerSecond converts the supplied Bits Per Second value to Kibibytes Per Second
+func (value BitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 8192.0)
+}
+// ToMebibytesPerSecond converts the supplied Bits Per Second value to Mebibytes Per Second
+func (value BitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8388608.0)
+}
+// ToGibibytesPerSecond converts the supplied Bits Per Second value to Gibibytes Per Second
+func (value BitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8589934592.0)
+}
+// ToTebibytesPerSecond converts the supplied Bits Per Second value to Tebibytes Per Second
+func (value BitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8796093022208.0)
+}
+// ToPebibytesPerSecond converts the supplied Bits Per Second value to Pebibytes Per Second
+func (value BitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9007199254740992.0)
+}
+
+// GibibitsPerSecond (Gibibits Per Second) conversion functions
+type GibibitsPerSecond float64
+
+// ToBitsPerSecond converts the supplied Gibibits Per Second value to Bits Per Second
+func (value GibibitsPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToKiloBitsPerSecond converts the supplied Gibibits Per Second value to KiloBits Per Second
+func (value GibibitsPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 1073741.824)
+}
+// ToMegaBitsPerSecond converts the supplied Gibibits Per Second value to MegaBits Per Second
+func (value GibibitsPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 1073.741824)
+}
+// ToGigaBitsPerSecond converts the supplied Gibibits Per Second value to GigaBits Per Second
+func (value GibibitsPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 1.073741824)
+}
+// ToTeraBitsPerSecond converts the supplied Gibibits Per Second value to TeraBits Per Second
+func (value GibibitsPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 0.001073741824)
+}
+// ToPetaBitsPerSecond converts the supplied Gibibits Per Second value to PetaBits Per Second
+func (value GibibitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 0.000001073741824)
+}
+// ToKiloBytesPerSecond converts the supplied Gibibits Per Second value to KiloBytes Per Second
+func (value GibibitsPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 134217.728)
+}
+// ToMegaBytesPerSecond converts the supplied Gibibits Per Second value to MegaBytes Per Second
+func (value GibibitsPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 134.217728)
+}
+// ToGigaBytesPerSecond converts the supplied Gibibits Per Second value to GigaBytes Per Second
+func (value GibibitsPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 0.134217728)
+}
+// ToTeraBytesPerSecond converts the supplied Gibibits Per Second value to TeraBytes Per Second
+func (value GibibitsPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 0.000134217728)
+}
+// ToPetaBytesPerSecond converts the supplied Gibibits Per Second value to PetaBytes Per Second
+func (value GibibitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 1.34217728e-7)
+}
+// ToKibibitsPerSecond converts the supplied Gibibits Per Second value to Kibibits Per Second
+func (value GibibitsPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToMebibitsPerSecond converts the supplied Gibibits Per Second value to Mebibits Per Second
+func (value GibibitsPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToTebibitsPerSecond converts the supplied Gibibits Per Second value to Tebibits Per Second
+func (value GibibitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToPebibitsPerSecond converts the supplied Gibibits Per Second value to Pebibits Per Second
+func (value GibibitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToKibibytesPerSecond converts the supplied Gibibits Per Second value to Kibibytes Per Second
+func (value GibibitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 131072.0)
+}
+// ToMebibytesPerSecond converts the supplied Gibibits Per Second value to Mebibytes Per Second
+func (value GibibitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 128.0)
+}
+// ToGibibytesPerSecond converts the supplied Gibibits Per Second value to Gibibytes Per Second
+func (value GibibitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+// ToTebibytesPerSecond converts the supplied Gibibits Per Second value to Tebibytes Per Second
+func (value GibibitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8192.0)
+}
+// ToPebibytesPerSecond converts the supplied Gibibits Per Second value to Pebibytes Per Second
+func (value GibibitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 8388608.0)
+}
+
+// GibibytesPerSecond (Gibibytes Per Second) conversion functions
+type GibibytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied Gibibytes Per Second value to Bits Per Second
+func (value GibibytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToKiloBitsPerSecond converts the supplied Gibibytes Per Second value to KiloBits Per Second
+func (value GibibytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 8589934.592)
+}
+// ToMegaBitsPerSecond converts the supplied Gibibytes Per Second value to MegaBits Per Second
+func (value GibibytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 8589.934592)
+}
+// ToGigaBitsPerSecond converts the supplied Gibibytes Per Second value to GigaBits Per Second
+func (value GibibytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 8.589934592)
+}
+// ToTeraBitsPerSecond converts the supplied Gibibytes Per Second value to TeraBits Per Second
+func (value GibibytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 0.008589934592)
+}
+// ToPetaBitsPerSecond converts the supplied Gibibytes Per Second value to PetaBits Per Second
+func (value GibibytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 0.000008589934592)
+}
+// ToKiloBytesPerSecond converts the supplied Gibibytes Per Second value to KiloBytes Per Second
+func (value GibibytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1073741.824)
+}
+// ToMegaBytesPerSecond converts the supplied Gibibytes Per Second value to MegaBytes Per Second
+func (value GibibytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1073.741824)
+}
+// ToGigaBytesPerSecond converts the supplied Gibibytes Per Second value to GigaBytes Per Second
+func (value GibibytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 1.073741824)
+}
+// ToTeraBytesPerSecond converts the supplied Gibibytes Per Second value to TeraBytes Per Second
+func (value GibibytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 0.001073741824)
+}
+// ToPetaBytesPerSecond converts the supplied Gibibytes Per Second value to PetaBytes Per Second
+func (value GibibytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 0.000001073741824)
+}
+// ToKibibitsPerSecond converts the supplied Gibibytes Per Second value to Kibibits Per Second
+func (value GibibytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToMebibitsPerSecond converts the supplied Gibibytes Per Second value to Mebibits Per Second
+func (value GibibytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 8192.0)
+}
+// ToGibibitsPerSecond converts the supplied Gibibytes Per Second value to Gibibits Per Second
+func (value GibibytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToTebibitsPerSecond converts the supplied Gibibytes Per Second value to Tebibits Per Second
+func (value GibibytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 128.0)
+}
+// ToPebibitsPerSecond converts the supplied Gibibytes Per Second value to Pebibits Per Second
+func (value GibibytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 131072.0)
+}
+// ToKibibytesPerSecond converts the supplied Gibibytes Per Second value to Kibibytes Per Second
+func (value GibibytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToMebibytesPerSecond converts the supplied Gibibytes Per Second value to Mebibytes Per Second
+func (value GibibytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToTebibytesPerSecond converts the supplied Gibibytes Per Second value to Tebibytes Per Second
+func (value GibibytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToPebibytesPerSecond converts the supplied Gibibytes Per Second value to Pebibytes Per Second
+func (value GibibytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
 
 // GigaBitsPerSecond (GigaBits Per Second) conversion functions
 type GigaBitsPerSecond float64
 
 // ToBitsPerSecond converts the supplied GigaBits Per Second value to Bits Per Second
 func (value GigaBitsPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToKiloBitsPerSecond converts the supplied GigaBits Per Second value to KiloBits Per Second
 func (value GigaBitsPerSecond) ToKiloBitsPerSecond() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToMegaBitsPerSecond converts the supplied GigaBits Per Second value to MegaBits Per Second
 func (value GigaBitsPerSecond) ToMegaBitsPerSecond() float64 { 
@@ -68,6 +276,10 @@ func (value GigaBitsPerSecond) ToMegaBitsPerSecond() float64 {
 // ToTeraBitsPerSecond converts the supplied GigaBits Per Second value to TeraBits Per Second
 func (value GigaBitsPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value / 1000.0)
+}
+// ToPetaBitsPerSecond converts the supplied GigaBits Per Second value to PetaBits Per Second
+func (value GigaBitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.0e+6)
 }
 // ToKiloBytesPerSecond converts the supplied GigaBits Per Second value to KiloBytes Per Second
 func (value GigaBitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -85,13 +297,49 @@ func (value GigaBitsPerSecond) ToGigaBytesPerSecond() float64 {
 func (value GigaBitsPerSecond) ToTeraBytesPerSecond() float64 { 
 	return float64(value / 8000.0)
 }
+// ToPetaBytesPerSecond converts the supplied GigaBits Per Second value to PetaBytes Per Second
+func (value GigaBitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8.0e+6)
+}
 // ToKibibitsPerSecond converts the supplied GigaBits Per Second value to Kibibits Per Second
 func (value GigaBitsPerSecond) ToKibibitsPerSecond() float64 { 
 	return float64(value * 976562.5)
 }
 // ToMebibitsPerSecond converts the supplied GigaBits Per Second value to Mebibits Per Second
 func (value GigaBitsPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value * 953.67431640625)
+	return float64(value / 0.001048576)
+}
+// ToGibibitsPerSecond converts the supplied GigaBits Per Second value to Gibibits Per Second
+func (value GigaBitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1.073741824)
+}
+// ToTebibitsPerSecond converts the supplied GigaBits Per Second value to Tebibits Per Second
+func (value GigaBitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1099.511627776)
+}
+// ToPebibitsPerSecond converts the supplied GigaBits Per Second value to Pebibits Per Second
+func (value GigaBitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1125899.906842624)
+}
+// ToKibibytesPerSecond converts the supplied GigaBits Per Second value to Kibibytes Per Second
+func (value GigaBitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 0.000008192)
+}
+// ToMebibytesPerSecond converts the supplied GigaBits Per Second value to Mebibytes Per Second
+func (value GigaBitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 0.008388608)
+}
+// ToGibibytesPerSecond converts the supplied GigaBits Per Second value to Gibibytes Per Second
+func (value GigaBitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8.589934592)
+}
+// ToTebibytesPerSecond converts the supplied GigaBits Per Second value to Tebibytes Per Second
+func (value GigaBitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8796.093022208)
+}
+// ToPebibytesPerSecond converts the supplied GigaBits Per Second value to Pebibytes Per Second
+func (value GigaBitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9007199.254740992)
 }
 
 // GigaBytesPerSecond (GigaBytes Per Second) conversion functions
@@ -99,11 +347,11 @@ type GigaBytesPerSecond float64
 
 // ToBitsPerSecond converts the supplied GigaBytes Per Second value to Bits Per Second
 func (value GigaBytesPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 8e+9)
+	return float64(value * 8.0e+9)
 }
 // ToKiloBitsPerSecond converts the supplied GigaBytes Per Second value to KiloBits Per Second
 func (value GigaBytesPerSecond) ToKiloBitsPerSecond() float64 { 
-	return float64(value * 8e+6)
+	return float64(value * 8.0e+6)
 }
 // ToMegaBitsPerSecond converts the supplied GigaBytes Per Second value to MegaBits Per Second
 func (value GigaBytesPerSecond) ToMegaBitsPerSecond() float64 { 
@@ -117,9 +365,13 @@ func (value GigaBytesPerSecond) ToGigaBitsPerSecond() float64 {
 func (value GigaBytesPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value / 125.0)
 }
+// ToPetaBitsPerSecond converts the supplied GigaBytes Per Second value to PetaBits Per Second
+func (value GigaBytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 125000.0)
+}
 // ToKiloBytesPerSecond converts the supplied GigaBytes Per Second value to KiloBytes Per Second
 func (value GigaBytesPerSecond) ToKiloBytesPerSecond() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToMegaBytesPerSecond converts the supplied GigaBytes Per Second value to MegaBytes Per Second
 func (value GigaBytesPerSecond) ToMegaBytesPerSecond() float64 { 
@@ -129,13 +381,49 @@ func (value GigaBytesPerSecond) ToMegaBytesPerSecond() float64 {
 func (value GigaBytesPerSecond) ToTeraBytesPerSecond() float64 { 
 	return float64(value / 1000.0)
 }
+// ToPetaBytesPerSecond converts the supplied GigaBytes Per Second value to PetaBytes Per Second
+func (value GigaBytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 1.0e+6)
+}
 // ToKibibitsPerSecond converts the supplied GigaBytes Per Second value to Kibibits Per Second
 func (value GigaBytesPerSecond) ToKibibitsPerSecond() float64 { 
 	return float64(value * 7812500.0)
 }
 // ToMebibitsPerSecond converts the supplied GigaBytes Per Second value to Mebibits Per Second
 func (value GigaBytesPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value * 7629.39)
+	return float64(value / 0.000131072)
+}
+// ToGibibitsPerSecond converts the supplied GigaBytes Per Second value to Gibibits Per Second
+func (value GigaBytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 0.134217728)
+}
+// ToTebibitsPerSecond converts the supplied GigaBytes Per Second value to Tebibits Per Second
+func (value GigaBytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 137.438953472)
+}
+// ToPebibitsPerSecond converts the supplied GigaBytes Per Second value to Pebibits Per Second
+func (value GigaBytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 140737.488355328)
+}
+// ToKibibytesPerSecond converts the supplied GigaBytes Per Second value to Kibibytes Per Second
+func (value GigaBytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 0.000001024)
+}
+// ToMebibytesPerSecond converts the supplied GigaBytes Per Second value to Mebibytes Per Second
+func (value GigaBytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 0.001048576)
+}
+// ToGibibytesPerSecond converts the supplied GigaBytes Per Second value to Gibibytes Per Second
+func (value GigaBytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 1.073741824)
+}
+// ToTebibytesPerSecond converts the supplied GigaBytes Per Second value to Tebibytes Per Second
+func (value GigaBytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1099.511627776)
+}
+// ToPebibytesPerSecond converts the supplied GigaBytes Per Second value to Pebibytes Per Second
+func (value GigaBytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1125899.906842624)
 }
 
 // KibibitsPerSecond (Kibibits Per Second) conversion functions
@@ -151,7 +439,7 @@ func (value KibibitsPerSecond) ToKiloBitsPerSecond() float64 {
 }
 // ToMegaBitsPerSecond converts the supplied Kibibits Per Second value to MegaBits Per Second
 func (value KibibitsPerSecond) ToMegaBitsPerSecond() float64 { 
-	return float64(value / 976.563)
+	return float64(value * 0.001024)
 }
 // ToGigaBitsPerSecond converts the supplied Kibibits Per Second value to GigaBits Per Second
 func (value KibibitsPerSecond) ToGigaBitsPerSecond() float64 { 
@@ -160,6 +448,10 @@ func (value KibibitsPerSecond) ToGigaBitsPerSecond() float64 {
 // ToTeraBitsPerSecond converts the supplied Kibibits Per Second value to TeraBits Per Second
 func (value KibibitsPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value / 976562500.0)
+}
+// ToPetaBitsPerSecond converts the supplied Kibibits Per Second value to PetaBits Per Second
+func (value KibibitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 976562500000.0)
 }
 // ToKiloBytesPerSecond converts the supplied Kibibits Per Second value to KiloBytes Per Second
 func (value KibibitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -177,9 +469,129 @@ func (value KibibitsPerSecond) ToGigaBytesPerSecond() float64 {
 func (value KibibitsPerSecond) ToTeraBytesPerSecond() float64 { 
 	return float64(value / 7812500000.0)
 }
+// ToPetaBytesPerSecond converts the supplied Kibibits Per Second value to PetaBytes Per Second
+func (value KibibitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 7812500000000.0)
+}
 // ToMebibitsPerSecond converts the supplied Kibibits Per Second value to Mebibits Per Second
 func (value KibibitsPerSecond) ToMebibitsPerSecond() float64 { 
 	return float64(value / 1024.0)
+}
+// ToGibibitsPerSecond converts the supplied Kibibits Per Second value to Gibibits Per Second
+func (value KibibitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToTebibitsPerSecond converts the supplied Kibibits Per Second value to Tebibits Per Second
+func (value KibibitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToPebibitsPerSecond converts the supplied Kibibits Per Second value to Pebibits Per Second
+func (value KibibitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1099511627776.0)
+}
+// ToKibibytesPerSecond converts the supplied Kibibits Per Second value to Kibibytes Per Second
+func (value KibibitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+// ToMebibytesPerSecond converts the supplied Kibibits Per Second value to Mebibytes Per Second
+func (value KibibitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8192.0)
+}
+// ToGibibytesPerSecond converts the supplied Kibibits Per Second value to Gibibytes Per Second
+func (value KibibitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8388608.0)
+}
+// ToTebibytesPerSecond converts the supplied Kibibits Per Second value to Tebibytes Per Second
+func (value KibibitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8589934592.0)
+}
+// ToPebibytesPerSecond converts the supplied Kibibits Per Second value to Pebibytes Per Second
+func (value KibibitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 8796093022208.0)
+}
+
+// KibibytesPerSecond (Kibibytes Per Second) conversion functions
+type KibibytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied Kibibytes Per Second value to Bits Per Second
+func (value KibibytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 8192.0)
+}
+// ToKiloBitsPerSecond converts the supplied Kibibytes Per Second value to KiloBits Per Second
+func (value KibibytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 8.192)
+}
+// ToMegaBitsPerSecond converts the supplied Kibibytes Per Second value to MegaBits Per Second
+func (value KibibytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 0.008192)
+}
+// ToGigaBitsPerSecond converts the supplied Kibibytes Per Second value to GigaBits Per Second
+func (value KibibytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 0.000008192)
+}
+// ToTeraBitsPerSecond converts the supplied Kibibytes Per Second value to TeraBits Per Second
+func (value KibibytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 8.192e-9)
+}
+// ToPetaBitsPerSecond converts the supplied Kibibytes Per Second value to PetaBits Per Second
+func (value KibibytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 122070312500.0)
+}
+// ToKiloBytesPerSecond converts the supplied Kibibytes Per Second value to KiloBytes Per Second
+func (value KibibytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1.024)
+}
+// ToMegaBytesPerSecond converts the supplied Kibibytes Per Second value to MegaBytes Per Second
+func (value KibibytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 0.001024)
+}
+// ToGigaBytesPerSecond converts the supplied Kibibytes Per Second value to GigaBytes Per Second
+func (value KibibytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 0.000001024)
+}
+// ToTeraBytesPerSecond converts the supplied Kibibytes Per Second value to TeraBytes Per Second
+func (value KibibytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value / 976562500.0)
+}
+// ToPetaBytesPerSecond converts the supplied Kibibytes Per Second value to PetaBytes Per Second
+func (value KibibytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 976562500000.0)
+}
+// ToKibibitsPerSecond converts the supplied Kibibytes Per Second value to Kibibits Per Second
+func (value KibibytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToMebibitsPerSecond converts the supplied Kibibytes Per Second value to Mebibits Per Second
+func (value KibibytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value / 128.0)
+}
+// ToGibibitsPerSecond converts the supplied Kibibytes Per Second value to Gibibits Per Second
+func (value KibibytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 131072.0)
+}
+// ToTebibitsPerSecond converts the supplied Kibibytes Per Second value to Tebibits Per Second
+func (value KibibytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 134217728.0)
+}
+// ToPebibitsPerSecond converts the supplied Kibibytes Per Second value to Pebibits Per Second
+func (value KibibytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 137438953472.0)
+}
+// ToMebibytesPerSecond converts the supplied Kibibytes Per Second value to Mebibytes Per Second
+func (value KibibytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToGibibytesPerSecond converts the supplied Kibibytes Per Second value to Gibibytes Per Second
+func (value KibibytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToTebibytesPerSecond converts the supplied Kibibytes Per Second value to Tebibytes Per Second
+func (value KibibytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToPebibytesPerSecond converts the supplied Kibibytes Per Second value to Pebibytes Per Second
+func (value KibibytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1099511627776.0)
 }
 
 // KiloBitsPerSecond (KiloBits Per Second) conversion functions
@@ -195,11 +607,15 @@ func (value KiloBitsPerSecond) ToMegaBitsPerSecond() float64 {
 }
 // ToGigaBitsPerSecond converts the supplied KiloBits Per Second value to GigaBits Per Second
 func (value KiloBitsPerSecond) ToGigaBitsPerSecond() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToTeraBitsPerSecond converts the supplied KiloBits Per Second value to TeraBits Per Second
 func (value KiloBitsPerSecond) ToTeraBitsPerSecond() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
+}
+// ToPetaBitsPerSecond converts the supplied KiloBits Per Second value to PetaBits Per Second
+func (value KiloBitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.0e+12)
 }
 // ToKiloBytesPerSecond converts the supplied KiloBits Per Second value to KiloBytes Per Second
 func (value KiloBitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -211,11 +627,15 @@ func (value KiloBitsPerSecond) ToMegaBytesPerSecond() float64 {
 }
 // ToGigaBytesPerSecond converts the supplied KiloBits Per Second value to GigaBytes Per Second
 func (value KiloBitsPerSecond) ToGigaBytesPerSecond() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
 }
 // ToTeraBytesPerSecond converts the supplied KiloBits Per Second value to TeraBytes Per Second
 func (value KiloBitsPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value / 8e+9)
+	return float64(value / 8.0e+9)
+}
+// ToPetaBytesPerSecond converts the supplied KiloBits Per Second value to PetaBytes Per Second
+func (value KiloBitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8.0e+12)
 }
 // ToKibibitsPerSecond converts the supplied KiloBits Per Second value to Kibibits Per Second
 func (value KiloBitsPerSecond) ToKibibitsPerSecond() float64 { 
@@ -223,7 +643,39 @@ func (value KiloBitsPerSecond) ToKibibitsPerSecond() float64 {
 }
 // ToMebibitsPerSecond converts the supplied KiloBits Per Second value to Mebibits Per Second
 func (value KiloBitsPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value / 1048.58)
+	return float64(value / 1048.576)
+}
+// ToGibibitsPerSecond converts the supplied KiloBits Per Second value to Gibibits Per Second
+func (value KiloBitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1073741.824)
+}
+// ToTebibitsPerSecond converts the supplied KiloBits Per Second value to Tebibits Per Second
+func (value KiloBitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1099511627.776)
+}
+// ToPebibitsPerSecond converts the supplied KiloBits Per Second value to Pebibits Per Second
+func (value KiloBitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1125899906842.624)
+}
+// ToKibibytesPerSecond converts the supplied KiloBits Per Second value to Kibibytes Per Second
+func (value KiloBitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 8.192)
+}
+// ToMebibytesPerSecond converts the supplied KiloBits Per Second value to Mebibytes Per Second
+func (value KiloBitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8388.608)
+}
+// ToGibibytesPerSecond converts the supplied KiloBits Per Second value to Gibibytes Per Second
+func (value KiloBitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8589934.592)
+}
+// ToTebibytesPerSecond converts the supplied KiloBits Per Second value to Tebibytes Per Second
+func (value KiloBitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8796093022.208)
+}
+// ToPebibytesPerSecond converts the supplied KiloBits Per Second value to Pebibytes Per Second
+func (value KiloBitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9007199254740.992)
 }
 
 // KiloBytesPerSecond (KiloBytes Per Second) conversion functions
@@ -249,17 +701,25 @@ func (value KiloBytesPerSecond) ToGigaBitsPerSecond() float64 {
 func (value KiloBytesPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value / 1.25e+8)
 }
+// ToPetaBitsPerSecond converts the supplied KiloBytes Per Second value to PetaBits Per Second
+func (value KiloBytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.25e+11)
+}
 // ToMegaBytesPerSecond converts the supplied KiloBytes Per Second value to MegaBytes Per Second
 func (value KiloBytesPerSecond) ToMegaBytesPerSecond() float64 { 
 	return float64(value / 1000.0)
 }
 // ToGigaBytesPerSecond converts the supplied KiloBytes Per Second value to GigaBytes Per Second
 func (value KiloBytesPerSecond) ToGigaBytesPerSecond() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToTeraBytesPerSecond converts the supplied KiloBytes Per Second value to TeraBytes Per Second
 func (value KiloBytesPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
+}
+// ToPetaBytesPerSecond converts the supplied KiloBytes Per Second value to PetaBytes Per Second
+func (value KiloBytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 1.0e+12)
 }
 // ToKibibitsPerSecond converts the supplied KiloBytes Per Second value to Kibibits Per Second
 func (value KiloBytesPerSecond) ToKibibitsPerSecond() float64 { 
@@ -267,7 +727,39 @@ func (value KiloBytesPerSecond) ToKibibitsPerSecond() float64 {
 }
 // ToMebibitsPerSecond converts the supplied KiloBytes Per Second value to Mebibits Per Second
 func (value KiloBytesPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value * 0.00762939)
+	return float64(value / 131.072)
+}
+// ToGibibitsPerSecond converts the supplied KiloBytes Per Second value to Gibibits Per Second
+func (value KiloBytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 134217.728)
+}
+// ToTebibitsPerSecond converts the supplied KiloBytes Per Second value to Tebibits Per Second
+func (value KiloBytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 137438953.472)
+}
+// ToPebibitsPerSecond converts the supplied KiloBytes Per Second value to Pebibits Per Second
+func (value KiloBytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 140737488355.328)
+}
+// ToKibibytesPerSecond converts the supplied KiloBytes Per Second value to Kibibytes Per Second
+func (value KiloBytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 1.024)
+}
+// ToMebibytesPerSecond converts the supplied KiloBytes Per Second value to Mebibytes Per Second
+func (value KiloBytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 1048.576)
+}
+// ToGibibytesPerSecond converts the supplied KiloBytes Per Second value to Gibibytes Per Second
+func (value KiloBytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 1073741.824)
+}
+// ToTebibytesPerSecond converts the supplied KiloBytes Per Second value to Tebibytes Per Second
+func (value KiloBytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1099511627.776)
+}
+// ToPebibytesPerSecond converts the supplied KiloBytes Per Second value to Pebibytes Per Second
+func (value KiloBytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1125899906842.624)
 }
 
 // MebibitsPerSecond (Mebibits Per Second) conversion functions
@@ -279,39 +771,163 @@ func (value MebibitsPerSecond) ToBitsPerSecond() float64 {
 }
 // ToKiloBitsPerSecond converts the supplied Mebibits Per Second value to KiloBits Per Second
 func (value MebibitsPerSecond) ToKiloBitsPerSecond() float64 { 
-	return float64(value * 1048.58)
+	return float64(value * 1048.576)
 }
 // ToMegaBitsPerSecond converts the supplied Mebibits Per Second value to MegaBits Per Second
 func (value MebibitsPerSecond) ToMegaBitsPerSecond() float64 { 
-	return float64(value * 1.04858)
+	return float64(value * 1.048576)
 }
 // ToGigaBitsPerSecond converts the supplied Mebibits Per Second value to GigaBits Per Second
 func (value MebibitsPerSecond) ToGigaBitsPerSecond() float64 { 
-	return float64(value / 953.67431640625)
+	return float64(value * 0.001048576)
 }
 // ToTeraBitsPerSecond converts the supplied Mebibits Per Second value to TeraBits Per Second
 func (value MebibitsPerSecond) ToTeraBitsPerSecond() float64 { 
-	return float64(value / 953674.0)
+	return float64(value * 0.000001048576)
+}
+// ToPetaBitsPerSecond converts the supplied Mebibits Per Second value to PetaBits Per Second
+func (value MebibitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 1.048576e-9)
 }
 // ToKiloBytesPerSecond converts the supplied Mebibits Per Second value to KiloBytes Per Second
 func (value MebibitsPerSecond) ToKiloBytesPerSecond() float64 { 
-	return float64(value / 0.00762939)
+	return float64(value * 131.072)
 }
 // ToMegaBytesPerSecond converts the supplied Mebibits Per Second value to MegaBytes Per Second
 func (value MebibitsPerSecond) ToMegaBytesPerSecond() float64 { 
-	return float64(value / 7.62939)
+	return float64(value * 0.131072)
 }
 // ToGigaBytesPerSecond converts the supplied Mebibits Per Second value to GigaBytes Per Second
 func (value MebibitsPerSecond) ToGigaBytesPerSecond() float64 { 
-	return float64(value / 7629.39)
+	return float64(value * 0.000131072)
 }
 // ToTeraBytesPerSecond converts the supplied Mebibits Per Second value to TeraBytes Per Second
 func (value MebibitsPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value * 0.000000131072)
+	return float64(value * 1.31072e-7)
+}
+// ToPetaBytesPerSecond converts the supplied Mebibits Per Second value to PetaBytes Per Second
+func (value MebibitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 1.31072e-10)
 }
 // ToKibibitsPerSecond converts the supplied Mebibits Per Second value to Kibibits Per Second
 func (value MebibitsPerSecond) ToKibibitsPerSecond() float64 { 
 	return float64(value * 1024.0)
+}
+// ToGibibitsPerSecond converts the supplied Mebibits Per Second value to Gibibits Per Second
+func (value MebibitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToTebibitsPerSecond converts the supplied Mebibits Per Second value to Tebibits Per Second
+func (value MebibitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToPebibitsPerSecond converts the supplied Mebibits Per Second value to Pebibits Per Second
+func (value MebibitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToKibibytesPerSecond converts the supplied Mebibits Per Second value to Kibibytes Per Second
+func (value MebibitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 128.0)
+}
+// ToMebibytesPerSecond converts the supplied Mebibits Per Second value to Mebibytes Per Second
+func (value MebibitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+// ToGibibytesPerSecond converts the supplied Mebibits Per Second value to Gibibytes Per Second
+func (value MebibitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8192.0)
+}
+// ToTebibytesPerSecond converts the supplied Mebibits Per Second value to Tebibytes Per Second
+func (value MebibitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8388608.0)
+}
+// ToPebibytesPerSecond converts the supplied Mebibits Per Second value to Pebibytes Per Second
+func (value MebibitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 8589934592.0)
+}
+
+// MebibytesPerSecond (Mebibytes Per Second) conversion functions
+type MebibytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied Mebibytes Per Second value to Bits Per Second
+func (value MebibytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToKiloBitsPerSecond converts the supplied Mebibytes Per Second value to KiloBits Per Second
+func (value MebibytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 8388.608)
+}
+// ToMegaBitsPerSecond converts the supplied Mebibytes Per Second value to MegaBits Per Second
+func (value MebibytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 8.388608)
+}
+// ToGigaBitsPerSecond converts the supplied Mebibytes Per Second value to GigaBits Per Second
+func (value MebibytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 0.008388608)
+}
+// ToTeraBitsPerSecond converts the supplied Mebibytes Per Second value to TeraBits Per Second
+func (value MebibytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 0.000008388608)
+}
+// ToPetaBitsPerSecond converts the supplied Mebibytes Per Second value to PetaBits Per Second
+func (value MebibytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 8.388608e-9)
+}
+// ToKiloBytesPerSecond converts the supplied Mebibytes Per Second value to KiloBytes Per Second
+func (value MebibytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1048.576)
+}
+// ToMegaBytesPerSecond converts the supplied Mebibytes Per Second value to MegaBytes Per Second
+func (value MebibytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1.048576)
+}
+// ToGigaBytesPerSecond converts the supplied Mebibytes Per Second value to GigaBytes Per Second
+func (value MebibytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 0.001048576)
+}
+// ToTeraBytesPerSecond converts the supplied Mebibytes Per Second value to TeraBytes Per Second
+func (value MebibytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 0.000001048576)
+}
+// ToPetaBytesPerSecond converts the supplied Mebibytes Per Second value to PetaBytes Per Second
+func (value MebibytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 1.048576e-9)
+}
+// ToKibibitsPerSecond converts the supplied Mebibytes Per Second value to Kibibits Per Second
+func (value MebibytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 8192.0)
+}
+// ToMebibitsPerSecond converts the supplied Mebibytes Per Second value to Mebibits Per Second
+func (value MebibytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToGibibitsPerSecond converts the supplied Mebibytes Per Second value to Gibibits Per Second
+func (value MebibytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 128.0)
+}
+// ToTebibitsPerSecond converts the supplied Mebibytes Per Second value to Tebibits Per Second
+func (value MebibytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 131072.0)
+}
+// ToPebibitsPerSecond converts the supplied Mebibytes Per Second value to Pebibits Per Second
+func (value MebibytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 134217728.0)
+}
+// ToKibibytesPerSecond converts the supplied Mebibytes Per Second value to Kibibytes Per Second
+func (value MebibytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToGibibytesPerSecond converts the supplied Mebibytes Per Second value to Gibibytes Per Second
+func (value MebibytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToTebibytesPerSecond converts the supplied Mebibytes Per Second value to Tebibytes Per Second
+func (value MebibytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToPebibytesPerSecond converts the supplied Mebibytes Per Second value to Pebibytes Per Second
+func (value MebibytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1073741824.0)
 }
 
 // MegaBitsPerSecond (MegaBits Per Second) conversion functions
@@ -319,7 +935,7 @@ type MegaBitsPerSecond float64
 
 // ToBitsPerSecond converts the supplied MegaBits Per Second value to Bits Per Second
 func (value MegaBitsPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToKiloBitsPerSecond converts the supplied MegaBits Per Second value to KiloBits Per Second
 func (value MegaBitsPerSecond) ToKiloBitsPerSecond() float64 { 
@@ -331,7 +947,11 @@ func (value MegaBitsPerSecond) ToGigaBitsPerSecond() float64 {
 }
 // ToTeraBitsPerSecond converts the supplied MegaBits Per Second value to TeraBits Per Second
 func (value MegaBitsPerSecond) ToTeraBitsPerSecond() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToPetaBitsPerSecond converts the supplied MegaBits Per Second value to PetaBits Per Second
+func (value MegaBitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.0e+9)
 }
 // ToKiloBytesPerSecond converts the supplied MegaBits Per Second value to KiloBytes Per Second
 func (value MegaBitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -347,15 +967,51 @@ func (value MegaBitsPerSecond) ToGigaBytesPerSecond() float64 {
 }
 // ToTeraBytesPerSecond converts the supplied MegaBits Per Second value to TeraBytes Per Second
 func (value MegaBitsPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
+}
+// ToPetaBytesPerSecond converts the supplied MegaBits Per Second value to PetaBytes Per Second
+func (value MegaBitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8.0e+9)
 }
 // ToKibibitsPerSecond converts the supplied MegaBits Per Second value to Kibibits Per Second
 func (value MegaBitsPerSecond) ToKibibitsPerSecond() float64 { 
-	return float64(value * 976.563)
+	return float64(value / 0.001024)
 }
 // ToMebibitsPerSecond converts the supplied MegaBits Per Second value to Mebibits Per Second
 func (value MegaBitsPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value / 1.04858)
+	return float64(value / 1.048576)
+}
+// ToGibibitsPerSecond converts the supplied MegaBits Per Second value to Gibibits Per Second
+func (value MegaBitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1073.741824)
+}
+// ToTebibitsPerSecond converts the supplied MegaBits Per Second value to Tebibits Per Second
+func (value MegaBitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1099511.627776)
+}
+// ToPebibitsPerSecond converts the supplied MegaBits Per Second value to Pebibits Per Second
+func (value MegaBitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1125899906.842624)
+}
+// ToKibibytesPerSecond converts the supplied MegaBits Per Second value to Kibibytes Per Second
+func (value MegaBitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 0.008192)
+}
+// ToMebibytesPerSecond converts the supplied MegaBits Per Second value to Mebibytes Per Second
+func (value MegaBitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8.388608)
+}
+// ToGibibytesPerSecond converts the supplied MegaBits Per Second value to Gibibytes Per Second
+func (value MegaBitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 8589.934592)
+}
+// ToTebibytesPerSecond converts the supplied MegaBits Per Second value to Tebibytes Per Second
+func (value MegaBitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8796093.022208)
+}
+// ToPebibytesPerSecond converts the supplied MegaBits Per Second value to Pebibytes Per Second
+func (value MegaBitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9007199254.740992)
 }
 
 // MegaBytesPerSecond (MegaBytes Per Second) conversion functions
@@ -363,7 +1019,7 @@ type MegaBytesPerSecond float64
 
 // ToBitsPerSecond converts the supplied MegaBytes Per Second value to Bits Per Second
 func (value MegaBytesPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 8e+6)
+	return float64(value * 8.0e+6)
 }
 // ToKiloBitsPerSecond converts the supplied MegaBytes Per Second value to KiloBits Per Second
 func (value MegaBytesPerSecond) ToKiloBitsPerSecond() float64 { 
@@ -381,6 +1037,10 @@ func (value MegaBytesPerSecond) ToGigaBitsPerSecond() float64 {
 func (value MegaBytesPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value / 125000.0)
 }
+// ToPetaBitsPerSecond converts the supplied MegaBytes Per Second value to PetaBits Per Second
+func (value MegaBytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1.25e+8)
+}
 // ToKiloBytesPerSecond converts the supplied MegaBytes Per Second value to KiloBytes Per Second
 func (value MegaBytesPerSecond) ToKiloBytesPerSecond() float64 { 
 	return float64(value * 1000.0)
@@ -391,7 +1051,11 @@ func (value MegaBytesPerSecond) ToGigaBytesPerSecond() float64 {
 }
 // ToTeraBytesPerSecond converts the supplied MegaBytes Per Second value to TeraBytes Per Second
 func (value MegaBytesPerSecond) ToTeraBytesPerSecond() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToPetaBytesPerSecond converts the supplied MegaBytes Per Second value to PetaBytes Per Second
+func (value MegaBytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 1.0e+9)
 }
 // ToKibibitsPerSecond converts the supplied MegaBytes Per Second value to Kibibits Per Second
 func (value MegaBytesPerSecond) ToKibibitsPerSecond() float64 { 
@@ -399,7 +1063,543 @@ func (value MegaBytesPerSecond) ToKibibitsPerSecond() float64 {
 }
 // ToMebibitsPerSecond converts the supplied MegaBytes Per Second value to Mebibits Per Second
 func (value MegaBytesPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value * 7.62939)
+	return float64(value / 0.131072)
+}
+// ToGibibitsPerSecond converts the supplied MegaBytes Per Second value to Gibibits Per Second
+func (value MegaBytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 134.217728)
+}
+// ToTebibitsPerSecond converts the supplied MegaBytes Per Second value to Tebibits Per Second
+func (value MegaBytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 137438.953472)
+}
+// ToPebibitsPerSecond converts the supplied MegaBytes Per Second value to Pebibits Per Second
+func (value MegaBytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 140737488.355328)
+}
+// ToKibibytesPerSecond converts the supplied MegaBytes Per Second value to Kibibytes Per Second
+func (value MegaBytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 0.001024)
+}
+// ToMebibytesPerSecond converts the supplied MegaBytes Per Second value to Mebibytes Per Second
+func (value MegaBytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 1.048576)
+}
+// ToGibibytesPerSecond converts the supplied MegaBytes Per Second value to Gibibytes Per Second
+func (value MegaBytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 1073.741824)
+}
+// ToTebibytesPerSecond converts the supplied MegaBytes Per Second value to Tebibytes Per Second
+func (value MegaBytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1099511.627776)
+}
+// ToPebibytesPerSecond converts the supplied MegaBytes Per Second value to Pebibytes Per Second
+func (value MegaBytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1125899906.842624)
+}
+
+// PebibitsPerSecond (Pebibits Per Second) conversion functions
+type PebibitsPerSecond float64
+
+// ToBitsPerSecond converts the supplied Pebibits Per Second value to Bits Per Second
+func (value PebibitsPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 1125899906842624.0)
+}
+// ToKiloBitsPerSecond converts the supplied Pebibits Per Second value to KiloBits Per Second
+func (value PebibitsPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 1125899906842.624)
+}
+// ToMegaBitsPerSecond converts the supplied Pebibits Per Second value to MegaBits Per Second
+func (value PebibitsPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 1125899906.842624)
+}
+// ToGigaBitsPerSecond converts the supplied Pebibits Per Second value to GigaBits Per Second
+func (value PebibitsPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 1125899.906842624)
+}
+// ToTeraBitsPerSecond converts the supplied Pebibits Per Second value to TeraBits Per Second
+func (value PebibitsPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 1125.899906842624)
+}
+// ToPetaBitsPerSecond converts the supplied Pebibits Per Second value to PetaBits Per Second
+func (value PebibitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 1.125899906842624)
+}
+// ToKiloBytesPerSecond converts the supplied Pebibits Per Second value to KiloBytes Per Second
+func (value PebibitsPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 140737488355.328)
+}
+// ToMegaBytesPerSecond converts the supplied Pebibits Per Second value to MegaBytes Per Second
+func (value PebibitsPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 140737488.355328)
+}
+// ToGigaBytesPerSecond converts the supplied Pebibits Per Second value to GigaBytes Per Second
+func (value PebibitsPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 140737.488355328)
+}
+// ToTeraBytesPerSecond converts the supplied Pebibits Per Second value to TeraBytes Per Second
+func (value PebibitsPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 140.737488355328)
+}
+// ToPetaBytesPerSecond converts the supplied Pebibits Per Second value to PetaBytes Per Second
+func (value PebibitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 0.140737488355328)
+}
+// ToKibibitsPerSecond converts the supplied Pebibits Per Second value to Kibibits Per Second
+func (value PebibitsPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToMebibitsPerSecond converts the supplied Pebibits Per Second value to Mebibits Per Second
+func (value PebibitsPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToGibibitsPerSecond converts the supplied Pebibits Per Second value to Gibibits Per Second
+func (value PebibitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToTebibitsPerSecond converts the supplied Pebibits Per Second value to Tebibits Per Second
+func (value PebibitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToKibibytesPerSecond converts the supplied Pebibits Per Second value to Kibibytes Per Second
+func (value PebibitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 137438953472.0)
+}
+// ToMebibytesPerSecond converts the supplied Pebibits Per Second value to Mebibytes Per Second
+func (value PebibitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 134217728.0)
+}
+// ToGibibytesPerSecond converts the supplied Pebibits Per Second value to Gibibytes Per Second
+func (value PebibitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value * 131072.0)
+}
+// ToTebibytesPerSecond converts the supplied Pebibits Per Second value to Tebibytes Per Second
+func (value PebibitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value * 128.0)
+}
+// ToPebibytesPerSecond converts the supplied Pebibits Per Second value to Pebibytes Per Second
+func (value PebibitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+
+// PebibytesPerSecond (Pebibytes Per Second) conversion functions
+type PebibytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied Pebibytes Per Second value to Bits Per Second
+func (value PebibytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 9007199254740992.0)
+}
+// ToKiloBitsPerSecond converts the supplied Pebibytes Per Second value to KiloBits Per Second
+func (value PebibytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 9007199254740.992)
+}
+// ToMegaBitsPerSecond converts the supplied Pebibytes Per Second value to MegaBits Per Second
+func (value PebibytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 9007199254.740992)
+}
+// ToGigaBitsPerSecond converts the supplied Pebibytes Per Second value to GigaBits Per Second
+func (value PebibytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 9007199.254740992)
+}
+// ToTeraBitsPerSecond converts the supplied Pebibytes Per Second value to TeraBits Per Second
+func (value PebibytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 9007.199254740992)
+}
+// ToPetaBitsPerSecond converts the supplied Pebibytes Per Second value to PetaBits Per Second
+func (value PebibytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 9.007199254740992)
+}
+// ToKiloBytesPerSecond converts the supplied Pebibytes Per Second value to KiloBytes Per Second
+func (value PebibytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1125899906842.624)
+}
+// ToMegaBytesPerSecond converts the supplied Pebibytes Per Second value to MegaBytes Per Second
+func (value PebibytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1125899906.842624)
+}
+// ToGigaBytesPerSecond converts the supplied Pebibytes Per Second value to GigaBytes Per Second
+func (value PebibytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 1125899.906842624)
+}
+// ToTeraBytesPerSecond converts the supplied Pebibytes Per Second value to TeraBytes Per Second
+func (value PebibytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 1125.899906842624)
+}
+// ToPetaBytesPerSecond converts the supplied Pebibytes Per Second value to PetaBytes Per Second
+func (value PebibytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 1.125899906842624)
+}
+// ToKibibitsPerSecond converts the supplied Pebibytes Per Second value to Kibibits Per Second
+func (value PebibytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 8796093022208.0)
+}
+// ToMebibitsPerSecond converts the supplied Pebibytes Per Second value to Mebibits Per Second
+func (value PebibytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToGibibitsPerSecond converts the supplied Pebibytes Per Second value to Gibibits Per Second
+func (value PebibytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToTebibitsPerSecond converts the supplied Pebibytes Per Second value to Tebibits Per Second
+func (value PebibytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value * 8192.0)
+}
+// ToPebibitsPerSecond converts the supplied Pebibytes Per Second value to Pebibits Per Second
+func (value PebibytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToKibibytesPerSecond converts the supplied Pebibytes Per Second value to Kibibytes Per Second
+func (value PebibytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToMebibytesPerSecond converts the supplied Pebibytes Per Second value to Mebibytes Per Second
+func (value PebibytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToGibibytesPerSecond converts the supplied Pebibytes Per Second value to Gibibytes Per Second
+func (value PebibytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToTebibytesPerSecond converts the supplied Pebibytes Per Second value to Tebibytes Per Second
+func (value PebibytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+
+// PetaBitsPerSecond (PetaBits Per Second) conversion functions
+type PetaBitsPerSecond float64
+
+// ToBitsPerSecond converts the supplied PetaBits Per Second value to Bits Per Second
+func (value PetaBitsPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 1.0e+15)
+}
+// ToKiloBitsPerSecond converts the supplied PetaBits Per Second value to KiloBits Per Second
+func (value PetaBitsPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 1.0e+12)
+}
+// ToMegaBitsPerSecond converts the supplied PetaBits Per Second value to MegaBits Per Second
+func (value PetaBitsPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToGigaBitsPerSecond converts the supplied PetaBits Per Second value to GigaBits Per Second
+func (value PetaBitsPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToTeraBitsPerSecond converts the supplied PetaBits Per Second value to TeraBits Per Second
+func (value PetaBitsPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 1000.0)
+}
+// ToKiloBytesPerSecond converts the supplied PetaBits Per Second value to KiloBytes Per Second
+func (value PetaBitsPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1.25e+11)
+}
+// ToMegaBytesPerSecond converts the supplied PetaBits Per Second value to MegaBytes Per Second
+func (value PetaBitsPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1.25e+8)
+}
+// ToGigaBytesPerSecond converts the supplied PetaBits Per Second value to GigaBytes Per Second
+func (value PetaBitsPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 125000.0)
+}
+// ToTeraBytesPerSecond converts the supplied PetaBits Per Second value to TeraBytes Per Second
+func (value PetaBitsPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 125.0)
+}
+// ToPetaBytesPerSecond converts the supplied PetaBits Per Second value to PetaBytes Per Second
+func (value PetaBitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+// ToKibibitsPerSecond converts the supplied PetaBits Per Second value to Kibibits Per Second
+func (value PetaBitsPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 976562500000.0)
+}
+// ToMebibitsPerSecond converts the supplied PetaBits Per Second value to Mebibits Per Second
+func (value PetaBitsPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value / 1.048576e-9)
+}
+// ToGibibitsPerSecond converts the supplied PetaBits Per Second value to Gibibits Per Second
+func (value PetaBitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 0.000001073741824)
+}
+// ToTebibitsPerSecond converts the supplied PetaBits Per Second value to Tebibits Per Second
+func (value PetaBitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 0.001099511627776)
+}
+// ToPebibitsPerSecond converts the supplied PetaBits Per Second value to Pebibits Per Second
+func (value PetaBitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1.125899906842624)
+}
+// ToKibibytesPerSecond converts the supplied PetaBits Per Second value to Kibibytes Per Second
+func (value PetaBitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 122070312500.0)
+}
+// ToMebibytesPerSecond converts the supplied PetaBits Per Second value to Mebibytes Per Second
+func (value PetaBitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 8.388608e-9)
+}
+// ToGibibytesPerSecond converts the supplied PetaBits Per Second value to Gibibytes Per Second
+func (value PetaBitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 0.000008589934592)
+}
+// ToTebibytesPerSecond converts the supplied PetaBits Per Second value to Tebibytes Per Second
+func (value PetaBitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 0.008796093022208)
+}
+// ToPebibytesPerSecond converts the supplied PetaBits Per Second value to Pebibytes Per Second
+func (value PetaBitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9.007199254740992)
+}
+
+// PetaBytesPerSecond (PetaBytes Per Second) conversion functions
+type PetaBytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied PetaBytes Per Second value to Bits Per Second
+func (value PetaBytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 8.0e+15)
+}
+// ToKiloBitsPerSecond converts the supplied PetaBytes Per Second value to KiloBits Per Second
+func (value PetaBytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 8.0e+12)
+}
+// ToMegaBitsPerSecond converts the supplied PetaBytes Per Second value to MegaBits Per Second
+func (value PetaBytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 8.0e+9)
+}
+// ToGigaBitsPerSecond converts the supplied PetaBytes Per Second value to GigaBits Per Second
+func (value PetaBytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 8.0e+6)
+}
+// ToTeraBitsPerSecond converts the supplied PetaBytes Per Second value to TeraBits Per Second
+func (value PetaBytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 8000.0)
+}
+// ToPetaBitsPerSecond converts the supplied PetaBytes Per Second value to PetaBits Per Second
+func (value PetaBytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToKiloBytesPerSecond converts the supplied PetaBytes Per Second value to KiloBytes Per Second
+func (value PetaBytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1.0e+12)
+}
+// ToMegaBytesPerSecond converts the supplied PetaBytes Per Second value to MegaBytes Per Second
+func (value PetaBytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToGigaBytesPerSecond converts the supplied PetaBytes Per Second value to GigaBytes Per Second
+func (value PetaBytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToTeraBytesPerSecond converts the supplied PetaBytes Per Second value to TeraBytes Per Second
+func (value PetaBytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 1000.0)
+}
+// ToKibibitsPerSecond converts the supplied PetaBytes Per Second value to Kibibits Per Second
+func (value PetaBytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 7812500000000.0)
+}
+// ToMebibitsPerSecond converts the supplied PetaBytes Per Second value to Mebibits Per Second
+func (value PetaBytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value / 1.31072e-10)
+}
+// ToGibibitsPerSecond converts the supplied PetaBytes Per Second value to Gibibits Per Second
+func (value PetaBytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 1.34217728e-7)
+}
+// ToTebibitsPerSecond converts the supplied PetaBytes Per Second value to Tebibits Per Second
+func (value PetaBytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 0.000137438953472)
+}
+// ToPebibitsPerSecond converts the supplied PetaBytes Per Second value to Pebibits Per Second
+func (value PetaBytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 0.140737488355328)
+}
+// ToKibibytesPerSecond converts the supplied PetaBytes Per Second value to Kibibytes Per Second
+func (value PetaBytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 976562500000.0)
+}
+// ToMebibytesPerSecond converts the supplied PetaBytes Per Second value to Mebibytes Per Second
+func (value PetaBytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 1.048576e-9)
+}
+// ToGibibytesPerSecond converts the supplied PetaBytes Per Second value to Gibibytes Per Second
+func (value PetaBytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 0.000001073741824)
+}
+// ToTebibytesPerSecond converts the supplied PetaBytes Per Second value to Tebibytes Per Second
+func (value PetaBytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 0.001099511627776)
+}
+// ToPebibytesPerSecond converts the supplied PetaBytes Per Second value to Pebibytes Per Second
+func (value PetaBytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1.125899906842624)
+}
+
+// TebibitsPerSecond (Tebibits Per Second) conversion functions
+type TebibitsPerSecond float64
+
+// ToBitsPerSecond converts the supplied Tebibits Per Second value to Bits Per Second
+func (value TebibitsPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToKiloBitsPerSecond converts the supplied Tebibits Per Second value to KiloBits Per Second
+func (value TebibitsPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 1099511627.776)
+}
+// ToMegaBitsPerSecond converts the supplied Tebibits Per Second value to MegaBits Per Second
+func (value TebibitsPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 1099511.627776)
+}
+// ToGigaBitsPerSecond converts the supplied Tebibits Per Second value to GigaBits Per Second
+func (value TebibitsPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 1099.511627776)
+}
+// ToTeraBitsPerSecond converts the supplied Tebibits Per Second value to TeraBits Per Second
+func (value TebibitsPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 1.099511627776)
+}
+// ToPetaBitsPerSecond converts the supplied Tebibits Per Second value to PetaBits Per Second
+func (value TebibitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 0.001099511627776)
+}
+// ToKiloBytesPerSecond converts the supplied Tebibits Per Second value to KiloBytes Per Second
+func (value TebibitsPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 137438953.472)
+}
+// ToMegaBytesPerSecond converts the supplied Tebibits Per Second value to MegaBytes Per Second
+func (value TebibitsPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 137438.953472)
+}
+// ToGigaBytesPerSecond converts the supplied Tebibits Per Second value to GigaBytes Per Second
+func (value TebibitsPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 137.438953472)
+}
+// ToTeraBytesPerSecond converts the supplied Tebibits Per Second value to TeraBytes Per Second
+func (value TebibitsPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 0.137438953472)
+}
+// ToPetaBytesPerSecond converts the supplied Tebibits Per Second value to PetaBytes Per Second
+func (value TebibitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 0.000137438953472)
+}
+// ToKibibitsPerSecond converts the supplied Tebibits Per Second value to Kibibits Per Second
+func (value TebibitsPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToMebibitsPerSecond converts the supplied Tebibits Per Second value to Mebibits Per Second
+func (value TebibitsPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToGibibitsPerSecond converts the supplied Tebibits Per Second value to Gibibits Per Second
+func (value TebibitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToPebibitsPerSecond converts the supplied Tebibits Per Second value to Pebibits Per Second
+func (value TebibitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1024.0)
+}
+// ToKibibytesPerSecond converts the supplied Tebibits Per Second value to Kibibytes Per Second
+func (value TebibitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 134217728.0)
+}
+// ToMebibytesPerSecond converts the supplied Tebibits Per Second value to Mebibytes Per Second
+func (value TebibitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 131072.0)
+}
+// ToGibibytesPerSecond converts the supplied Tebibits Per Second value to Gibibytes Per Second
+func (value TebibitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value * 128.0)
+}
+// ToTebibytesPerSecond converts the supplied Tebibits Per Second value to Tebibytes Per Second
+func (value TebibitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8.0)
+}
+// ToPebibytesPerSecond converts the supplied Tebibits Per Second value to Pebibytes Per Second
+func (value TebibitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 8192.0)
+}
+
+// TebibytesPerSecond (Tebibytes Per Second) conversion functions
+type TebibytesPerSecond float64
+
+// ToBitsPerSecond converts the supplied Tebibytes Per Second value to Bits Per Second
+func (value TebibytesPerSecond) ToBitsPerSecond() float64 { 
+	return float64(value * 8796093022208.0)
+}
+// ToKiloBitsPerSecond converts the supplied Tebibytes Per Second value to KiloBits Per Second
+func (value TebibytesPerSecond) ToKiloBitsPerSecond() float64 { 
+	return float64(value * 8796093022.208)
+}
+// ToMegaBitsPerSecond converts the supplied Tebibytes Per Second value to MegaBits Per Second
+func (value TebibytesPerSecond) ToMegaBitsPerSecond() float64 { 
+	return float64(value * 8796093.022208)
+}
+// ToGigaBitsPerSecond converts the supplied Tebibytes Per Second value to GigaBits Per Second
+func (value TebibytesPerSecond) ToGigaBitsPerSecond() float64 { 
+	return float64(value * 8796.093022208)
+}
+// ToTeraBitsPerSecond converts the supplied Tebibytes Per Second value to TeraBits Per Second
+func (value TebibytesPerSecond) ToTeraBitsPerSecond() float64 { 
+	return float64(value * 8.796093022208)
+}
+// ToPetaBitsPerSecond converts the supplied Tebibytes Per Second value to PetaBits Per Second
+func (value TebibytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value * 0.008796093022208)
+}
+// ToKiloBytesPerSecond converts the supplied Tebibytes Per Second value to KiloBytes Per Second
+func (value TebibytesPerSecond) ToKiloBytesPerSecond() float64 { 
+	return float64(value * 1099511627.776)
+}
+// ToMegaBytesPerSecond converts the supplied Tebibytes Per Second value to MegaBytes Per Second
+func (value TebibytesPerSecond) ToMegaBytesPerSecond() float64 { 
+	return float64(value * 1099511.627776)
+}
+// ToGigaBytesPerSecond converts the supplied Tebibytes Per Second value to GigaBytes Per Second
+func (value TebibytesPerSecond) ToGigaBytesPerSecond() float64 { 
+	return float64(value * 1099.511627776)
+}
+// ToTeraBytesPerSecond converts the supplied Tebibytes Per Second value to TeraBytes Per Second
+func (value TebibytesPerSecond) ToTeraBytesPerSecond() float64 { 
+	return float64(value * 1.099511627776)
+}
+// ToPetaBytesPerSecond converts the supplied Tebibytes Per Second value to PetaBytes Per Second
+func (value TebibytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value * 0.001099511627776)
+}
+// ToKibibitsPerSecond converts the supplied Tebibytes Per Second value to Kibibits Per Second
+func (value TebibytesPerSecond) ToKibibitsPerSecond() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToMebibitsPerSecond converts the supplied Tebibytes Per Second value to Mebibits Per Second
+func (value TebibytesPerSecond) ToMebibitsPerSecond() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToGibibitsPerSecond converts the supplied Tebibytes Per Second value to Gibibits Per Second
+func (value TebibytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value * 8192.0)
+}
+// ToTebibitsPerSecond converts the supplied Tebibytes Per Second value to Tebibits Per Second
+func (value TebibytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value * 8.0)
+}
+// ToPebibitsPerSecond converts the supplied Tebibytes Per Second value to Pebibits Per Second
+func (value TebibytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 128.0)
+}
+// ToKibibytesPerSecond converts the supplied Tebibytes Per Second value to Kibibytes Per Second
+func (value TebibytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToMebibytesPerSecond converts the supplied Tebibytes Per Second value to Mebibytes Per Second
+func (value TebibytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToGibibytesPerSecond converts the supplied Tebibytes Per Second value to Gibibytes Per Second
+func (value TebibytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value * 1024.0)
+}
+// ToPebibytesPerSecond converts the supplied Tebibytes Per Second value to Pebibytes Per Second
+func (value TebibytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1024.0)
 }
 
 // TeraBitsPerSecond (TeraBits Per Second) conversion functions
@@ -407,19 +1607,23 @@ type TeraBitsPerSecond float64
 
 // ToBitsPerSecond converts the supplied TeraBits Per Second value to Bits Per Second
 func (value TeraBitsPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 1e+12)
+	return float64(value * 1.0e+12)
 }
 // ToKiloBitsPerSecond converts the supplied TeraBits Per Second value to KiloBits Per Second
 func (value TeraBitsPerSecond) ToKiloBitsPerSecond() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToMegaBitsPerSecond converts the supplied TeraBits Per Second value to MegaBits Per Second
 func (value TeraBitsPerSecond) ToMegaBitsPerSecond() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToGigaBitsPerSecond converts the supplied TeraBits Per Second value to GigaBits Per Second
 func (value TeraBitsPerSecond) ToGigaBitsPerSecond() float64 { 
 	return float64(value * 1000.0)
+}
+// ToPetaBitsPerSecond converts the supplied TeraBits Per Second value to PetaBits Per Second
+func (value TeraBitsPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 1000.0)
 }
 // ToKiloBytesPerSecond converts the supplied TeraBits Per Second value to KiloBytes Per Second
 func (value TeraBitsPerSecond) ToKiloBytesPerSecond() float64 { 
@@ -437,13 +1641,49 @@ func (value TeraBitsPerSecond) ToGigaBytesPerSecond() float64 {
 func (value TeraBitsPerSecond) ToTeraBytesPerSecond() float64 { 
 	return float64(value / 8.0)
 }
+// ToPetaBytesPerSecond converts the supplied TeraBits Per Second value to PetaBytes Per Second
+func (value TeraBitsPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 8000.0)
+}
 // ToKibibitsPerSecond converts the supplied TeraBits Per Second value to Kibibits Per Second
 func (value TeraBitsPerSecond) ToKibibitsPerSecond() float64 { 
 	return float64(value * 976562500.0)
 }
 // ToMebibitsPerSecond converts the supplied TeraBits Per Second value to Mebibits Per Second
 func (value TeraBitsPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value * 953674.0)
+	return float64(value / 0.000001048576)
+}
+// ToGibibitsPerSecond converts the supplied TeraBits Per Second value to Gibibits Per Second
+func (value TeraBitsPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 0.001073741824)
+}
+// ToTebibitsPerSecond converts the supplied TeraBits Per Second value to Tebibits Per Second
+func (value TeraBitsPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 1.099511627776)
+}
+// ToPebibitsPerSecond converts the supplied TeraBits Per Second value to Pebibits Per Second
+func (value TeraBitsPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 1125.899906842624)
+}
+// ToKibibytesPerSecond converts the supplied TeraBits Per Second value to Kibibytes Per Second
+func (value TeraBitsPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value / 8.192e-9)
+}
+// ToMebibytesPerSecond converts the supplied TeraBits Per Second value to Mebibytes Per Second
+func (value TeraBitsPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 0.000008388608)
+}
+// ToGibibytesPerSecond converts the supplied TeraBits Per Second value to Gibibytes Per Second
+func (value TeraBitsPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 0.008589934592)
+}
+// ToTebibytesPerSecond converts the supplied TeraBits Per Second value to Tebibytes Per Second
+func (value TeraBitsPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 8.796093022208)
+}
+// ToPebibytesPerSecond converts the supplied TeraBits Per Second value to Pebibytes Per Second
+func (value TeraBitsPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 9007.199254740992)
 }
 
 // TeraBytesPerSecond (TeraBytes Per Second) conversion functions
@@ -451,15 +1691,15 @@ type TeraBytesPerSecond float64
 
 // ToBitsPerSecond converts the supplied TeraBytes Per Second value to Bits Per Second
 func (value TeraBytesPerSecond) ToBitsPerSecond() float64 { 
-	return float64(value * 8e+12)
+	return float64(value * 8.0e+12)
 }
 // ToKiloBitsPerSecond converts the supplied TeraBytes Per Second value to KiloBits Per Second
 func (value TeraBytesPerSecond) ToKiloBitsPerSecond() float64 { 
-	return float64(value * 8e+9)
+	return float64(value * 8.0e+9)
 }
 // ToMegaBitsPerSecond converts the supplied TeraBytes Per Second value to MegaBits Per Second
 func (value TeraBytesPerSecond) ToMegaBitsPerSecond() float64 { 
-	return float64(value * 8e+6)
+	return float64(value * 8.0e+6)
 }
 // ToGigaBitsPerSecond converts the supplied TeraBytes Per Second value to GigaBits Per Second
 func (value TeraBytesPerSecond) ToGigaBitsPerSecond() float64 { 
@@ -469,17 +1709,25 @@ func (value TeraBytesPerSecond) ToGigaBitsPerSecond() float64 {
 func (value TeraBytesPerSecond) ToTeraBitsPerSecond() float64 { 
 	return float64(value * 8.0)
 }
+// ToPetaBitsPerSecond converts the supplied TeraBytes Per Second value to PetaBits Per Second
+func (value TeraBytesPerSecond) ToPetaBitsPerSecond() float64 { 
+	return float64(value / 125.0)
+}
 // ToKiloBytesPerSecond converts the supplied TeraBytes Per Second value to KiloBytes Per Second
 func (value TeraBytesPerSecond) ToKiloBytesPerSecond() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToMegaBytesPerSecond converts the supplied TeraBytes Per Second value to MegaBytes Per Second
 func (value TeraBytesPerSecond) ToMegaBytesPerSecond() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToGigaBytesPerSecond converts the supplied TeraBytes Per Second value to GigaBytes Per Second
 func (value TeraBytesPerSecond) ToGigaBytesPerSecond() float64 { 
 	return float64(value * 1000.0)
+}
+// ToPetaBytesPerSecond converts the supplied TeraBytes Per Second value to PetaBytes Per Second
+func (value TeraBytesPerSecond) ToPetaBytesPerSecond() float64 { 
+	return float64(value / 1000.0)
 }
 // ToKibibitsPerSecond converts the supplied TeraBytes Per Second value to Kibibits Per Second
 func (value TeraBytesPerSecond) ToKibibitsPerSecond() float64 { 
@@ -487,5 +1735,37 @@ func (value TeraBytesPerSecond) ToKibibitsPerSecond() float64 {
 }
 // ToMebibitsPerSecond converts the supplied TeraBytes Per Second value to Mebibits Per Second
 func (value TeraBytesPerSecond) ToMebibitsPerSecond() float64 { 
-	return float64(value / 0.000000131072)
+	return float64(value / 1.31072e-7)
+}
+// ToGibibitsPerSecond converts the supplied TeraBytes Per Second value to Gibibits Per Second
+func (value TeraBytesPerSecond) ToGibibitsPerSecond() float64 { 
+	return float64(value / 0.000134217728)
+}
+// ToTebibitsPerSecond converts the supplied TeraBytes Per Second value to Tebibits Per Second
+func (value TeraBytesPerSecond) ToTebibitsPerSecond() float64 { 
+	return float64(value / 0.137438953472)
+}
+// ToPebibitsPerSecond converts the supplied TeraBytes Per Second value to Pebibits Per Second
+func (value TeraBytesPerSecond) ToPebibitsPerSecond() float64 { 
+	return float64(value / 140.737488355328)
+}
+// ToKibibytesPerSecond converts the supplied TeraBytes Per Second value to Kibibytes Per Second
+func (value TeraBytesPerSecond) ToKibibytesPerSecond() float64 { 
+	return float64(value * 976562500.0)
+}
+// ToMebibytesPerSecond converts the supplied TeraBytes Per Second value to Mebibytes Per Second
+func (value TeraBytesPerSecond) ToMebibytesPerSecond() float64 { 
+	return float64(value / 0.000001048576)
+}
+// ToGibibytesPerSecond converts the supplied TeraBytes Per Second value to Gibibytes Per Second
+func (value TeraBytesPerSecond) ToGibibytesPerSecond() float64 { 
+	return float64(value / 0.001073741824)
+}
+// ToTebibytesPerSecond converts the supplied TeraBytes Per Second value to Tebibytes Per Second
+func (value TeraBytesPerSecond) ToTebibytesPerSecond() float64 { 
+	return float64(value / 1.099511627776)
+}
+// ToPebibytesPerSecond converts the supplied TeraBytes Per Second value to Pebibytes Per Second
+func (value TeraBytesPerSecond) ToPebibytesPerSecond() float64 { 
+	return float64(value / 1125.899906842624)
 }

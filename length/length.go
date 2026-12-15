@@ -41,6 +41,14 @@ func (value Centimetres) ToMiles() float64 {
 func (value Centimetres) ToNauticalMiles() float64 { 
 	return float64(value / 185200.0)
 }
+// ToMicrometres converts the supplied Centimetres value to Micrometres
+func (value Centimetres) ToMicrometres() float64 { 
+	return float64(value * 10000.0)
+}
+// ToNanometres converts the supplied Centimetres value to Nanometres
+func (value Centimetres) ToNanometres() float64 { 
+	return float64(value * 1.0e+7)
+}
 
 // Feet (Feet) conversion functions
 type Feet float64
@@ -76,6 +84,14 @@ func (value Feet) ToMiles() float64 {
 // ToNauticalMiles converts the supplied Feet value to Nautical Miles
 func (value Feet) ToNauticalMiles() float64 { 
 	return float64(value / 6076.12)
+}
+// ToMicrometres converts the supplied Feet value to Micrometres
+func (value Feet) ToMicrometres() float64 { 
+	return float64(value * 304800.0)
+}
+// ToNanometres converts the supplied Feet value to Nanometres
+func (value Feet) ToNanometres() float64 { 
+	return float64(value * 3.048e+8)
 }
 
 // Inches (Inches) conversion functions
@@ -113,6 +129,14 @@ func (value Inches) ToMiles() float64 {
 func (value Inches) ToNauticalMiles() float64 { 
 	return float64(value / 72913.4)
 }
+// ToMicrometres converts the supplied Inches value to Micrometres
+func (value Inches) ToMicrometres() float64 { 
+	return float64(value * 25400.0)
+}
+// ToNanometres converts the supplied Inches value to Nanometres
+func (value Inches) ToNanometres() float64 { 
+	return float64(value * 2.54e+7)
+}
 
 // Kilometres (Kilometres) conversion functions
 type Kilometres float64
@@ -148,6 +172,14 @@ func (value Kilometres) ToMiles() float64 {
 // ToNauticalMiles converts the supplied Kilometres value to Nautical Miles
 func (value Kilometres) ToNauticalMiles() float64 { 
 	return float64(value / 1.85200)
+}
+// ToMicrometres converts the supplied Kilometres value to Micrometres
+func (value Kilometres) ToMicrometres() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToNanometres converts the supplied Kilometres value to Nanometres
+func (value Kilometres) ToNanometres() float64 { 
+	return float64(value * 1.0e+12)
 }
 
 // Metres (Metres) conversion functions
@@ -185,6 +217,58 @@ func (value Metres) ToMiles() float64 {
 func (value Metres) ToNauticalMiles() float64 { 
 	return float64(value / 1852.0)
 }
+// ToMicrometres converts the supplied Metres value to Micrometres
+func (value Metres) ToMicrometres() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToNanometres converts the supplied Metres value to Nanometres
+func (value Metres) ToNanometres() float64 { 
+	return float64(value * 1.0e+9)
+}
+
+// Micrometres (Micrometres) conversion functions
+type Micrometres float64
+
+// ToMillimetres converts the supplied Micrometres value to Millimetres
+func (value Micrometres) ToMillimetres() float64 { 
+	return float64(value / 1000.0)
+}
+// ToCentimetres converts the supplied Micrometres value to Centimetres
+func (value Micrometres) ToCentimetres() float64 { 
+	return float64(value / 10000.0)
+}
+// ToMetres converts the supplied Micrometres value to Metres
+func (value Micrometres) ToMetres() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToKilometres converts the supplied Micrometres value to Kilometres
+func (value Micrometres) ToKilometres() float64 { 
+	return float64(value / 1.0e+9)
+}
+// ToInches converts the supplied Micrometres value to Inches
+func (value Micrometres) ToInches() float64 { 
+	return float64(value / 25400.0)
+}
+// ToFeet converts the supplied Micrometres value to Feet
+func (value Micrometres) ToFeet() float64 { 
+	return float64(value / 304800.0)
+}
+// ToYards converts the supplied Micrometres value to Yards
+func (value Micrometres) ToYards() float64 { 
+	return float64(value / 914400.0)
+}
+// ToMiles converts the supplied Micrometres value to Miles
+func (value Micrometres) ToMiles() float64 { 
+	return float64(value / 1609344000.0)
+}
+// ToNauticalMiles converts the supplied Micrometres value to Nautical Miles
+func (value Micrometres) ToNauticalMiles() float64 { 
+	return float64(value / 1.852e+9)
+}
+// ToNanometres converts the supplied Micrometres value to Nanometres
+func (value Micrometres) ToNanometres() float64 { 
+	return float64(value * 1000.0)
+}
 
 // Miles (Miles) conversion functions
 type Miles float64
@@ -220,6 +304,14 @@ func (value Miles) ToYards() float64 {
 // ToNauticalMiles converts the supplied Miles value to Nautical Miles
 func (value Miles) ToNauticalMiles() float64 { 
 	return float64(value / 1.15078)
+}
+// ToMicrometres converts the supplied Miles value to Micrometres
+func (value Miles) ToMicrometres() float64 { 
+	return float64(value * 1609344000.0)
+}
+// ToNanometres converts the supplied Miles value to Nanometres
+func (value Miles) ToNanometres() float64 { 
+	return float64(value * 1609344000000.0)
 }
 
 // Millimetres (Millimetres) conversion functions
@@ -257,6 +349,58 @@ func (value Millimetres) ToMiles() float64 {
 func (value Millimetres) ToNauticalMiles() float64 { 
 	return float64(value / 1852000.0)
 }
+// ToMicrometres converts the supplied Millimetres value to Micrometres
+func (value Millimetres) ToMicrometres() float64 { 
+	return float64(value * 1000.0)
+}
+// ToNanometres converts the supplied Millimetres value to Nanometres
+func (value Millimetres) ToNanometres() float64 { 
+	return float64(value * 1.0e+6)
+}
+
+// Nanometres (Nanometres) conversion functions
+type Nanometres float64
+
+// ToMillimetres converts the supplied Nanometres value to Millimetres
+func (value Nanometres) ToMillimetres() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToCentimetres converts the supplied Nanometres value to Centimetres
+func (value Nanometres) ToCentimetres() float64 { 
+	return float64(value / 1.0e+7)
+}
+// ToMetres converts the supplied Nanometres value to Metres
+func (value Nanometres) ToMetres() float64 { 
+	return float64(value / 1.0e+9)
+}
+// ToKilometres converts the supplied Nanometres value to Kilometres
+func (value Nanometres) ToKilometres() float64 { 
+	return float64(value / 1.0e+12)
+}
+// ToInches converts the supplied Nanometres value to Inches
+func (value Nanometres) ToInches() float64 { 
+	return float64(value / 2.54e+7)
+}
+// ToFeet converts the supplied Nanometres value to Feet
+func (value Nanometres) ToFeet() float64 { 
+	return float64(value / 3.048e+8)
+}
+// ToYards converts the supplied Nanometres value to Yards
+func (value Nanometres) ToYards() float64 { 
+	return float64(value / 9.144e+8)
+}
+// ToMiles converts the supplied Nanometres value to Miles
+func (value Nanometres) ToMiles() float64 { 
+	return float64(value / 1609344000000.0)
+}
+// ToNauticalMiles converts the supplied Nanometres value to Nautical Miles
+func (value Nanometres) ToNauticalMiles() float64 { 
+	return float64(value / 1.852e+12)
+}
+// ToMicrometres converts the supplied Nanometres value to Micrometres
+func (value Nanometres) ToMicrometres() float64 { 
+	return float64(value / 1000.0)
+}
 
 // NauticalMiles (Nautical Miles) conversion functions
 type NauticalMiles float64
@@ -293,6 +437,14 @@ func (value NauticalMiles) ToYards() float64 {
 func (value NauticalMiles) ToMiles() float64 { 
 	return float64(value * 1.15078)
 }
+// ToMicrometres converts the supplied Nautical Miles value to Micrometres
+func (value NauticalMiles) ToMicrometres() float64 { 
+	return float64(value * 1.852e+9)
+}
+// ToNanometres converts the supplied Nautical Miles value to Nanometres
+func (value NauticalMiles) ToNanometres() float64 { 
+	return float64(value * 1.852e+12)
+}
 
 // Yards (Yards) conversion functions
 type Yards float64
@@ -328,4 +480,12 @@ func (value Yards) ToMiles() float64 {
 // ToNauticalMiles converts the supplied Yards value to Nautical Miles
 func (value Yards) ToNauticalMiles() float64 { 
 	return float64(value / 2025.37)
+}
+// ToMicrometres converts the supplied Yards value to Micrometres
+func (value Yards) ToMicrometres() float64 { 
+	return float64(value * 914400.0)
+}
+// ToNanometres converts the supplied Yards value to Nanometres
+func (value Yards) ToNanometres() float64 { 
+	return float64(value * 9.144e+8)
 }

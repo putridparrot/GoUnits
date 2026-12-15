@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownFeetPerSecondToMilesPerHour(t * testing.T) {
+func TestConvertKnownFeetPerSecondToMilesPerHour(t *testing.T) {
     if !cmp.Equal(FeetPerSecond.ToMilesPerHour(14.5), 9.886364, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.886364, FeetPerSecond.ToMilesPerHour(14.5));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownFeetPerSecondToMilesPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownFeetPerSecondToKilometresPerHour(t * testing.T) {
+func TestConvertKnownFeetPerSecondToKilometresPerHour(t *testing.T) {
     if !cmp.Equal(FeetPerSecond.ToKilometresPerHour(1.5), 1.64592, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.64592, FeetPerSecond.ToKilometresPerHour(1.5));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownFeetPerSecondToKilometresPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownFeetPerSecondToMetresPerSecond(t * testing.T) {
+func TestConvertKnownFeetPerSecondToMetresPerSecond(t *testing.T) {
     if !cmp.Equal(FeetPerSecond.ToMetresPerSecond(10.8), 3.29184, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.29184, FeetPerSecond.ToMetresPerSecond(10.8));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownFeetPerSecondToMetresPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownFeetPerSecondToKnots(t * testing.T) {
+func TestConvertKnownFeetPerSecondToKnots(t *testing.T) {
     if !cmp.Equal(FeetPerSecond.ToKnots(2.3), 1.36271, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.36271, FeetPerSecond.ToKnots(2.3));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownFeetPerSecondToKnots(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometresPerHourToMilesPerHour(t * testing.T) {
+func TestConvertKnownKilometresPerHourToMilesPerHour(t *testing.T) {
     if !cmp.Equal(KilometresPerHour.ToMilesPerHour(67.0), 41.6319, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 41.6319, KilometresPerHour.ToMilesPerHour(67.0));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownKilometresPerHourToMilesPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometresPerHourToFeetPerSecond(t * testing.T) {
+func TestConvertKnownKilometresPerHourToFeetPerSecond(t *testing.T) {
     if !cmp.Equal(KilometresPerHour.ToFeetPerSecond(5.0), 4.55672, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.55672, KilometresPerHour.ToFeetPerSecond(5.0));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownKilometresPerHourToFeetPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometresPerHourToMetresPerSecond(t * testing.T) {
+func TestConvertKnownKilometresPerHourToMetresPerSecond(t *testing.T) {
     if !cmp.Equal(KilometresPerHour.ToMetresPerSecond(67.0), 18.6111, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 18.6111, KilometresPerHour.ToMetresPerSecond(67.0));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownKilometresPerHourToMetresPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilometresPerHourToKnots(t * testing.T) {
+func TestConvertKnownKilometresPerHourToKnots(t *testing.T) {
     if !cmp.Equal(KilometresPerHour.ToKnots(900.0), 485.961, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 485.961, KilometresPerHour.ToKnots(900.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownKilometresPerHourToKnots(t * testing.T) {
     }
 }
 
-func TestConvertKnownKnotsToMilesPerHour(t * testing.T) {
+func TestConvertKnownKnotsToMilesPerHour(t *testing.T) {
     if !cmp.Equal(Knots.ToMilesPerHour(8.0), 9.20624, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.20624, Knots.ToMilesPerHour(8.0));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownKnotsToMilesPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownKnotsToKilometresPerHour(t * testing.T) {
+func TestConvertKnownKnotsToKilometresPerHour(t *testing.T) {
     if !cmp.Equal(Knots.ToKilometresPerHour(678.0), 1255.66, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1255.66, Knots.ToKilometresPerHour(678.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownKnotsToKilometresPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownKnotsToFeetPerSecond(t * testing.T) {
+func TestConvertKnownKnotsToFeetPerSecond(t *testing.T) {
     if !cmp.Equal(Knots.ToFeetPerSecond(56.0), 94.5174, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 94.5174, Knots.ToFeetPerSecond(56.0));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownKnotsToFeetPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKnotsToMetresPerSecond(t * testing.T) {
+func TestConvertKnownKnotsToMetresPerSecond(t *testing.T) {
     if !cmp.Equal(Knots.ToMetresPerSecond(5.0), 2.57222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.57222, Knots.ToMetresPerSecond(5.0));
     }
@@ -163,7 +163,7 @@ func TestConvertKnownKnotsToMetresPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMetresPerSecondToMilesPerHour(t * testing.T) {
+func TestConvertKnownMetresPerSecondToMilesPerHour(t *testing.T) {
     if !cmp.Equal(MetresPerSecond.ToMilesPerHour(13.0), 29.0802, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 29.0802, MetresPerSecond.ToMilesPerHour(13.0));
     }
@@ -175,7 +175,7 @@ func TestConvertKnownMetresPerSecondToMilesPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownMetresPerSecondToKilometresPerHour(t * testing.T) {
+func TestConvertKnownMetresPerSecondToKilometresPerHour(t *testing.T) {
     if !cmp.Equal(MetresPerSecond.ToKilometresPerHour(800.0), 2880.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2880.0, MetresPerSecond.ToKilometresPerHour(800.0));
     }
@@ -187,7 +187,7 @@ func TestConvertKnownMetresPerSecondToKilometresPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownMetresPerSecondToFeetPerSecond(t * testing.T) {
+func TestConvertKnownMetresPerSecondToFeetPerSecond(t *testing.T) {
     if !cmp.Equal(MetresPerSecond.ToFeetPerSecond(9000.0), 29527.56, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 29527.56, MetresPerSecond.ToFeetPerSecond(9000.0));
     }
@@ -199,7 +199,7 @@ func TestConvertKnownMetresPerSecondToFeetPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMetresPerSecondToKnots(t * testing.T) {
+func TestConvertKnownMetresPerSecondToKnots(t *testing.T) {
     if !cmp.Equal(MetresPerSecond.ToKnots(12.0), 23.3261, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23.3261, MetresPerSecond.ToKnots(12.0));
     }
@@ -211,7 +211,7 @@ func TestConvertKnownMetresPerSecondToKnots(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerHourToKilometresPerHour(t * testing.T) {
+func TestConvertKnownMilesPerHourToKilometresPerHour(t *testing.T) {
     if !cmp.Equal(MilesPerHour.ToKilometresPerHour(345.0), 555.224, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 555.224, MilesPerHour.ToKilometresPerHour(345.0));
     }
@@ -223,7 +223,7 @@ func TestConvertKnownMilesPerHourToKilometresPerHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerHourToFeetPerSecond(t * testing.T) {
+func TestConvertKnownMilesPerHourToFeetPerSecond(t *testing.T) {
     if !cmp.Equal(MilesPerHour.ToFeetPerSecond(0.5), 0.733333, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.733333, MilesPerHour.ToFeetPerSecond(0.5));
     }
@@ -235,7 +235,7 @@ func TestConvertKnownMilesPerHourToFeetPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerHourToMetresPerSecond(t * testing.T) {
+func TestConvertKnownMilesPerHourToMetresPerSecond(t *testing.T) {
     if !cmp.Equal(MilesPerHour.ToMetresPerSecond(4.5), 2.01168, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.01168, MilesPerHour.ToMetresPerSecond(4.5));
     }
@@ -247,7 +247,7 @@ func TestConvertKnownMilesPerHourToMetresPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilesPerHourToKnots(t * testing.T) {
+func TestConvertKnownMilesPerHourToKnots(t *testing.T) {
     if !cmp.Equal(MilesPerHour.ToKnots(30.0), 26.0693, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 26.0693, MilesPerHour.ToKnots(30.0));
     }

@@ -71,7 +71,7 @@ func (value CubicFeet) ToUSFluidOunces() float64 {
 }
 // ToUSCups converts the supplied Cubic Feet value to US Cups
 func (value CubicFeet) ToUSCups() float64 { 
-	return float64(value * 117.987)
+	return float64(value * 119.68831168831169)
 }
 // ToCubicMetres converts the supplied Cubic Feet value to Cubic Metres
 func (value CubicFeet) ToCubicMetres() float64 { 
@@ -151,7 +151,7 @@ func (value CubicInches) ToUSFluidOunces() float64 {
 }
 // ToUSCups converts the supplied Cubic Inches value to US Cups
 func (value CubicInches) ToUSCups() float64 { 
-	return float64(value / 14.6457)
+	return float64(value / 14.4375)
 }
 // ToCubicMetres converts the supplied Cubic Inches value to Cubic Metres
 func (value CubicInches) ToCubicMetres() float64 { 
@@ -231,7 +231,7 @@ func (value CubicMetres) ToUSFluidOunces() float64 {
 }
 // ToUSCups converts the supplied Cubic Metres value to US Cups
 func (value CubicMetres) ToUSCups() float64 { 
-	return float64(value * 4166.67)
+	return float64(value / 0.0002365882365)
 }
 // ToCubicFeet converts the supplied Cubic Metres value to Cubic Feet
 func (value CubicMetres) ToCubicFeet() float64 { 
@@ -711,7 +711,7 @@ func (value OilBarrels) ToUSFluidOunces() float64 {
 }
 // ToUSCups converts the supplied Oil Barrels value to US Cups
 func (value OilBarrels) ToUSCups() float64 { 
-	return float64(value * 662.447)
+	return float64(value * 672.0)
 }
 // ToCubicMetres converts the supplied Oil Barrels value to Cubic Metres
 func (value OilBarrels) ToCubicMetres() float64 { 
@@ -1111,19 +1111,19 @@ func (value USCups) ToUSFluidOunces() float64 {
 }
 // ToCubicMetres converts the supplied US Cups value to Cubic Metres
 func (value USCups) ToCubicMetres() float64 { 
-	return float64(value / 4166.67)
+	return float64(value * 0.0002365882365)
 }
 // ToCubicFeet converts the supplied US Cups value to Cubic Feet
 func (value USCups) ToCubicFeet() float64 { 
-	return float64(value / 117.987)
+	return float64(value / 119.68831168831169)
 }
 // ToCubicInches converts the supplied US Cups value to Cubic Inches
 func (value USCups) ToCubicInches() float64 { 
-	return float64(value * 14.6457)
+	return float64(value * 14.4375)
 }
 // ToOilBarrels converts the supplied US Cups value to Oil Barrels
 func (value USCups) ToOilBarrels() float64 { 
-	return float64(value / 662.447)
+	return float64(value / 672.0)
 }
 
 // USFluidOunces (US Fluid Ounces) conversion functions

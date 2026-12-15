@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownLumenHourToTalbot(t * testing.T) {
+func TestConvertKnownLumenHourToTalbot(t *testing.T) {
     if !cmp.Equal(LumenHour.ToTalbot(9.0), 32400.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 32400.0, LumenHour.ToTalbot(9.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownLumenHourToTalbot(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenHourToLumenMinute(t * testing.T) {
+func TestConvertKnownLumenHourToLumenMinute(t *testing.T) {
     if !cmp.Equal(LumenHour.ToLumenMinute(1.2), 72.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 72.0, LumenHour.ToLumenMinute(1.2));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownLumenHourToLumenMinute(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenHourToLumenSecond(t * testing.T) {
+func TestConvertKnownLumenHourToLumenSecond(t *testing.T) {
     if !cmp.Equal(LumenHour.ToLumenSecond(109.0), 392400.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 392400.0, LumenHour.ToLumenSecond(109.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownLumenHourToLumenSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenMinuteToTalbot(t * testing.T) {
+func TestConvertKnownLumenMinuteToTalbot(t *testing.T) {
     if !cmp.Equal(LumenMinute.ToTalbot(0.7), 42.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 42.0, LumenMinute.ToTalbot(0.7));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownLumenMinuteToTalbot(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenMinuteToLumenHour(t * testing.T) {
+func TestConvertKnownLumenMinuteToLumenHour(t *testing.T) {
     if !cmp.Equal(LumenMinute.ToLumenHour(89.0), 1.4833, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.4833, LumenMinute.ToLumenHour(89.0));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownLumenMinuteToLumenHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenMinuteToLumenSecond(t * testing.T) {
+func TestConvertKnownLumenMinuteToLumenSecond(t *testing.T) {
     if !cmp.Equal(LumenMinute.ToLumenSecond(0.123), 7.38, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.38, LumenMinute.ToLumenSecond(0.123));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownLumenMinuteToLumenSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenSecondToTalbot(t * testing.T) {
+func TestConvertKnownLumenSecondToTalbot(t *testing.T) {
     if !cmp.Equal(LumenSecond.ToTalbot(190.0), 190.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 190.0, LumenSecond.ToTalbot(190.0));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownLumenSecondToTalbot(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenSecondToLumenHour(t * testing.T) {
+func TestConvertKnownLumenSecondToLumenHour(t *testing.T) {
     if !cmp.Equal(LumenSecond.ToLumenHour(190.0), 0.052778, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.052778, LumenSecond.ToLumenHour(190.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownLumenSecondToLumenHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownLumenSecondToLumenMinute(t * testing.T) {
+func TestConvertKnownLumenSecondToLumenMinute(t *testing.T) {
     if !cmp.Equal(LumenSecond.ToLumenMinute(10900.0), 181.6667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 181.6667, LumenSecond.ToLumenMinute(10900.0));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownLumenSecondToLumenMinute(t * testing.T) {
     }
 }
 
-func TestConvertKnownTalbotToLumenSecond(t * testing.T) {
+func TestConvertKnownTalbotToLumenSecond(t *testing.T) {
     if !cmp.Equal(Talbot.ToLumenSecond(100.0), 100.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 100.0, Talbot.ToLumenSecond(100.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownTalbotToLumenSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTalbotToLumenHour(t * testing.T) {
+func TestConvertKnownTalbotToLumenHour(t *testing.T) {
     if !cmp.Equal(Talbot.ToLumenHour(800.0), 0.222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.222, Talbot.ToLumenHour(800.0));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownTalbotToLumenHour(t * testing.T) {
     }
 }
 
-func TestConvertKnownTalbotToLumenMinute(t * testing.T) {
+func TestConvertKnownTalbotToLumenMinute(t *testing.T) {
     if !cmp.Equal(Talbot.ToLumenMinute(900.0), 15.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15.0, Talbot.ToLumenMinute(900.0));
     }

@@ -83,7 +83,7 @@ func (value Calories) ToFootPounds() float64 {
 }
 // ToElectronvolts converts the supplied Calories value to Electronvolts
 func (value Calories) ToElectronvolts() float64 { 
-	return float64(value * 2.6131936951817e+19)
+	return float64(value * 2.6114473967543831e+19)
 }
 
 // Electronvolts (Electronvolts) conversion functions
@@ -95,7 +95,7 @@ func (value Electronvolts) ToKilojoules() float64 {
 }
 // ToKilocalories converts the supplied Electronvolts value to Kilocalories
 func (value Electronvolts) ToKilocalories() float64 { 
-	return float64(value / 26131952998320305078272.00)
+	return float64(value / 2.6114473967543831e+22)
 }
 // ToJoules converts the supplied Electronvolts value to Joules
 func (value Electronvolts) ToJoules() float64 { 
@@ -107,11 +107,11 @@ func (value Electronvolts) ToBtu() float64 {
 }
 // ToCalories converts the supplied Electronvolts value to Calories
 func (value Electronvolts) ToCalories() float64 { 
-	return float64(value / 2.6131936951817e+19)
+	return float64(value / 2.6114473967543831e+19)
 }
 // ToUSTherms converts the supplied Electronvolts value to US Therms
 func (value Electronvolts) ToUSTherms() float64 { 
-	return float64(value / 6.5835660010911e+26)
+	return float64(value / 6.5835687377775102e+26)
 }
 // ToWattHours converts the supplied Electronvolts value to Watt Hours
 func (value Electronvolts) ToWattHours() float64 { 
@@ -151,7 +151,7 @@ func (value FootPounds) ToCalories() float64 {
 }
 // ToUSTherms converts the supplied Foot Pounds value to US Therms
 func (value FootPounds) ToUSTherms() float64 { 
-	return float64(value / 77816937.099186)
+	return float64(value / 77798350.530625661)
 }
 // ToWattHours converts the supplied Foot Pounds value to Watt Hours
 func (value FootPounds) ToWattHours() float64 { 
@@ -243,7 +243,7 @@ func (value Kilocalories) ToFootPounds() float64 {
 }
 // ToElectronvolts converts the supplied Kilocalories value to Electronvolts
 func (value Kilocalories) ToElectronvolts() float64 { 
-	return float64(value * 26131952998320305078272.00)
+	return float64(value * 2.6114473967543831e+22)
 }
 
 // Kilojoules (Kilojoules) conversion functions
@@ -267,7 +267,7 @@ func (value Kilojoules) ToCalories() float64 {
 }
 // ToUSTherms converts the supplied Kilojoules value to US Therms
 func (value Kilojoules) ToUSTherms() float64 { 
-	return float64(value / 105480.04)
+	return float64(value / 105480.4)
 }
 // ToWattHours converts the supplied Kilojoules value to Watt Hours
 func (value Kilojoules) ToWattHours() float64 { 
@@ -331,7 +331,7 @@ type USTherms float64
 
 // ToKilojoules converts the supplied US Therms value to Kilojoules
 func (value USTherms) ToKilojoules() float64 { 
-	return float64(value * 105480.04)
+	return float64(value * 105480.4)
 }
 // ToKilocalories converts the supplied US Therms value to Kilocalories
 func (value USTherms) ToKilocalories() float64 { 
@@ -359,11 +359,11 @@ func (value USTherms) ToKilowattHours() float64 {
 }
 // ToFootPounds converts the supplied US Therms value to Foot Pounds
 func (value USTherms) ToFootPounds() float64 { 
-	return float64(value * 77816937.099186)
+	return float64(value * 77798350.530625661)
 }
 // ToElectronvolts converts the supplied US Therms value to Electronvolts
 func (value USTherms) ToElectronvolts() float64 { 
-	return float64(value * 6.5835660010911e+26)
+	return float64(value * 6.5835687377775102e+26)
 }
 
 // WattHours (Watt Hours) conversion functions

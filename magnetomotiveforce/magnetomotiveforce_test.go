@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownAmpereturnsToGilberts(t * testing.T) {
+func TestConvertKnownAmpereturnsToGilberts(t *testing.T) {
     if !cmp.Equal(Ampereturns.ToGilberts(400.0), 502.6548248, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 502.6548248, Ampereturns.ToGilberts(400.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownAmpereturnsToGilberts(t * testing.T) {
     }
 }
 
-func TestConvertKnownGilbertsToAmpereturns(t * testing.T) {
+func TestConvertKnownGilbertsToAmpereturns(t *testing.T) {
     if !cmp.Equal(Gilberts.ToAmpereturns(0.8), 0.6366197721, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.6366197721, Gilberts.ToAmpereturns(0.8));
     }

@@ -11,11 +11,11 @@ type Gigahertz float64
 
 // ToHertz converts the supplied Gigahertz value to Hertz
 func (value Gigahertz) ToHertz() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToKilohertz converts the supplied Gigahertz value to Kilohertz
 func (value Gigahertz) ToKilohertz() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToMegahertz converts the supplied Gigahertz value to Megahertz
 func (value Gigahertz) ToMegahertz() float64 { 
@@ -31,11 +31,11 @@ func (value Hertz) ToKilohertz() float64 {
 }
 // ToMegahertz converts the supplied Hertz value to Megahertz
 func (value Hertz) ToMegahertz() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToGigahertz converts the supplied Hertz value to Gigahertz
 func (value Hertz) ToGigahertz() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
 }
 
 // Kilohertz (Kilohertz) conversion functions
@@ -51,7 +51,7 @@ func (value Kilohertz) ToMegahertz() float64 {
 }
 // ToGigahertz converts the supplied Kilohertz value to Gigahertz
 func (value Kilohertz) ToGigahertz() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 
 // Megahertz (Megahertz) conversion functions
@@ -59,7 +59,7 @@ type Megahertz float64
 
 // ToHertz converts the supplied Megahertz value to Hertz
 func (value Megahertz) ToHertz() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToKilohertz converts the supplied Megahertz value to Kilohertz
 func (value Megahertz) ToKilohertz() float64 { 
