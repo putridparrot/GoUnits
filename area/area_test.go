@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownAcresToSquareKilometres(t * testing.T) {
+func TestConvertKnownAcresToSquareKilometres(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareKilometres(100.0), 0.404686, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.404686, Acres.ToSquareKilometres(100.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownAcresToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToSquareMetres(t * testing.T) {
+func TestConvertKnownAcresToSquareMetres(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareMetres(1.2), 4856.23, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4856.23, Acres.ToSquareMetres(1.2));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownAcresToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToSquareMiles(t * testing.T) {
+func TestConvertKnownAcresToSquareMiles(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareMiles(1009.0), 1.576562, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.576562, Acres.ToSquareMiles(1009.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownAcresToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToSquareYards(t * testing.T) {
+func TestConvertKnownAcresToSquareYards(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareYards(3.4), 16456.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16456.0, Acres.ToSquareYards(3.4));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownAcresToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToSquareFeet(t * testing.T) {
+func TestConvertKnownAcresToSquareFeet(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareFeet(0.01), 435.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 435.6, Acres.ToSquareFeet(0.01));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownAcresToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToSquareInches(t * testing.T) {
+func TestConvertKnownAcresToSquareInches(t *testing.T) {
     if !cmp.Equal(Acres.ToSquareInches(0.09), 564537.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 564537.6, Acres.ToSquareInches(0.09));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownAcresToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownAcresToHectares(t * testing.T) {
+func TestConvertKnownAcresToHectares(t *testing.T) {
     if !cmp.Equal(Acres.ToHectares(1109.0), 448.7964, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 448.7964, Acres.ToHectares(1109.0));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownAcresToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareKilometres(t * testing.T) {
+func TestConvertKnownHectaresToSquareKilometres(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareKilometres(15000.0), 150.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 150.0, Hectares.ToSquareKilometres(15000.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownHectaresToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareMetres(t * testing.T) {
+func TestConvertKnownHectaresToSquareMetres(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareMetres(1.4), 14000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14000.0, Hectares.ToSquareMetres(1.4));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownHectaresToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareMiles(t * testing.T) {
+func TestConvertKnownHectaresToSquareMiles(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareMiles(1102.0), 4.254846, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.254846, Hectares.ToSquareMiles(1102.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownHectaresToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareYards(t * testing.T) {
+func TestConvertKnownHectaresToSquareYards(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareYards(1.2), 14351.8805556, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14351.8805556, Hectares.ToSquareYards(1.2));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownHectaresToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareFeet(t * testing.T) {
+func TestConvertKnownHectaresToSquareFeet(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareFeet(3.4), 365972.599, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 365972.599, Hectares.ToSquareFeet(3.4));
     }
@@ -163,7 +163,7 @@ func TestConvertKnownHectaresToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToSquareInches(t * testing.T) {
+func TestConvertKnownHectaresToSquareInches(t *testing.T) {
     if !cmp.Equal(Hectares.ToSquareInches(0.009), 139500.28, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 139500.28, Hectares.ToSquareInches(0.009));
     }
@@ -175,7 +175,7 @@ func TestConvertKnownHectaresToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownHectaresToAcres(t * testing.T) {
+func TestConvertKnownHectaresToAcres(t *testing.T) {
     if !cmp.Equal(Hectares.ToAcres(1.2), 2.96526, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.96526, Hectares.ToAcres(1.2));
     }
@@ -187,7 +187,7 @@ func TestConvertKnownHectaresToAcres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToSquareKilometres(t * testing.T) {
+func TestConvertKnownSquareFeetToSquareKilometres(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToSquareKilometres(88997766.0), 8.2681630146, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.2681630146, SquareFeet.ToSquareKilometres(88997766.0));
     }
@@ -199,7 +199,7 @@ func TestConvertKnownSquareFeetToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToSquareMetres(t * testing.T) {
+func TestConvertKnownSquareFeetToSquareMetres(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToSquareMetres(900.0), 83.6127, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 83.6127, SquareFeet.ToSquareMetres(900.0));
     }
@@ -211,7 +211,7 @@ func TestConvertKnownSquareFeetToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToSquareMiles(t * testing.T) {
+func TestConvertKnownSquareFeetToSquareMiles(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToSquareMiles(12000000.0), 0.43044077135, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.43044077135, SquareFeet.ToSquareMiles(12000000.0));
     }
@@ -223,7 +223,7 @@ func TestConvertKnownSquareFeetToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToSquareYards(t * testing.T) {
+func TestConvertKnownSquareFeetToSquareYards(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToSquareYards(909.0), 101.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 101.0, SquareFeet.ToSquareYards(909.0));
     }
@@ -235,7 +235,7 @@ func TestConvertKnownSquareFeetToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToSquareInches(t * testing.T) {
+func TestConvertKnownSquareFeetToSquareInches(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToSquareInches(6.7), 964.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 964.8, SquareFeet.ToSquareInches(6.7));
     }
@@ -247,7 +247,7 @@ func TestConvertKnownSquareFeetToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToHectares(t * testing.T) {
+func TestConvertKnownSquareFeetToHectares(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToHectares(90000.0), 0.83612736, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.83612736, SquareFeet.ToHectares(90000.0));
     }
@@ -259,7 +259,7 @@ func TestConvertKnownSquareFeetToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareFeetToAcres(t * testing.T) {
+func TestConvertKnownSquareFeetToAcres(t *testing.T) {
     if !cmp.Equal(SquareFeet.ToAcres(90000.0), 2.0661157, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.0661157, SquareFeet.ToAcres(90000.0));
     }
@@ -271,19 +271,19 @@ func TestConvertKnownSquareFeetToAcres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareInchesToSquareKilometres(t * testing.T) {
+func TestConvertKnownSquareInchesToSquareKilometres(t *testing.T) {
     if !cmp.Equal(SquareInches.ToSquareKilometres(678900000.0), 0.437999124, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.437999124, SquareInches.ToSquareKilometres(678900000.0));
     }
     if !cmp.Equal(SquareInches.ToSquareKilometres(10000000000.0), 6.4516, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.4516, SquareInches.ToSquareKilometres(10000000000.0));
     }
-    if !cmp.Equal(SquareInches.ToSquareKilometres(9e12), 5806.44, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 5806.44, SquareInches.ToSquareKilometres(9e12));
+    if !cmp.Equal(SquareInches.ToSquareKilometres(9.0e12), 5806.44, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5806.44, SquareInches.ToSquareKilometres(9.0e12));
     }
 }
 
-func TestConvertKnownSquareInchesToSquareMetres(t * testing.T) {
+func TestConvertKnownSquareInchesToSquareMetres(t *testing.T) {
     if !cmp.Equal(SquareInches.ToSquareMetres(1090.0), 0.7032244, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.7032244, SquareInches.ToSquareMetres(1090.0));
     }
@@ -295,31 +295,31 @@ func TestConvertKnownSquareInchesToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareInchesToSquareMiles(t * testing.T) {
+func TestConvertKnownSquareInchesToSquareMiles(t *testing.T) {
     if !cmp.Equal(SquareInches.ToSquareMiles(1007008000.0), 0.2508433450668, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2508433450668, SquareInches.ToSquareMiles(1007008000.0));
     }
     if !cmp.Equal(SquareInches.ToSquareMiles(1.2e12), 298.9172023262932, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 298.9172023262932, SquareInches.ToSquareMiles(1.2e12));
     }
-    if !cmp.Equal(SquareInches.ToSquareMiles(250e7), 0.6227441715131, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.6227441715131, SquareInches.ToSquareMiles(250e7));
+    if !cmp.Equal(SquareInches.ToSquareMiles(250.0e7), 0.6227441715131, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 0.6227441715131, SquareInches.ToSquareMiles(250.0e7));
     }
 }
 
-func TestConvertKnownSquareInchesToSquareYards(t * testing.T) {
+func TestConvertKnownSquareInchesToSquareYards(t *testing.T) {
     if !cmp.Equal(SquareInches.ToSquareYards(900.0), 0.694444, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.694444, SquareInches.ToSquareYards(900.0));
     }
     if !cmp.Equal(SquareInches.ToSquareYards(15000.0), 11.574074, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.574074, SquareInches.ToSquareYards(15000.0));
     }
-    if !cmp.Equal(SquareInches.ToSquareYards(3e6), 2314.814815, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 2314.814815, SquareInches.ToSquareYards(3e6));
+    if !cmp.Equal(SquareInches.ToSquareYards(3.0e6), 2314.814815, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2314.814815, SquareInches.ToSquareYards(3.0e6));
     }
 }
 
-func TestConvertKnownSquareInchesToSquareFeet(t * testing.T) {
+func TestConvertKnownSquareInchesToSquareFeet(t *testing.T) {
     if !cmp.Equal(SquareInches.ToSquareFeet(34.0), 0.236111, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.236111, SquareInches.ToSquareFeet(34.0));
     }
@@ -331,7 +331,7 @@ func TestConvertKnownSquareInchesToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareInchesToHectares(t * testing.T) {
+func TestConvertKnownSquareInchesToHectares(t *testing.T) {
     if !cmp.Equal(SquareInches.ToHectares(9000000.0), 0.580644, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.580644, SquareInches.ToHectares(9000000.0));
     }
@@ -343,19 +343,19 @@ func TestConvertKnownSquareInchesToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareInchesToAcres(t * testing.T) {
+func TestConvertKnownSquareInchesToAcres(t *testing.T) {
     if !cmp.Equal(SquareInches.ToAcres(900100.0), 0.143496199, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.143496199, SquareInches.ToAcres(900100.0));
     }
-    if !cmp.Equal(SquareInches.ToAcres(5e6), 0.7971125395, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.7971125395, SquareInches.ToAcres(5e6));
+    if !cmp.Equal(SquareInches.ToAcres(5.0e6), 0.7971125395, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 0.7971125395, SquareInches.ToAcres(5.0e6));
     }
     if !cmp.Equal(SquareInches.ToAcres(12345678.0), 1.9681789486, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.9681789486, SquareInches.ToAcres(12345678.0));
     }
 }
 
-func TestConvertKnownSquareKilometresToSquareMetres(t * testing.T) {
+func TestConvertKnownSquareKilometresToSquareMetres(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToSquareMetres(0.12), 120000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 120000.0, SquareKilometres.ToSquareMetres(0.12));
     }
@@ -367,7 +367,7 @@ func TestConvertKnownSquareKilometresToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToSquareMiles(t * testing.T) {
+func TestConvertKnownSquareKilometresToSquareMiles(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToSquareMiles(492.098), 190.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 190.0, SquareKilometres.ToSquareMiles(492.098));
     }
@@ -379,7 +379,7 @@ func TestConvertKnownSquareKilometresToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToSquareYards(t * testing.T) {
+func TestConvertKnownSquareKilometresToSquareYards(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToSquareYards(0.158028071), 189000.0005, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 189000.0005, SquareKilometres.ToSquareYards(0.158028071));
     }
@@ -391,7 +391,7 @@ func TestConvertKnownSquareKilometresToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToSquareFeet(t * testing.T) {
+func TestConvertKnownSquareKilometresToSquareFeet(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToSquareFeet(0.009), 96875.194, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 96875.194, SquareKilometres.ToSquareFeet(0.009));
     }
@@ -403,7 +403,7 @@ func TestConvertKnownSquareKilometresToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToSquareInches(t * testing.T) {
+func TestConvertKnownSquareKilometresToSquareInches(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToSquareInches(0.0008), 1240002.48, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1240002.48, SquareKilometres.ToSquareInches(0.0008));
     }
@@ -415,7 +415,7 @@ func TestConvertKnownSquareKilometresToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToHectares(t * testing.T) {
+func TestConvertKnownSquareKilometresToHectares(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToHectares(190.0), 19000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 19000.0, SquareKilometres.ToHectares(190.0));
     }
@@ -427,7 +427,7 @@ func TestConvertKnownSquareKilometresToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareKilometresToAcres(t * testing.T) {
+func TestConvertKnownSquareKilometresToAcres(t *testing.T) {
     if !cmp.Equal(SquareKilometres.ToAcres(30.393962), 7510.4999900100, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7510.4999900100, SquareKilometres.ToAcres(30.393962));
     }
@@ -439,7 +439,7 @@ func TestConvertKnownSquareKilometresToAcres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToSquareKilometres(t * testing.T) {
+func TestConvertKnownSquareMetresToSquareKilometres(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToSquareKilometres(19000.0), 0.019, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.019, SquareMetres.ToSquareKilometres(19000.0));
     }
@@ -451,7 +451,7 @@ func TestConvertKnownSquareMetresToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToSquareMiles(t * testing.T) {
+func TestConvertKnownSquareMetresToSquareMiles(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToSquareMiles(190009.0), 0.073362885, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.073362885, SquareMetres.ToSquareMiles(190009.0));
     }
@@ -463,7 +463,7 @@ func TestConvertKnownSquareMetresToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToSquareYards(t * testing.T) {
+func TestConvertKnownSquareMetresToSquareYards(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToSquareYards(5.0), 5.97995, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.97995, SquareMetres.ToSquareYards(5.0));
     }
@@ -475,7 +475,7 @@ func TestConvertKnownSquareMetresToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToSquareFeet(t * testing.T) {
+func TestConvertKnownSquareMetresToSquareFeet(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToSquareFeet(90.0), 968.7519375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 968.7519375, SquareMetres.ToSquareFeet(90.0));
     }
@@ -487,7 +487,7 @@ func TestConvertKnownSquareMetresToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToSquareInches(t * testing.T) {
+func TestConvertKnownSquareMetresToSquareInches(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToSquareInches(8.0), 12400.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12400.0, SquareMetres.ToSquareInches(8.0));
     }
@@ -499,7 +499,7 @@ func TestConvertKnownSquareMetresToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToHectares(t * testing.T) {
+func TestConvertKnownSquareMetresToHectares(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToHectares(1234.0), 0.1234, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1234, SquareMetres.ToHectares(1234.0));
     }
@@ -511,7 +511,7 @@ func TestConvertKnownSquareMetresToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMetresToAcres(t * testing.T) {
+func TestConvertKnownSquareMetresToAcres(t *testing.T) {
     if !cmp.Equal(SquareMetres.ToAcres(986.0), 0.243646, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.243646, SquareMetres.ToAcres(986.0));
     }
@@ -523,7 +523,7 @@ func TestConvertKnownSquareMetresToAcres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToSquareKilometres(t * testing.T) {
+func TestConvertKnownSquareMilesToSquareKilometres(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToSquareKilometres(3.0), 7.76996, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.76996, SquareMiles.ToSquareKilometres(3.0));
     }
@@ -535,7 +535,7 @@ func TestConvertKnownSquareMilesToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToSquareMetres(t * testing.T) {
+func TestConvertKnownSquareMilesToSquareMetres(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToSquareMetres(0.009), 23309.893, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23309.893, SquareMiles.ToSquareMetres(0.009));
     }
@@ -547,7 +547,7 @@ func TestConvertKnownSquareMilesToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToSquareYards(t * testing.T) {
+func TestConvertKnownSquareMilesToSquareYards(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToSquareYards(0.01), 30976.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30976.0, SquareMiles.ToSquareYards(0.01));
     }
@@ -559,7 +559,7 @@ func TestConvertKnownSquareMilesToSquareYards(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToSquareFeet(t * testing.T) {
+func TestConvertKnownSquareMilesToSquareFeet(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToSquareFeet(0.01), 278784.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 278784.0, SquareMiles.ToSquareFeet(0.01));
     }
@@ -571,7 +571,7 @@ func TestConvertKnownSquareMilesToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToSquareInches(t * testing.T) {
+func TestConvertKnownSquareMilesToSquareInches(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToSquareInches(0.0001), 401448.96, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 401448.96, SquareMiles.ToSquareInches(0.0001));
     }
@@ -583,7 +583,7 @@ func TestConvertKnownSquareMilesToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToHectares(t * testing.T) {
+func TestConvertKnownSquareMilesToHectares(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToHectares(100.0), 25899.881103, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 25899.881103, SquareMiles.ToHectares(100.0));
     }
@@ -595,7 +595,7 @@ func TestConvertKnownSquareMilesToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareMilesToAcres(t * testing.T) {
+func TestConvertKnownSquareMilesToAcres(t *testing.T) {
     if !cmp.Equal(SquareMiles.ToAcres(2.0), 1280.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1280.0, SquareMiles.ToAcres(2.0));
     }
@@ -607,7 +607,7 @@ func TestConvertKnownSquareMilesToAcres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToSquareKilometres(t * testing.T) {
+func TestConvertKnownSquareYardsToSquareKilometres(t *testing.T) {
     if !cmp.Equal(SquareYards.ToSquareKilometres(900000.0), 0.752514624, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.752514624, SquareYards.ToSquareKilometres(900000.0));
     }
@@ -619,7 +619,7 @@ func TestConvertKnownSquareYardsToSquareKilometres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToSquareMetres(t * testing.T) {
+func TestConvertKnownSquareYardsToSquareMetres(t *testing.T) {
     if !cmp.Equal(SquareYards.ToSquareMetres(700.0), 585.289, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 585.289, SquareYards.ToSquareMetres(700.0));
     }
@@ -631,7 +631,7 @@ func TestConvertKnownSquareYardsToSquareMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToSquareMiles(t * testing.T) {
+func TestConvertKnownSquareYardsToSquareMiles(t *testing.T) {
     if !cmp.Equal(SquareYards.ToSquareMiles(98700.0), 0.031863378, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.031863378, SquareYards.ToSquareMiles(98700.0));
     }
@@ -643,7 +643,7 @@ func TestConvertKnownSquareYardsToSquareMiles(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToSquareFeet(t * testing.T) {
+func TestConvertKnownSquareYardsToSquareFeet(t *testing.T) {
     if !cmp.Equal(SquareYards.ToSquareFeet(12.0), 108.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 108.0, SquareYards.ToSquareFeet(12.0));
     }
@@ -655,7 +655,7 @@ func TestConvertKnownSquareYardsToSquareFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToSquareInches(t * testing.T) {
+func TestConvertKnownSquareYardsToSquareInches(t *testing.T) {
     if !cmp.Equal(SquareYards.ToSquareInches(56.7), 73483.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 73483.2, SquareYards.ToSquareInches(56.7));
     }
@@ -667,7 +667,7 @@ func TestConvertKnownSquareYardsToSquareInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToHectares(t * testing.T) {
+func TestConvertKnownSquareYardsToHectares(t *testing.T) {
     if !cmp.Equal(SquareYards.ToHectares(10090.0), 0.84365251, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.84365251, SquareYards.ToHectares(10090.0));
     }
@@ -679,7 +679,7 @@ func TestConvertKnownSquareYardsToHectares(t * testing.T) {
     }
 }
 
-func TestConvertKnownSquareYardsToAcres(t * testing.T) {
+func TestConvertKnownSquareYardsToAcres(t *testing.T) {
     if !cmp.Equal(SquareYards.ToAcres(1000.0), 0.206612, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.206612, SquareYards.ToAcres(1000.0));
     }

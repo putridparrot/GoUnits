@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownDynesToNewtons(t * testing.T) {
+func TestConvertKnownDynesToNewtons(t *testing.T) {
     if !cmp.Equal(Dynes.ToNewtons(900.0), 0.009, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.009, Dynes.ToNewtons(900.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownDynesToNewtons(t * testing.T) {
     }
 }
 
-func TestConvertKnownDynesToPoundals(t * testing.T) {
+func TestConvertKnownDynesToPoundals(t *testing.T) {
     if !cmp.Equal(Dynes.ToPoundals(10099.0), 0.73046207, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.73046207, Dynes.ToPoundals(10099.0));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownDynesToPoundals(t * testing.T) {
     }
 }
 
-func TestConvertKnownDynesToKilogramforce(t * testing.T) {
+func TestConvertKnownDynesToKilogramforce(t *testing.T) {
     if !cmp.Equal(Dynes.ToKilogramforce(123456.0), 0.125890085, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.125890085, Dynes.ToKilogramforce(123456.0));
     }
@@ -55,7 +55,31 @@ func TestConvertKnownDynesToKilogramforce(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramforceToNewtons(t * testing.T) {
+func TestConvertKnownDynesToPoundsForce(t *testing.T) {
+    if !cmp.Equal(Dynes.ToPoundsForce(812500.0), 1.826572662685, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.826572662685, Dynes.ToPoundsForce(812500.0));
+    }
+    if !cmp.Equal(Dynes.ToPoundsForce(4219500.0), 9.485813354092, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.485813354092, Dynes.ToPoundsForce(4219500.0));
+    }
+    if !cmp.Equal(Dynes.ToPoundsForce(1.1e+6), 2.472898374097, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.472898374097, Dynes.ToPoundsForce(1.1e+6));
+    }
+}
+
+func TestConvertKnownDynesToKilonewtons(t *testing.T) {
+    if !cmp.Equal(Dynes.ToKilonewtons(6.7e+8), 6.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7, Dynes.ToKilonewtons(6.7e+8));
+    }
+    if !cmp.Equal(Dynes.ToKilonewtons(1.234e+8), 1.234, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.234, Dynes.ToKilonewtons(1.234e+8));
+    }
+    if !cmp.Equal(Dynes.ToKilonewtons(3.66e+8), 3.66, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.66, Dynes.ToKilonewtons(3.66e+8));
+    }
+}
+
+func TestConvertKnownKilogramforceToNewtons(t *testing.T) {
     if !cmp.Equal(Kilogramforce.ToNewtons(16.0), 156.906, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 156.906, Kilogramforce.ToNewtons(16.0));
     }
@@ -67,7 +91,7 @@ func TestConvertKnownKilogramforceToNewtons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramforceToDynes(t * testing.T) {
+func TestConvertKnownKilogramforceToDynes(t *testing.T) {
     if !cmp.Equal(Kilogramforce.ToDynes(0.1), 98066.5, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 98066.5, Kilogramforce.ToDynes(0.1));
     }
@@ -79,7 +103,7 @@ func TestConvertKnownKilogramforceToDynes(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramforceToPoundals(t * testing.T) {
+func TestConvertKnownKilogramforceToPoundals(t *testing.T) {
     if !cmp.Equal(Kilogramforce.ToPoundals(2.0), 141.863, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 141.863, Kilogramforce.ToPoundals(2.0));
     }
@@ -91,7 +115,91 @@ func TestConvertKnownKilogramforceToPoundals(t * testing.T) {
     }
 }
 
-func TestConvertKnownNewtonsToDynes(t * testing.T) {
+func TestConvertKnownKilogramforceToPoundsForce(t *testing.T) {
+    if !cmp.Equal(Kilogramforce.ToPoundsForce(150.0), 330.6933932773, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 330.6933932773, Kilogramforce.ToPoundsForce(150.0));
+    }
+    if !cmp.Equal(Kilogramforce.ToPoundsForce(3.3), 7.275254652101, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.275254652101, Kilogramforce.ToPoundsForce(3.3));
+    }
+    if !cmp.Equal(Kilogramforce.ToPoundsForce(71.3), 157.1895929378, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 157.1895929378, Kilogramforce.ToPoundsForce(71.3));
+    }
+}
+
+func TestConvertKnownKilogramforceToKilonewtons(t *testing.T) {
+    if !cmp.Equal(Kilogramforce.ToKilonewtons(366.0), 3.5892339, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.5892339, Kilogramforce.ToKilonewtons(366.0));
+    }
+    if !cmp.Equal(Kilogramforce.ToKilonewtons(987.6), 9.68504754, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.68504754, Kilogramforce.ToKilonewtons(987.6));
+    }
+    if !cmp.Equal(Kilogramforce.ToKilonewtons(713.0), 6.99214145, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.99214145, Kilogramforce.ToKilonewtons(713.0));
+    }
+}
+
+func TestConvertKnownKilonewtonsToNewtons(t *testing.T) {
+    if !cmp.Equal(Kilonewtons.ToNewtons(25.0), 25000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25000.0, Kilonewtons.ToNewtons(25.0));
+    }
+    if !cmp.Equal(Kilonewtons.ToNewtons(12.0), 12000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12000.0, Kilonewtons.ToNewtons(12.0));
+    }
+    if !cmp.Equal(Kilonewtons.ToNewtons(150.0), 150000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 150000.0, Kilonewtons.ToNewtons(150.0));
+    }
+}
+
+func TestConvertKnownKilonewtonsToDynes(t *testing.T) {
+    if !cmp.Equal(Kilonewtons.ToDynes(0.001234), 123400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 123400.0, Kilonewtons.ToDynes(0.001234));
+    }
+    if !cmp.Equal(Kilonewtons.ToDynes(0.00713), 713000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 713000.0, Kilonewtons.ToDynes(0.00713));
+    }
+    if !cmp.Equal(Kilonewtons.ToDynes(0.0025), 250000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 250000.0, Kilonewtons.ToDynes(0.0025));
+    }
+}
+
+func TestConvertKnownKilonewtonsToPoundals(t *testing.T) {
+    if !cmp.Equal(Kilonewtons.ToPoundals(1.1), 7956.315236331, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7956.315236331, Kilonewtons.ToPoundals(1.1));
+    }
+    if !cmp.Equal(Kilonewtons.ToPoundals(123.4), 892553.9092393, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 892553.9092393, Kilonewtons.ToPoundals(123.4));
+    }
+    if !cmp.Equal(Kilonewtons.ToPoundals(7.89), 57068.47928605, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 57068.47928605, Kilonewtons.ToPoundals(7.89));
+    }
+}
+
+func TestConvertKnownKilonewtonsToKilogramforce(t *testing.T) {
+    if !cmp.Equal(Kilonewtons.ToKilogramforce(6.7), 683.2098626952, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 683.2098626952, Kilonewtons.ToKilogramforce(6.7));
+    }
+    if !cmp.Equal(Kilonewtons.ToKilogramforce(64.0), 6526.183763059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6526.183763059, Kilonewtons.ToKilogramforce(64.0));
+    }
+    if !cmp.Equal(Kilonewtons.ToKilogramforce(4.5), 458.8722958401, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 458.8722958401, Kilonewtons.ToKilogramforce(4.5));
+    }
+}
+
+func TestConvertKnownKilonewtonsToPoundsForce(t *testing.T) {
+    if !cmp.Equal(Kilonewtons.ToPoundsForce(55.55), 12488.13678919, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12488.13678919, Kilonewtons.ToPoundsForce(55.55));
+    }
+    if !cmp.Equal(Kilonewtons.ToPoundsForce(2.5), 562.0223577493, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 562.0223577493, Kilonewtons.ToPoundsForce(2.5));
+    }
+    if !cmp.Equal(Kilonewtons.ToPoundsForce(123.4), 27741.4235785, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 27741.4235785, Kilonewtons.ToPoundsForce(123.4));
+    }
+}
+
+func TestConvertKnownNewtonsToDynes(t *testing.T) {
     if !cmp.Equal(Newtons.ToDynes(0.7), 70000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 70000.0, Newtons.ToDynes(0.7));
     }
@@ -103,7 +211,7 @@ func TestConvertKnownNewtonsToDynes(t * testing.T) {
     }
 }
 
-func TestConvertKnownNewtonsToPoundals(t * testing.T) {
+func TestConvertKnownNewtonsToPoundals(t *testing.T) {
     if !cmp.Equal(Newtons.ToPoundals(190.0), 1374.27, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1374.27, Newtons.ToPoundals(190.0));
     }
@@ -115,7 +223,7 @@ func TestConvertKnownNewtonsToPoundals(t * testing.T) {
     }
 }
 
-func TestConvertKnownNewtonsToKilogramforce(t * testing.T) {
+func TestConvertKnownNewtonsToKilogramforce(t *testing.T) {
     if !cmp.Equal(Newtons.ToKilogramforce(8.7), 0.887153, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.887153, Newtons.ToKilogramforce(8.7));
     }
@@ -127,7 +235,31 @@ func TestConvertKnownNewtonsToKilogramforce(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundalsToNewtons(t * testing.T) {
+func TestConvertKnownNewtonsToPoundsForce(t *testing.T) {
+    if !cmp.Equal(Newtons.ToPoundsForce(17.0), 3.821752032695, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.821752032695, Newtons.ToPoundsForce(17.0));
+    }
+    if !cmp.Equal(Newtons.ToPoundsForce(8.1), 1.820952439108, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.820952439108, Newtons.ToPoundsForce(8.1));
+    }
+    if !cmp.Equal(Newtons.ToPoundsForce(33.0), 7.41869512229, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.41869512229, Newtons.ToPoundsForce(33.0));
+    }
+}
+
+func TestConvertKnownNewtonsToKilonewtons(t *testing.T) {
+    if !cmp.Equal(Newtons.ToKilonewtons(1200.0), 1.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2, Newtons.ToKilonewtons(1200.0));
+    }
+    if !cmp.Equal(Newtons.ToKilonewtons(4219.5), 4.2195, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.2195, Newtons.ToKilonewtons(4219.5));
+    }
+    if !cmp.Equal(Newtons.ToKilonewtons(5080.0), 5.08, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.08, Newtons.ToKilonewtons(5080.0));
+    }
+}
+
+func TestConvertKnownPoundalsToNewtons(t *testing.T) {
     if !cmp.Equal(Poundals.ToNewtons(800.0), 110.604, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 110.604, Poundals.ToNewtons(800.0));
     }
@@ -139,7 +271,7 @@ func TestConvertKnownPoundalsToNewtons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundalsToDynes(t * testing.T) {
+func TestConvertKnownPoundalsToDynes(t *testing.T) {
     if !cmp.Equal(Poundals.ToDynes(0.01), 138.255, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 138.255, Poundals.ToDynes(0.01));
     }
@@ -151,7 +283,7 @@ func TestConvertKnownPoundalsToDynes(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundalsToKilogramforce(t * testing.T) {
+func TestConvertKnownPoundalsToKilogramforce(t *testing.T) {
     if !cmp.Equal(Poundals.ToKilogramforce(34.0), 0.479335, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.479335, Poundals.ToKilogramforce(34.0));
     }
@@ -160,6 +292,90 @@ func TestConvertKnownPoundalsToKilogramforce(t * testing.T) {
     }
     if !cmp.Equal(Poundals.ToKilogramforce(9.5), 0.133932, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.133932, Poundals.ToKilogramforce(9.5));
+    }
+}
+
+func TestConvertKnownPoundalsToPoundsForce(t *testing.T) {
+    if !cmp.Equal(Poundals.ToPoundsForce(36.6), 1.137562776279, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.137562776279, Poundals.ToPoundsForce(36.6));
+    }
+    if !cmp.Equal(Poundals.ToPoundsForce(110.0), 3.418904518872, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.418904518872, Poundals.ToPoundsForce(110.0));
+    }
+    if !cmp.Equal(Poundals.ToPoundsForce(45.0), 1.398642757721, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.398642757721, Poundals.ToPoundsForce(45.0));
+    }
+}
+
+func TestConvertKnownPoundalsToKilonewtons(t *testing.T) {
+    if !cmp.Equal(Poundals.ToKilonewtons(11000.0), 1.520804498136, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.520804498136, Poundals.ToKilonewtons(11000.0));
+    }
+    if !cmp.Equal(Poundals.ToKilonewtons(50800.0), 7.023351682301, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.023351682301, Poundals.ToKilonewtons(50800.0));
+    }
+    if !cmp.Equal(Poundals.ToKilonewtons(64000.0), 8.848317080064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.848317080064, Poundals.ToKilonewtons(64000.0));
+    }
+}
+
+func TestConvertKnownPoundsForceToNewtons(t *testing.T) {
+    if !cmp.Equal(PoundsForce.ToNewtons(42.195), 187.6927110559, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 187.6927110559, PoundsForce.ToNewtons(42.195));
+    }
+    if !cmp.Equal(PoundsForce.ToNewtons(6.7), 29.80308482225, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 29.80308482225, PoundsForce.ToNewtons(6.7));
+    }
+    if !cmp.Equal(PoundsForce.ToNewtons(90.9), 404.3433448272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 404.3433448272, PoundsForce.ToNewtons(90.9));
+    }
+}
+
+func TestConvertKnownPoundsForceToDynes(t *testing.T) {
+    if !cmp.Equal(PoundsForce.ToDynes(0.45), 200169.9726867, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200169.9726867, PoundsForce.ToDynes(0.45));
+    }
+    if !cmp.Equal(PoundsForce.ToDynes(0.9876), 439306.3667231, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 439306.3667231, PoundsForce.ToDynes(0.9876));
+    }
+    if !cmp.Equal(PoundsForce.ToDynes(1.7), 756197.6745943, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 756197.6745943, PoundsForce.ToDynes(1.7));
+    }
+}
+
+func TestConvertKnownPoundsForceToPoundals(t *testing.T) {
+    if !cmp.Equal(PoundsForce.ToPoundals(333.0), 10713.95816929, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10713.95816929, PoundsForce.ToPoundals(333.0));
+    }
+    if !cmp.Equal(PoundsForce.ToPoundals(42.195), 1357.583978839, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1357.583978839, PoundsForce.ToPoundals(42.195));
+    }
+    if !cmp.Equal(PoundsForce.ToPoundals(36.6), 1177.570177165, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1177.570177165, PoundsForce.ToPoundals(36.6));
+    }
+}
+
+func TestConvertKnownPoundsForceToKilogramforce(t *testing.T) {
+    if !cmp.Equal(PoundsForce.ToKilogramforce(3.3), 1.496854821, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.496854821, PoundsForce.ToKilogramforce(3.3));
+    }
+    if !cmp.Equal(PoundsForce.ToKilogramforce(36.6), 16.601480742, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 16.601480742, PoundsForce.ToKilogramforce(36.6));
+    }
+    if !cmp.Equal(PoundsForce.ToKilogramforce(7.89), 3.5788437993, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.5788437993, PoundsForce.ToKilogramforce(7.89));
+    }
+}
+
+func TestConvertKnownPoundsForceToKilonewtons(t *testing.T) {
+    if !cmp.Equal(PoundsForce.ToKilonewtons(713.0), 3.171582011681, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.171582011681, PoundsForce.ToKilonewtons(713.0));
+    }
+    if !cmp.Equal(PoundsForce.ToKilonewtons(1200.0), 5.337865938313, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.337865938313, PoundsForce.ToKilonewtons(1200.0));
+    }
+    if !cmp.Equal(PoundsForce.ToKilonewtons(812.5), 3.614180062399, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.614180062399, PoundsForce.ToKilonewtons(812.5));
     }
 }
 

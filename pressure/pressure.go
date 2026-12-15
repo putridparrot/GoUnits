@@ -25,6 +25,26 @@ func (value Atmospheres) ToTorrs() float64 {
 func (value Atmospheres) ToPsi() float64 { 
 	return float64(value * 14.69596432068)
 }
+// ToKilopascals converts the supplied Atmospheres value to Kilopascals
+func (value Atmospheres) ToKilopascals() float64 { 
+	return float64(value * 101.325)
+}
+// ToHectopascals converts the supplied Atmospheres value to Hectopascals
+func (value Atmospheres) ToHectopascals() float64 { 
+	return float64(value * 1013.25)
+}
+// ToMegapascals converts the supplied Atmospheres value to Megapascals
+func (value Atmospheres) ToMegapascals() float64 { 
+	return float64(value * 0.101325)
+}
+// ToMillimetresOfMercury converts the supplied Atmospheres value to Millimetres Of Mercury
+func (value Atmospheres) ToMillimetresOfMercury() float64 { 
+	return float64(value * 759.99989172561128)
+}
+// ToInchesOfMercury converts the supplied Atmospheres value to Inches Of Mercury
+func (value Atmospheres) ToInchesOfMercury() float64 { 
+	return float64(value * 29.921255579748476)
+}
 
 // Bars (Bars) conversion functions
 type Bars float64
@@ -44,6 +64,226 @@ func (value Bars) ToTorrs() float64 {
 // ToPsi converts the supplied Bars value to Psi
 func (value Bars) ToPsi() float64 { 
 	return float64(value * 14.50378911491)
+}
+// ToKilopascals converts the supplied Bars value to Kilopascals
+func (value Bars) ToKilopascals() float64 { 
+	return float64(value * 100.0)
+}
+// ToHectopascals converts the supplied Bars value to Hectopascals
+func (value Bars) ToHectopascals() float64 { 
+	return float64(value * 1000.0)
+}
+// ToMegapascals converts the supplied Bars value to Megapascals
+func (value Bars) ToMegapascals() float64 { 
+	return float64(value / 10.0)
+}
+// ToMillimetresOfMercury converts the supplied Bars value to Millimetres Of Mercury
+func (value Bars) ToMillimetresOfMercury() float64 { 
+	return float64(value / 0.00133322387415)
+}
+// ToInchesOfMercury converts the supplied Bars value to Inches Of Mercury
+func (value Bars) ToInchesOfMercury() float64 { 
+	return float64(value / 0.03386388640341)
+}
+
+// Hectopascals (Hectopascals) conversion functions
+type Hectopascals float64
+
+// ToPascals converts the supplied Hectopascals value to Pascals
+func (value Hectopascals) ToPascals() float64 { 
+	return float64(value * 100.0)
+}
+// ToBars converts the supplied Hectopascals value to Bars
+func (value Hectopascals) ToBars() float64 { 
+	return float64(value / 1000.0)
+}
+// ToAtmospheres converts the supplied Hectopascals value to Atmospheres
+func (value Hectopascals) ToAtmospheres() float64 { 
+	return float64(value / 1013.25)
+}
+// ToTorrs converts the supplied Hectopascals value to Torrs
+func (value Hectopascals) ToTorrs() float64 { 
+	return float64(value / 1.3332236842105263)
+}
+// ToPsi converts the supplied Hectopascals value to Psi
+func (value Hectopascals) ToPsi() float64 { 
+	return float64(value / 68.947572931683613)
+}
+// ToKilopascals converts the supplied Hectopascals value to Kilopascals
+func (value Hectopascals) ToKilopascals() float64 { 
+	return float64(value / 10.0)
+}
+// ToMegapascals converts the supplied Hectopascals value to Megapascals
+func (value Hectopascals) ToMegapascals() float64 { 
+	return float64(value / 10000.0)
+}
+// ToMillimetresOfMercury converts the supplied Hectopascals value to Millimetres Of Mercury
+func (value Hectopascals) ToMillimetresOfMercury() float64 { 
+	return float64(value / 1.33322387415)
+}
+// ToInchesOfMercury converts the supplied Hectopascals value to Inches Of Mercury
+func (value Hectopascals) ToInchesOfMercury() float64 { 
+	return float64(value / 33.86388640341)
+}
+
+// InchesOfMercury (Inches Of Mercury) conversion functions
+type InchesOfMercury float64
+
+// ToPascals converts the supplied Inches Of Mercury value to Pascals
+func (value InchesOfMercury) ToPascals() float64 { 
+	return float64(value * 3386.388640341)
+}
+// ToBars converts the supplied Inches Of Mercury value to Bars
+func (value InchesOfMercury) ToBars() float64 { 
+	return float64(value * 0.03386388640341)
+}
+// ToAtmospheres converts the supplied Inches Of Mercury value to Atmospheres
+func (value InchesOfMercury) ToAtmospheres() float64 { 
+	return float64(value / 29.921255579748476)
+}
+// ToTorrs converts the supplied Inches Of Mercury value to Torrs
+func (value InchesOfMercury) ToTorrs() float64 { 
+	return float64(value * 25.40000361864456)
+}
+// ToPsi converts the supplied Inches Of Mercury value to Psi
+func (value InchesOfMercury) ToPsi() float64 { 
+	return float64(value / 2.0360206773177925)
+}
+// ToKilopascals converts the supplied Inches Of Mercury value to Kilopascals
+func (value InchesOfMercury) ToKilopascals() float64 { 
+	return float64(value * 3.386388640341)
+}
+// ToHectopascals converts the supplied Inches Of Mercury value to Hectopascals
+func (value InchesOfMercury) ToHectopascals() float64 { 
+	return float64(value * 33.86388640341)
+}
+// ToMegapascals converts the supplied Inches Of Mercury value to Megapascals
+func (value InchesOfMercury) ToMegapascals() float64 { 
+	return float64(value * 0.003386388640341)
+}
+// ToMillimetresOfMercury converts the supplied Inches Of Mercury value to Millimetres Of Mercury
+func (value InchesOfMercury) ToMillimetresOfMercury() float64 { 
+	return float64(value * 25.4)
+}
+
+// Kilopascals (Kilopascals) conversion functions
+type Kilopascals float64
+
+// ToPascals converts the supplied Kilopascals value to Pascals
+func (value Kilopascals) ToPascals() float64 { 
+	return float64(value * 1000.0)
+}
+// ToBars converts the supplied Kilopascals value to Bars
+func (value Kilopascals) ToBars() float64 { 
+	return float64(value / 100.0)
+}
+// ToAtmospheres converts the supplied Kilopascals value to Atmospheres
+func (value Kilopascals) ToAtmospheres() float64 { 
+	return float64(value / 101.325)
+}
+// ToTorrs converts the supplied Kilopascals value to Torrs
+func (value Kilopascals) ToTorrs() float64 { 
+	return float64(value * 7.5006168270416975)
+}
+// ToPsi converts the supplied Kilopascals value to Psi
+func (value Kilopascals) ToPsi() float64 { 
+	return float64(value / 6.8947572931683613)
+}
+// ToHectopascals converts the supplied Kilopascals value to Hectopascals
+func (value Kilopascals) ToHectopascals() float64 { 
+	return float64(value * 10.0)
+}
+// ToMegapascals converts the supplied Kilopascals value to Megapascals
+func (value Kilopascals) ToMegapascals() float64 { 
+	return float64(value / 1000.0)
+}
+// ToMillimetresOfMercury converts the supplied Kilopascals value to Millimetres Of Mercury
+func (value Kilopascals) ToMillimetresOfMercury() float64 { 
+	return float64(value / 0.133322387415)
+}
+// ToInchesOfMercury converts the supplied Kilopascals value to Inches Of Mercury
+func (value Kilopascals) ToInchesOfMercury() float64 { 
+	return float64(value / 3.386388640341)
+}
+
+// Megapascals (Megapascals) conversion functions
+type Megapascals float64
+
+// ToPascals converts the supplied Megapascals value to Pascals
+func (value Megapascals) ToPascals() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToBars converts the supplied Megapascals value to Bars
+func (value Megapascals) ToBars() float64 { 
+	return float64(value * 10.0)
+}
+// ToAtmospheres converts the supplied Megapascals value to Atmospheres
+func (value Megapascals) ToAtmospheres() float64 { 
+	return float64(value / 0.101325)
+}
+// ToTorrs converts the supplied Megapascals value to Torrs
+func (value Megapascals) ToTorrs() float64 { 
+	return float64(value * 7500.6168270416975)
+}
+// ToPsi converts the supplied Megapascals value to Psi
+func (value Megapascals) ToPsi() float64 { 
+	return float64(value * 145.03773773020922)
+}
+// ToKilopascals converts the supplied Megapascals value to Kilopascals
+func (value Megapascals) ToKilopascals() float64 { 
+	return float64(value * 1000.0)
+}
+// ToHectopascals converts the supplied Megapascals value to Hectopascals
+func (value Megapascals) ToHectopascals() float64 { 
+	return float64(value * 10000.0)
+}
+// ToMillimetresOfMercury converts the supplied Megapascals value to Millimetres Of Mercury
+func (value Megapascals) ToMillimetresOfMercury() float64 { 
+	return float64(value / 0.000133322387415)
+}
+// ToInchesOfMercury converts the supplied Megapascals value to Inches Of Mercury
+func (value Megapascals) ToInchesOfMercury() float64 { 
+	return float64(value / 0.003386388640341)
+}
+
+// MillimetresOfMercury (Millimetres Of Mercury) conversion functions
+type MillimetresOfMercury float64
+
+// ToPascals converts the supplied Millimetres Of Mercury value to Pascals
+func (value MillimetresOfMercury) ToPascals() float64 { 
+	return float64(value * 133.322387415)
+}
+// ToBars converts the supplied Millimetres Of Mercury value to Bars
+func (value MillimetresOfMercury) ToBars() float64 { 
+	return float64(value * 0.00133322387415)
+}
+// ToAtmospheres converts the supplied Millimetres Of Mercury value to Atmospheres
+func (value MillimetresOfMercury) ToAtmospheres() float64 { 
+	return float64(value / 759.99989172561128)
+}
+// ToTorrs converts the supplied Millimetres Of Mercury value to Torrs
+func (value MillimetresOfMercury) ToTorrs() float64 { 
+	return float64(value * 1.0000001424663212)
+}
+// ToPsi converts the supplied Millimetres Of Mercury value to Psi
+func (value MillimetresOfMercury) ToPsi() float64 { 
+	return float64(value / 51.71492520387193)
+}
+// ToKilopascals converts the supplied Millimetres Of Mercury value to Kilopascals
+func (value MillimetresOfMercury) ToKilopascals() float64 { 
+	return float64(value * 0.133322387415)
+}
+// ToHectopascals converts the supplied Millimetres Of Mercury value to Hectopascals
+func (value MillimetresOfMercury) ToHectopascals() float64 { 
+	return float64(value * 1.33322387415)
+}
+// ToMegapascals converts the supplied Millimetres Of Mercury value to Megapascals
+func (value MillimetresOfMercury) ToMegapascals() float64 { 
+	return float64(value * 0.000133322387415)
+}
+// ToInchesOfMercury converts the supplied Millimetres Of Mercury value to Inches Of Mercury
+func (value MillimetresOfMercury) ToInchesOfMercury() float64 { 
+	return float64(value / 25.4)
 }
 
 // Pascals (Pascals) conversion functions
@@ -65,6 +305,26 @@ func (value Pascals) ToTorrs() float64 {
 func (value Pascals) ToPsi() float64 { 
 	return float64(value * 0.0001450378911491)
 }
+// ToKilopascals converts the supplied Pascals value to Kilopascals
+func (value Pascals) ToKilopascals() float64 { 
+	return float64(value / 1000.0)
+}
+// ToHectopascals converts the supplied Pascals value to Hectopascals
+func (value Pascals) ToHectopascals() float64 { 
+	return float64(value / 100.0)
+}
+// ToMegapascals converts the supplied Pascals value to Megapascals
+func (value Pascals) ToMegapascals() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToMillimetresOfMercury converts the supplied Pascals value to Millimetres Of Mercury
+func (value Pascals) ToMillimetresOfMercury() float64 { 
+	return float64(value / 133.322387415)
+}
+// ToInchesOfMercury converts the supplied Pascals value to Inches Of Mercury
+func (value Pascals) ToInchesOfMercury() float64 { 
+	return float64(value / 3386.388640341)
+}
 
 // Psi (Psi) conversion functions
 type Psi float64
@@ -85,6 +345,26 @@ func (value Psi) ToAtmospheres() float64 {
 func (value Psi) ToTorrs() float64 { 
 	return float64(value / 0.01933679515879)
 }
+// ToKilopascals converts the supplied Psi value to Kilopascals
+func (value Psi) ToKilopascals() float64 { 
+	return float64(value * 6.8947572931683613)
+}
+// ToHectopascals converts the supplied Psi value to Hectopascals
+func (value Psi) ToHectopascals() float64 { 
+	return float64(value * 68.947572931683613)
+}
+// ToMegapascals converts the supplied Psi value to Megapascals
+func (value Psi) ToMegapascals() float64 { 
+	return float64(value / 145.03773773020922)
+}
+// ToMillimetresOfMercury converts the supplied Psi value to Millimetres Of Mercury
+func (value Psi) ToMillimetresOfMercury() float64 { 
+	return float64(value * 51.71492520387193)
+}
+// ToInchesOfMercury converts the supplied Psi value to Inches Of Mercury
+func (value Psi) ToInchesOfMercury() float64 { 
+	return float64(value * 2.0360206773177925)
+}
 
 // Torrs (Torrs) conversion functions
 type Torrs float64
@@ -104,4 +384,24 @@ func (value Torrs) ToAtmospheres() float64 {
 // ToPsi converts the supplied Torrs value to Psi
 func (value Torrs) ToPsi() float64 { 
 	return float64(value * 0.01933679515879)
+}
+// ToKilopascals converts the supplied Torrs value to Kilopascals
+func (value Torrs) ToKilopascals() float64 { 
+	return float64(value / 7.5006168270416975)
+}
+// ToHectopascals converts the supplied Torrs value to Hectopascals
+func (value Torrs) ToHectopascals() float64 { 
+	return float64(value * 1.3332236842105263)
+}
+// ToMegapascals converts the supplied Torrs value to Megapascals
+func (value Torrs) ToMegapascals() float64 { 
+	return float64(value / 7500.6168270416975)
+}
+// ToMillimetresOfMercury converts the supplied Torrs value to Millimetres Of Mercury
+func (value Torrs) ToMillimetresOfMercury() float64 { 
+	return float64(value / 1.0000001424663212)
+}
+// ToInchesOfMercury converts the supplied Torrs value to Inches Of Mercury
+func (value Torrs) ToInchesOfMercury() float64 { 
+	return float64(value / 25.40000361864456)
 }

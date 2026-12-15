@@ -33,6 +33,10 @@ func (value Degrees) ToMinuteOfArc() float64 {
 func (value Degrees) ToSecondsOfArc() float64 { 
 	return float64(value * 3600.0)
 }
+// ToTurns converts the supplied Degrees value to Turns
+func (value Degrees) ToTurns() float64 { 
+	return float64(value / 360.0)
+}
 
 // Gradians (Gradians) conversion functions
 type Gradians float64
@@ -56,6 +60,10 @@ func (value Gradians) ToMinuteOfArc() float64 {
 // ToSecondsOfArc converts the supplied Gradians value to Seconds Of Arc
 func (value Gradians) ToSecondsOfArc() float64 { 
 	return float64(value * 3240.0)
+}
+// ToTurns converts the supplied Gradians value to Turns
+func (value Gradians) ToTurns() float64 { 
+	return float64(value / 400.0)
 }
 
 // Milliradians (Milliradians) conversion functions
@@ -81,6 +89,10 @@ func (value Milliradians) ToMinuteOfArc() float64 {
 func (value Milliradians) ToSecondsOfArc() float64 { 
 	return float64(value * (3600.0 * 180.0)/(1000.0 * math.Pi))
 }
+// ToTurns converts the supplied Milliradians value to Turns
+func (value Milliradians) ToTurns() float64 { 
+	return float64(value / (2000.0 * math.Pi))
+}
 
 // MinuteOfArc (Minute Of Arc) conversion functions
 type MinuteOfArc float64
@@ -104,6 +116,10 @@ func (value MinuteOfArc) ToMilliradians() float64 {
 // ToSecondsOfArc converts the supplied Minute Of Arc value to Seconds Of Arc
 func (value MinuteOfArc) ToSecondsOfArc() float64 { 
 	return float64(value * 60.0)
+}
+// ToTurns converts the supplied Minute Of Arc value to Turns
+func (value MinuteOfArc) ToTurns() float64 { 
+	return float64(value / 21600.0)
 }
 
 // Radians (Radians) conversion functions
@@ -129,6 +145,10 @@ func (value Radians) ToMinuteOfArc() float64 {
 func (value Radians) ToSecondsOfArc() float64 { 
 	return float64(value * (3600.0 * 180.0)/math.Pi)
 }
+// ToTurns converts the supplied Radians value to Turns
+func (value Radians) ToTurns() float64 { 
+	return float64(value / (2.0 * math.Pi))
+}
 
 // SecondsOfArc (Seconds Of Arc) conversion functions
 type SecondsOfArc float64
@@ -152,4 +172,36 @@ func (value SecondsOfArc) ToMilliradians() float64 {
 // ToMinuteOfArc converts the supplied Seconds Of Arc value to Minute Of Arc
 func (value SecondsOfArc) ToMinuteOfArc() float64 { 
 	return float64(value / 60.0)
+}
+// ToTurns converts the supplied Seconds Of Arc value to Turns
+func (value SecondsOfArc) ToTurns() float64 { 
+	return float64(value / 1.296e+6)
+}
+
+// Turns (Turns) conversion functions
+type Turns float64
+
+// ToDegrees converts the supplied Turns value to Degrees
+func (value Turns) ToDegrees() float64 { 
+	return float64(value * 360.0)
+}
+// ToRadians converts the supplied Turns value to Radians
+func (value Turns) ToRadians() float64 { 
+	return float64(value * 2.0 * math.Pi)
+}
+// ToGradians converts the supplied Turns value to Gradians
+func (value Turns) ToGradians() float64 { 
+	return float64(value * 400.0)
+}
+// ToMilliradians converts the supplied Turns value to Milliradians
+func (value Turns) ToMilliradians() float64 { 
+	return float64(value * 2000.0 * math.Pi)
+}
+// ToMinuteOfArc converts the supplied Turns value to Minute Of Arc
+func (value Turns) ToMinuteOfArc() float64 { 
+	return float64(value * 21600.0)
+}
+// ToSecondsOfArc converts the supplied Turns value to Seconds Of Arc
+func (value Turns) ToSecondsOfArc() float64 { 
+	return float64(value * 1.296e+6)
 }

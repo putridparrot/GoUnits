@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownCelsiusToFahrenheit(t * testing.T) {
+func TestConvertKnownCelsiusToFahrenheit(t *testing.T) {
     if !cmp.Equal(Celsius.ToFahrenheit(32.0), 89.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 89.6, Celsius.ToFahrenheit(32.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownCelsiusToFahrenheit(t * testing.T) {
     }
 }
 
-func TestConvertKnownCelsiusToKelvin(t * testing.T) {
+func TestConvertKnownCelsiusToKelvin(t *testing.T) {
     if !cmp.Equal(Celsius.ToKelvin(1.0), 274.15, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 274.15, Celsius.ToKelvin(1.0));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownCelsiusToKelvin(t * testing.T) {
     }
 }
 
-func TestConvertKnownCelsiusToRankine(t * testing.T) {
+func TestConvertKnownCelsiusToRankine(t *testing.T) {
     if !cmp.Equal(Celsius.ToRankine(900.0), 2111.67, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2111.67, Celsius.ToRankine(900.0));
     }
@@ -55,7 +55,19 @@ func TestConvertKnownCelsiusToRankine(t * testing.T) {
     }
 }
 
-func TestConvertKnownFahrenheitToCelsius(t * testing.T) {
+func TestConvertKnownCelsiusToReaumur(t *testing.T) {
+    if !cmp.Equal(Celsius.ToReaumur(123.0), 98.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98.4, Celsius.ToReaumur(123.0));
+    }
+    if !cmp.Equal(Celsius.ToReaumur(15.67), 12.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12.536, Celsius.ToReaumur(15.67));
+    }
+    if !cmp.Equal(Celsius.ToReaumur(87.0), 69.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 69.6, Celsius.ToReaumur(87.0));
+    }
+}
+
+func TestConvertKnownFahrenheitToCelsius(t *testing.T) {
     if !cmp.Equal(Fahrenheit.ToCelsius(109.0), 42.7778, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 42.7778, Fahrenheit.ToCelsius(109.0));
     }
@@ -67,7 +79,7 @@ func TestConvertKnownFahrenheitToCelsius(t * testing.T) {
     }
 }
 
-func TestConvertKnownFahrenheitToKelvin(t * testing.T) {
+func TestConvertKnownFahrenheitToKelvin(t *testing.T) {
     if !cmp.Equal(Fahrenheit.ToKelvin(34.5), 274.5389, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 274.5389, Fahrenheit.ToKelvin(34.5));
     }
@@ -79,7 +91,7 @@ func TestConvertKnownFahrenheitToKelvin(t * testing.T) {
     }
 }
 
-func TestConvertKnownFahrenheitToRankine(t * testing.T) {
+func TestConvertKnownFahrenheitToRankine(t *testing.T) {
     if !cmp.Equal(Fahrenheit.ToRankine(123.0), 582.67, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 582.67, Fahrenheit.ToRankine(123.0));
     }
@@ -91,7 +103,19 @@ func TestConvertKnownFahrenheitToRankine(t * testing.T) {
     }
 }
 
-func TestConvertKnownKelvinToCelsius(t * testing.T) {
+func TestConvertKnownFahrenheitToReaumur(t *testing.T) {
+    if !cmp.Equal(Fahrenheit.ToReaumur(67.0), 15.555555556, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 15.555555556, Fahrenheit.ToReaumur(67.0));
+    }
+    if !cmp.Equal(Fahrenheit.ToReaumur(1.6), -13.511111111, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", -13.511111111, Fahrenheit.ToReaumur(1.6));
+    }
+    if !cmp.Equal(Fahrenheit.ToReaumur(900.0), 385.77777778, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 385.77777778, Fahrenheit.ToReaumur(900.0));
+    }
+}
+
+func TestConvertKnownKelvinToCelsius(t *testing.T) {
     if !cmp.Equal(Kelvin.ToCelsius(80.0), -193.15, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", -193.15, Kelvin.ToCelsius(80.0));
     }
@@ -103,7 +127,7 @@ func TestConvertKnownKelvinToCelsius(t * testing.T) {
     }
 }
 
-func TestConvertKnownKelvinToFahrenheit(t * testing.T) {
+func TestConvertKnownKelvinToFahrenheit(t *testing.T) {
     if !cmp.Equal(Kelvin.ToFahrenheit(123.4), -237.55, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", -237.55, Kelvin.ToFahrenheit(123.4));
     }
@@ -115,7 +139,7 @@ func TestConvertKnownKelvinToFahrenheit(t * testing.T) {
     }
 }
 
-func TestConvertKnownKelvinToRankine(t * testing.T) {
+func TestConvertKnownKelvinToRankine(t *testing.T) {
     if !cmp.Equal(Kelvin.ToRankine(156.0), 280.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 280.8, Kelvin.ToRankine(156.0));
     }
@@ -127,7 +151,19 @@ func TestConvertKnownKelvinToRankine(t * testing.T) {
     }
 }
 
-func TestConvertKnownRankineToCelsius(t * testing.T) {
+func TestConvertKnownKelvinToReaumur(t *testing.T) {
+    if !cmp.Equal(Kelvin.ToReaumur(900.0), 501.48, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 501.48, Kelvin.ToReaumur(900.0));
+    }
+    if !cmp.Equal(Kelvin.ToReaumur(1.3), -217.48, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", -217.48, Kelvin.ToReaumur(1.3));
+    }
+    if !cmp.Equal(Kelvin.ToReaumur(60.0), -170.52, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", -170.52, Kelvin.ToReaumur(60.0));
+    }
+}
+
+func TestConvertKnownRankineToCelsius(t *testing.T) {
     if !cmp.Equal(Rankine.ToCelsius(190.0), -167.59444444, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", -167.59444444, Rankine.ToCelsius(190.0));
     }
@@ -139,7 +175,7 @@ func TestConvertKnownRankineToCelsius(t * testing.T) {
     }
 }
 
-func TestConvertKnownRankineToFahrenheit(t * testing.T) {
+func TestConvertKnownRankineToFahrenheit(t *testing.T) {
     if !cmp.Equal(Rankine.ToFahrenheit(109.0), -350.67, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", -350.67, Rankine.ToFahrenheit(109.0));
     }
@@ -151,7 +187,7 @@ func TestConvertKnownRankineToFahrenheit(t * testing.T) {
     }
 }
 
-func TestConvertKnownRankineToKelvin(t * testing.T) {
+func TestConvertKnownRankineToKelvin(t *testing.T) {
     if !cmp.Equal(Rankine.ToKelvin(123.0), 68.333333333, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 68.333333333, Rankine.ToKelvin(123.0));
     }
@@ -160,6 +196,66 @@ func TestConvertKnownRankineToKelvin(t * testing.T) {
     }
     if !cmp.Equal(Rankine.ToKelvin(23.0), 12.777777778, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.777777778, Rankine.ToKelvin(23.0));
+    }
+}
+
+func TestConvertKnownRankineToReaumur(t *testing.T) {
+    if !cmp.Equal(Rankine.ToReaumur(900.0), 181.48, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 181.48, Rankine.ToReaumur(900.0));
+    }
+    if !cmp.Equal(Rankine.ToReaumur(34.9), -203.00888889, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", -203.00888889, Rankine.ToReaumur(34.9));
+    }
+    if !cmp.Equal(Rankine.ToReaumur(0.7), -218.20888889, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", -218.20888889, Rankine.ToReaumur(0.7));
+    }
+}
+
+func TestConvertKnownReaumurToKelvin(t *testing.T) {
+    if !cmp.Equal(Reaumur.ToKelvin(128.0), 433.15, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 433.15, Reaumur.ToKelvin(128.0));
+    }
+    if !cmp.Equal(Reaumur.ToKelvin(7.4), 282.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 282.4, Reaumur.ToKelvin(7.4));
+    }
+    if !cmp.Equal(Reaumur.ToKelvin(1.5), 275.025, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 275.025, Reaumur.ToKelvin(1.5));
+    }
+}
+
+func TestConvertKnownReaumurToCelsius(t *testing.T) {
+    if !cmp.Equal(Reaumur.ToCelsius(1.5), 1.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.875, Reaumur.ToCelsius(1.5));
+    }
+    if !cmp.Equal(Reaumur.ToCelsius(23.9), 29.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 29.875, Reaumur.ToCelsius(23.9));
+    }
+    if !cmp.Equal(Reaumur.ToCelsius(0.3), 0.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 0.375, Reaumur.ToCelsius(0.3));
+    }
+}
+
+func TestConvertKnownReaumurToFahrenheit(t *testing.T) {
+    if !cmp.Equal(Reaumur.ToFahrenheit(0.3), 32.675, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 32.675, Reaumur.ToFahrenheit(0.3));
+    }
+    if !cmp.Equal(Reaumur.ToFahrenheit(87.0), 227.75, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 227.75, Reaumur.ToFahrenheit(87.0));
+    }
+    if !cmp.Equal(Reaumur.ToFahrenheit(34.1), 108.725, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 108.725, Reaumur.ToFahrenheit(34.1));
+    }
+}
+
+func TestConvertKnownReaumurToRankine(t *testing.T) {
+    if !cmp.Equal(Reaumur.ToRankine(34.1), 568.395, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 568.395, Reaumur.ToRankine(34.1));
+    }
+    if !cmp.Equal(Reaumur.ToRankine(10.6), 515.52, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 515.52, Reaumur.ToRankine(10.6));
+    }
+    if !cmp.Equal(Reaumur.ToRankine(1.9), 495.945, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 495.945, Reaumur.ToRankine(1.9));
     }
 }
 

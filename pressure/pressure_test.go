@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownAtmospheresToBars(t * testing.T) {
+func TestConvertKnownAtmospheresToBars(t *testing.T) {
     if !cmp.Equal(Atmospheres.ToBars(6.0), 6.0795, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.0795, Atmospheres.ToBars(6.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownAtmospheresToBars(t * testing.T) {
     }
 }
 
-func TestConvertKnownAtmospheresToPascals(t * testing.T) {
+func TestConvertKnownAtmospheresToPascals(t *testing.T) {
     if !cmp.Equal(Atmospheres.ToPascals(0.8), 81060.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 81060.0, Atmospheres.ToPascals(0.8));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownAtmospheresToPascals(t * testing.T) {
     }
 }
 
-func TestConvertKnownAtmospheresToTorrs(t * testing.T) {
+func TestConvertKnownAtmospheresToTorrs(t *testing.T) {
     if !cmp.Equal(Atmospheres.ToTorrs(0.45), 342.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 342.0, Atmospheres.ToTorrs(0.45));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownAtmospheresToTorrs(t * testing.T) {
     }
 }
 
-func TestConvertKnownAtmospheresToPsi(t * testing.T) {
+func TestConvertKnownAtmospheresToPsi(t *testing.T) {
     if !cmp.Equal(Atmospheres.ToPsi(6.0), 88.1757, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 88.1757, Atmospheres.ToPsi(6.0));
     }
@@ -67,7 +67,67 @@ func TestConvertKnownAtmospheresToPsi(t * testing.T) {
     }
 }
 
-func TestConvertKnownBarsToAtmospheres(t * testing.T) {
+func TestConvertKnownAtmospheresToKilopascals(t *testing.T) {
+    if !cmp.Equal(Atmospheres.ToKilopascals(25.0), 2533.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2533.125, Atmospheres.ToKilopascals(25.0));
+    }
+    if !cmp.Equal(Atmospheres.ToKilopascals(1.1), 111.4575, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 111.4575, Atmospheres.ToKilopascals(1.1));
+    }
+    if !cmp.Equal(Atmospheres.ToKilopascals(12.0), 1215.9, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1215.9, Atmospheres.ToKilopascals(12.0));
+    }
+}
+
+func TestConvertKnownAtmospheresToHectopascals(t *testing.T) {
+    if !cmp.Equal(Atmospheres.ToHectopascals(4.5), 4559.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4559.625, Atmospheres.ToHectopascals(4.5));
+    }
+    if !cmp.Equal(Atmospheres.ToHectopascals(812.5), 823265.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 823265.625, Atmospheres.ToHectopascals(812.5));
+    }
+    if !cmp.Equal(Atmospheres.ToHectopascals(2.5), 2533.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2533.125, Atmospheres.ToHectopascals(2.5));
+    }
+}
+
+func TestConvertKnownAtmospheresToMegapascals(t *testing.T) {
+    if !cmp.Equal(Atmospheres.ToMegapascals(17.0), 1.722525, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.722525, Atmospheres.ToMegapascals(17.0));
+    }
+    if !cmp.Equal(Atmospheres.ToMegapascals(36.6), 3.708495, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.708495, Atmospheres.ToMegapascals(36.6));
+    }
+    if !cmp.Equal(Atmospheres.ToMegapascals(25.0), 2.533125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.533125, Atmospheres.ToMegapascals(25.0));
+    }
+}
+
+func TestConvertKnownAtmospheresToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Atmospheres.ToMillimetresOfMercury(7.89), 5996.399145715, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5996.399145715, Atmospheres.ToMillimetresOfMercury(7.89));
+    }
+    if !cmp.Equal(Atmospheres.ToMillimetresOfMercury(17.0), 12919.99815934, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12919.99815934, Atmospheres.ToMillimetresOfMercury(17.0));
+    }
+    if !cmp.Equal(Atmospheres.ToMillimetresOfMercury(812.5), 617499.9120271, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 617499.9120271, Atmospheres.ToMillimetresOfMercury(812.5));
+    }
+}
+
+func TestConvertKnownAtmospheresToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Atmospheres.ToInchesOfMercury(6.7), 200.4724123843, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200.4724123843, Atmospheres.ToInchesOfMercury(6.7));
+    }
+    if !cmp.Equal(Atmospheres.ToInchesOfMercury(71.3), 2133.385522836, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2133.385522836, Atmospheres.ToInchesOfMercury(71.3));
+    }
+    if !cmp.Equal(Atmospheres.ToInchesOfMercury(1.1), 32.91338113772, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 32.91338113772, Atmospheres.ToInchesOfMercury(1.1));
+    }
+}
+
+func TestConvertKnownBarsToAtmospheres(t *testing.T) {
     if !cmp.Equal(Bars.ToAtmospheres(800.0), 789.539, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 789.539, Bars.ToAtmospheres(800.0));
     }
@@ -79,7 +139,7 @@ func TestConvertKnownBarsToAtmospheres(t * testing.T) {
     }
 }
 
-func TestConvertKnownBarsToPascals(t * testing.T) {
+func TestConvertKnownBarsToPascals(t *testing.T) {
     if !cmp.Equal(Bars.ToPascals(0.89), 89000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 89000.0, Bars.ToPascals(0.89));
     }
@@ -91,7 +151,7 @@ func TestConvertKnownBarsToPascals(t * testing.T) {
     }
 }
 
-func TestConvertKnownBarsToTorrs(t * testing.T) {
+func TestConvertKnownBarsToTorrs(t *testing.T) {
     if !cmp.Equal(Bars.ToTorrs(0.123), 92.257587, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 92.257587, Bars.ToTorrs(0.123));
     }
@@ -103,7 +163,7 @@ func TestConvertKnownBarsToTorrs(t * testing.T) {
     }
 }
 
-func TestConvertKnownBarsToPsi(t * testing.T) {
+func TestConvertKnownBarsToPsi(t *testing.T) {
     if !cmp.Equal(Bars.ToPsi(8.1), 117.481, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 117.481, Bars.ToPsi(8.1));
     }
@@ -115,7 +175,607 @@ func TestConvertKnownBarsToPsi(t * testing.T) {
     }
 }
 
-func TestConvertKnownPascalsToAtmospheres(t * testing.T) {
+func TestConvertKnownBarsToKilopascals(t *testing.T) {
+    if !cmp.Equal(Bars.ToKilopascals(36.6), 3660.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3660.0, Bars.ToKilopascals(36.6));
+    }
+    if !cmp.Equal(Bars.ToKilopascals(5.08), 508.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 508.0, Bars.ToKilopascals(5.08));
+    }
+    if !cmp.Equal(Bars.ToKilopascals(6.7), 670.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 670.0, Bars.ToKilopascals(6.7));
+    }
+}
+
+func TestConvertKnownBarsToHectopascals(t *testing.T) {
+    if !cmp.Equal(Bars.ToHectopascals(55.55), 55550.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 55550.0, Bars.ToHectopascals(55.55));
+    }
+    if !cmp.Equal(Bars.ToHectopascals(6.7), 6700.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6700.0, Bars.ToHectopascals(6.7));
+    }
+    if !cmp.Equal(Bars.ToHectopascals(98.76), 98760.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98760.0, Bars.ToHectopascals(98.76));
+    }
+}
+
+func TestConvertKnownBarsToMegapascals(t *testing.T) {
+    if !cmp.Equal(Bars.ToMegapascals(19.99), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, Bars.ToMegapascals(19.99));
+    }
+    if !cmp.Equal(Bars.ToMegapascals(70.0), 7.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0, Bars.ToMegapascals(70.0));
+    }
+    if !cmp.Equal(Bars.ToMegapascals(45.0), 4.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.5, Bars.ToMegapascals(45.0));
+    }
+}
+
+func TestConvertKnownBarsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Bars.ToMillimetresOfMercury(4.5), 3375.277091305, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3375.277091305, Bars.ToMillimetresOfMercury(4.5));
+    }
+    if !cmp.Equal(Bars.ToMillimetresOfMercury(90.9), 68180.59724437, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 68180.59724437, Bars.ToMillimetresOfMercury(90.9));
+    }
+    if !cmp.Equal(Bars.ToMillimetresOfMercury(17.0), 12751.04678938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12751.04678938, Bars.ToMillimetresOfMercury(17.0));
+    }
+}
+
+func TestConvertKnownBarsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Bars.ToInchesOfMercury(1.1), 32.48298163111, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 32.48298163111, Bars.ToInchesOfMercury(1.1));
+    }
+    if !cmp.Equal(Bars.ToInchesOfMercury(42.195), 1246.017645386, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1246.017645386, Bars.ToInchesOfMercury(42.195));
+    }
+    if !cmp.Equal(Bars.ToInchesOfMercury(333.0), 9833.484439236, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9833.484439236, Bars.ToInchesOfMercury(333.0));
+    }
+}
+
+func TestConvertKnownHectopascalsToPascals(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToPascals(98.76), 9876.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9876.0, Hectopascals.ToPascals(98.76));
+    }
+    if !cmp.Equal(Hectopascals.ToPascals(19.99), 1999.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1999.0, Hectopascals.ToPascals(19.99));
+    }
+    if !cmp.Equal(Hectopascals.ToPascals(36.6), 3660.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3660.0, Hectopascals.ToPascals(36.6));
+    }
+}
+
+func TestConvertKnownHectopascalsToBars(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToBars(6400.0), 6.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.4, Hectopascals.ToBars(6400.0));
+    }
+    if !cmp.Equal(Hectopascals.ToBars(8125.0), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, Hectopascals.ToBars(8125.0));
+    }
+    if !cmp.Equal(Hectopascals.ToBars(4500.0), 4.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.5, Hectopascals.ToBars(4500.0));
+    }
+}
+
+func TestConvertKnownHectopascalsToAtmospheres(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToAtmospheres(3660.0), 3.612139156181, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.612139156181, Hectopascals.ToAtmospheres(3660.0));
+    }
+    if !cmp.Equal(Hectopascals.ToAtmospheres(6700.0), 6.612385886997, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.612385886997, Hectopascals.ToAtmospheres(6700.0));
+    }
+    if !cmp.Equal(Hectopascals.ToAtmospheres(1200.0), 1.184307920059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.184307920059, Hectopascals.ToAtmospheres(1200.0));
+    }
+}
+
+func TestConvertKnownHectopascalsToTorrs(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToTorrs(333.0), 249.7705403405, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 249.7705403405, Hectopascals.ToTorrs(333.0));
+    }
+    if !cmp.Equal(Hectopascals.ToTorrs(98.76), 74.07609178386, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 74.07609178386, Hectopascals.ToTorrs(98.76));
+    }
+    if !cmp.Equal(Hectopascals.ToTorrs(36.6), 27.45225758697, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 27.45225758697, Hectopascals.ToTorrs(36.6));
+    }
+}
+
+func TestConvertKnownHectopascalsToPsi(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToPsi(150.0), 2.175566065953, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.175566065953, Hectopascals.ToPsi(150.0));
+    }
+    if !cmp.Equal(Hectopascals.ToPsi(250.0), 3.625943443255, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.625943443255, Hectopascals.ToPsi(250.0));
+    }
+    if !cmp.Equal(Hectopascals.ToPsi(123.4), 1.789765683591, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.789765683591, Hectopascals.ToPsi(123.4));
+    }
+}
+
+func TestConvertKnownHectopascalsToKilopascals(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToKilopascals(25.0), 2.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.5, Hectopascals.ToKilopascals(25.0));
+    }
+    if !cmp.Equal(Hectopascals.ToKilopascals(70.0), 7.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0, Hectopascals.ToKilopascals(70.0));
+    }
+    if !cmp.Equal(Hectopascals.ToKilopascals(333.0), 33.3, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 33.3, Hectopascals.ToKilopascals(333.0));
+    }
+}
+
+func TestConvertKnownHectopascalsToMegapascals(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToMegapascals(71300.0), 7.13, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.13, Hectopascals.ToMegapascals(71300.0));
+    }
+    if !cmp.Equal(Hectopascals.ToMegapascals(78900.0), 7.89, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.89, Hectopascals.ToMegapascals(78900.0));
+    }
+    if !cmp.Equal(Hectopascals.ToMegapascals(33300.0), 3.33, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.33, Hectopascals.ToMegapascals(33300.0));
+    }
+}
+
+func TestConvertKnownHectopascalsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToMillimetresOfMercury(12.0), 9.000738910148, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.000738910148, Hectopascals.ToMillimetresOfMercury(12.0));
+    }
+    if !cmp.Equal(Hectopascals.ToMillimetresOfMercury(333.0), 249.7705047566, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 249.7705047566, Hectopascals.ToMillimetresOfMercury(333.0));
+    }
+    if !cmp.Equal(Hectopascals.ToMillimetresOfMercury(98.76), 74.07608123052, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 74.07608123052, Hectopascals.ToMillimetresOfMercury(98.76));
+    }
+}
+
+func TestConvertKnownHectopascalsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Hectopascals.ToInchesOfMercury(199.9), 5.903043661872, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.903043661872, Hectopascals.ToInchesOfMercury(199.9));
+    }
+    if !cmp.Equal(Hectopascals.ToInchesOfMercury(42.195), 1.246017645386, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.246017645386, Hectopascals.ToInchesOfMercury(42.195));
+    }
+    if !cmp.Equal(Hectopascals.ToInchesOfMercury(50.8), 1.500123151691, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.500123151691, Hectopascals.ToInchesOfMercury(50.8));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToPascals(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToPascals(25.0), 84659.71600853, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 84659.71600853, InchesOfMercury.ToPascals(25.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToPascals(3.3), 11175.08251313, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11175.08251313, InchesOfMercury.ToPascals(3.3));
+    }
+    if !cmp.Equal(InchesOfMercury.ToPascals(17.0), 57568.6068858, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 57568.6068858, InchesOfMercury.ToPascals(17.0));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToBars(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToBars(170.0), 5.75686068858, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.75686068858, InchesOfMercury.ToBars(170.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToBars(42.195), 1.428886686792, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.428886686792, InchesOfMercury.ToBars(42.195));
+    }
+    if !cmp.Equal(InchesOfMercury.ToBars(199.9), 6.769390892042, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.769390892042, InchesOfMercury.ToBars(199.9));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToAtmospheres(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToAtmospheres(78.9), 2.636921428304, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.636921428304, InchesOfMercury.ToAtmospheres(78.9));
+    }
+    if !cmp.Equal(InchesOfMercury.ToAtmospheres(45.0), 1.503947582683, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.503947582683, InchesOfMercury.ToAtmospheres(45.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToAtmospheres(55.55), 1.856539738179, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.856539738179, InchesOfMercury.ToAtmospheres(55.55));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToTorrs(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToTorrs(4.5), 114.3000162839, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 114.3000162839, InchesOfMercury.ToTorrs(4.5));
+    }
+    if !cmp.Equal(InchesOfMercury.ToTorrs(90.9), 2308.860328935, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2308.860328935, InchesOfMercury.ToTorrs(90.9));
+    }
+    if !cmp.Equal(InchesOfMercury.ToTorrs(812.5), 20637.50294015, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 20637.50294015, InchesOfMercury.ToTorrs(812.5));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToPsi(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToPsi(36.6), 17.97624179741, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 17.97624179741, InchesOfMercury.ToPsi(36.6));
+    }
+    if !cmp.Equal(InchesOfMercury.ToPsi(42.195), 20.72424925251, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 20.72424925251, InchesOfMercury.ToPsi(42.195));
+    }
+    if !cmp.Equal(InchesOfMercury.ToPsi(55.55), 27.28361289198, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 27.28361289198, InchesOfMercury.ToPsi(55.55));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToKilopascals(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToKilopascals(2.5), 8.465971600853, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.465971600853, InchesOfMercury.ToKilopascals(2.5));
+    }
+    if !cmp.Equal(InchesOfMercury.ToKilopascals(150.0), 507.9582960512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 507.9582960512, InchesOfMercury.ToKilopascals(150.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToKilopascals(98.76), 334.4397421201, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 334.4397421201, InchesOfMercury.ToKilopascals(98.76));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToHectopascals(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToHectopascals(42.195), 1428.886686792, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1428.886686792, InchesOfMercury.ToHectopascals(42.195));
+    }
+    if !cmp.Equal(InchesOfMercury.ToHectopascals(71.3), 2414.495100563, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2414.495100563, InchesOfMercury.ToHectopascals(71.3));
+    }
+    if !cmp.Equal(InchesOfMercury.ToHectopascals(25.0), 846.5971600853, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 846.5971600853, InchesOfMercury.ToHectopascals(25.0));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToMegapascals(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToMegapascals(366.0), 1.239418242365, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.239418242365, InchesOfMercury.ToMegapascals(366.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToMegapascals(555.5), 1.881138889709, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.881138889709, InchesOfMercury.ToMegapascals(555.5));
+    }
+    if !cmp.Equal(InchesOfMercury.ToMegapascals(987.6), 3.344397421201, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.344397421201, InchesOfMercury.ToMegapascals(987.6));
+    }
+}
+
+func TestConvertKnownInchesOfMercuryToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(InchesOfMercury.ToMillimetresOfMercury(64.0), 1625.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1625.6, InchesOfMercury.ToMillimetresOfMercury(64.0));
+    }
+    if !cmp.Equal(InchesOfMercury.ToMillimetresOfMercury(0.7), 17.78, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 17.78, InchesOfMercury.ToMillimetresOfMercury(0.7));
+    }
+    if !cmp.Equal(InchesOfMercury.ToMillimetresOfMercury(25.0), 635.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 635.0, InchesOfMercury.ToMillimetresOfMercury(25.0));
+    }
+}
+
+func TestConvertKnownKilopascalsToPascals(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToPascals(98.76), 98760.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98760.0, Kilopascals.ToPascals(98.76));
+    }
+    if !cmp.Equal(Kilopascals.ToPascals(8.1), 8100.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8100.0, Kilopascals.ToPascals(8.1));
+    }
+    if !cmp.Equal(Kilopascals.ToPascals(90.9), 90900.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 90900.0, Kilopascals.ToPascals(90.9));
+    }
+}
+
+func TestConvertKnownKilopascalsToBars(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToBars(333.0), 3.33, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.33, Kilopascals.ToBars(333.0));
+    }
+    if !cmp.Equal(Kilopascals.ToBars(640.0), 6.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.4, Kilopascals.ToBars(640.0));
+    }
+    if !cmp.Equal(Kilopascals.ToBars(150.0), 1.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.5, Kilopascals.ToBars(150.0));
+    }
+}
+
+func TestConvertKnownKilopascalsToAtmospheres(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToAtmospheres(700.0), 6.908462867012, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.908462867012, Kilopascals.ToAtmospheres(700.0));
+    }
+    if !cmp.Equal(Kilopascals.ToAtmospheres(120.0), 1.184307920059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.184307920059, Kilopascals.ToAtmospheres(120.0));
+    }
+    if !cmp.Equal(Kilopascals.ToAtmospheres(150.0), 1.480384900074, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.480384900074, Kilopascals.ToAtmospheres(150.0));
+    }
+}
+
+func TestConvertKnownKilopascalsToTorrs(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToTorrs(3.3), 24.75203552924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24.75203552924, Kilopascals.ToTorrs(3.3));
+    }
+    if !cmp.Equal(Kilopascals.ToTorrs(98.76), 740.7609178386, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 740.7609178386, Kilopascals.ToTorrs(98.76));
+    }
+    if !cmp.Equal(Kilopascals.ToTorrs(55.55), 416.6592647422, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 416.6592647422, Kilopascals.ToTorrs(55.55));
+    }
+}
+
+func TestConvertKnownKilopascalsToPsi(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToPsi(71.3), 10.34119070016, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10.34119070016, Kilopascals.ToPsi(71.3));
+    }
+    if !cmp.Equal(Kilopascals.ToPsi(25.0), 3.625943443255, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.625943443255, Kilopascals.ToPsi(25.0));
+    }
+    if !cmp.Equal(Kilopascals.ToPsi(150.0), 21.75566065953, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 21.75566065953, Kilopascals.ToPsi(150.0));
+    }
+}
+
+func TestConvertKnownKilopascalsToHectopascals(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToHectopascals(36.6), 366.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 366.0, Kilopascals.ToHectopascals(36.6));
+    }
+    if !cmp.Equal(Kilopascals.ToHectopascals(7.89), 78.9, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 78.9, Kilopascals.ToHectopascals(7.89));
+    }
+    if !cmp.Equal(Kilopascals.ToHectopascals(123.4), 1234.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1234.0, Kilopascals.ToHectopascals(123.4));
+    }
+}
+
+func TestConvertKnownKilopascalsToMegapascals(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToMegapascals(3300.0), 3.3, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.3, Kilopascals.ToMegapascals(3300.0));
+    }
+    if !cmp.Equal(Kilopascals.ToMegapascals(6400.0), 6.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.4, Kilopascals.ToMegapascals(6400.0));
+    }
+    if !cmp.Equal(Kilopascals.ToMegapascals(7000.0), 7.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0, Kilopascals.ToMegapascals(7000.0));
+    }
+}
+
+func TestConvertKnownKilopascalsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToMillimetresOfMercury(55.55), 416.6592053823, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 416.6592053823, Kilopascals.ToMillimetresOfMercury(55.55));
+    }
+    if !cmp.Equal(Kilopascals.ToMillimetresOfMercury(19.99), 149.9373090115, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 149.9373090115, Kilopascals.ToMillimetresOfMercury(19.99));
+    }
+    if !cmp.Equal(Kilopascals.ToMillimetresOfMercury(812.5), 6094.250303746, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6094.250303746, Kilopascals.ToMillimetresOfMercury(812.5));
+    }
+}
+
+func TestConvertKnownKilopascalsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Kilopascals.ToInchesOfMercury(12.0), 3.543597996121, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.543597996121, Kilopascals.ToInchesOfMercury(12.0));
+    }
+    if !cmp.Equal(Kilopascals.ToInchesOfMercury(333.0), 98.33484439236, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98.33484439236, Kilopascals.ToInchesOfMercury(333.0));
+    }
+    if !cmp.Equal(Kilopascals.ToInchesOfMercury(25.0), 7.382495825253, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.382495825253, Kilopascals.ToInchesOfMercury(25.0));
+    }
+}
+
+func TestConvertKnownMegapascalsToPascals(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToPascals(0.67), 670000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 670000.0, Megapascals.ToPascals(0.67));
+    }
+    if !cmp.Equal(Megapascals.ToPascals(0.8125), 812500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 812500.0, Megapascals.ToPascals(0.8125));
+    }
+    if !cmp.Equal(Megapascals.ToPascals(0.9876), 987600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987600.0, Megapascals.ToPascals(0.9876));
+    }
+}
+
+func TestConvertKnownMegapascalsToBars(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToBars(123.4), 1234.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1234.0, Megapascals.ToBars(123.4));
+    }
+    if !cmp.Equal(Megapascals.ToBars(333.0), 3330.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3330.0, Megapascals.ToBars(333.0));
+    }
+    if !cmp.Equal(Megapascals.ToBars(64.0), 640.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 640.0, Megapascals.ToBars(64.0));
+    }
+}
+
+func TestConvertKnownMegapascalsToAtmospheres(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToAtmospheres(64.0), 631.6308906982, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 631.6308906982, Megapascals.ToAtmospheres(64.0));
+    }
+    if !cmp.Equal(Megapascals.ToAtmospheres(6.7), 66.12385886997, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 66.12385886997, Megapascals.ToAtmospheres(6.7));
+    }
+    if !cmp.Equal(Megapascals.ToAtmospheres(12.0), 118.4307920059, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 118.4307920059, Megapascals.ToAtmospheres(12.0));
+    }
+}
+
+func TestConvertKnownMegapascalsToTorrs(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToTorrs(123.4), 925576.1164569, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 925576.1164569, Megapascals.ToTorrs(123.4));
+    }
+    if !cmp.Equal(Megapascals.ToTorrs(4.5), 33752.77572169, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 33752.77572169, Megapascals.ToTorrs(4.5));
+    }
+    if !cmp.Equal(Megapascals.ToTorrs(3.3), 24752.03552924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24752.03552924, Megapascals.ToTorrs(3.3));
+    }
+}
+
+func TestConvertKnownMegapascalsToPsi(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToPsi(1.1), 159.5415115032, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 159.5415115032, Megapascals.ToPsi(1.1));
+    }
+    if !cmp.Equal(Megapascals.ToPsi(17.0), 2465.641541414, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2465.641541414, Megapascals.ToPsi(17.0));
+    }
+    if !cmp.Equal(Megapascals.ToPsi(98.76), 14323.92697824, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 14323.92697824, Megapascals.ToPsi(98.76));
+    }
+}
+
+func TestConvertKnownMegapascalsToKilopascals(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToKilopascals(64.0), 64000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 64000.0, Megapascals.ToKilopascals(64.0));
+    }
+    if !cmp.Equal(Megapascals.ToKilopascals(333.0), 333000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 333000.0, Megapascals.ToKilopascals(333.0));
+    }
+    if !cmp.Equal(Megapascals.ToKilopascals(8.1), 8100.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8100.0, Megapascals.ToKilopascals(8.1));
+    }
+}
+
+func TestConvertKnownMegapascalsToHectopascals(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToHectopascals(12.34), 123400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 123400.0, Megapascals.ToHectopascals(12.34));
+    }
+    if !cmp.Equal(Megapascals.ToHectopascals(90.9), 909000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 909000.0, Megapascals.ToHectopascals(90.9));
+    }
+    if !cmp.Equal(Megapascals.ToHectopascals(3.3), 33000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 33000.0, Megapascals.ToHectopascals(3.3));
+    }
+}
+
+func TestConvertKnownMegapascalsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToMillimetresOfMercury(123.4), 925575.9845935, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 925575.9845935, Megapascals.ToMillimetresOfMercury(123.4));
+    }
+    if !cmp.Equal(Megapascals.ToMillimetresOfMercury(17.0), 127510.4678938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 127510.4678938, Megapascals.ToMillimetresOfMercury(17.0));
+    }
+    if !cmp.Equal(Megapascals.ToMillimetresOfMercury(8.1), 60754.9876435, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 60754.9876435, Megapascals.ToMillimetresOfMercury(8.1));
+    }
+}
+
+func TestConvertKnownMegapascalsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Megapascals.ToInchesOfMercury(5.08), 1500.123151691, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1500.123151691, Megapascals.ToInchesOfMercury(5.08));
+    }
+    if !cmp.Equal(Megapascals.ToInchesOfMercury(8.1), 2391.928647382, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2391.928647382, Megapascals.ToInchesOfMercury(8.1));
+    }
+    if !cmp.Equal(Megapascals.ToInchesOfMercury(123.4), 36439.99939345, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 36439.99939345, Megapascals.ToInchesOfMercury(123.4));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToPascals(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToPascals(42.195), 5625.538136976, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5625.538136976, MillimetresOfMercury.ToPascals(42.195));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToPascals(123.4), 16451.98260701, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 16451.98260701, MillimetresOfMercury.ToPascals(123.4));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToPascals(19.99), 2665.114524426, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2665.114524426, MillimetresOfMercury.ToPascals(19.99));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToBars(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToBars(5555.0), 7.406058620903, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.406058620903, MillimetresOfMercury.ToBars(5555.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToBars(1999.0), 2.665114524426, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.665114524426, MillimetresOfMercury.ToBars(1999.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToBars(3330.0), 4.43963550092, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.43963550092, MillimetresOfMercury.ToBars(3330.0));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToAtmospheres(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToAtmospheres(5555.0), 7.309211567632, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.309211567632, MillimetresOfMercury.ToAtmospheres(5555.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToAtmospheres(2500.0), 3.28947415285, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.28947415285, MillimetresOfMercury.ToAtmospheres(2500.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToAtmospheres(6700.0), 8.815790729637, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.815790729637, MillimetresOfMercury.ToAtmospheres(6700.0));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToTorrs(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToTorrs(90.9), 90.90001295019, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 90.90001295019, MillimetresOfMercury.ToTorrs(90.9));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToTorrs(333.0), 333.0000474413, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 333.0000474413, MillimetresOfMercury.ToTorrs(333.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToTorrs(25.0), 25.00000356166, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25.00000356166, MillimetresOfMercury.ToTorrs(25.0));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToPsi(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToPsi(123.4), 2.386158338498, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.386158338498, MillimetresOfMercury.ToPsi(123.4));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToPsi(250.0), 4.834194364866, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.834194364866, MillimetresOfMercury.ToPsi(250.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToPsi(70.0), 1.353574422162, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.353574422162, MillimetresOfMercury.ToPsi(70.0));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToKilopascals(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToKilopascals(150.0), 19.99835811225, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 19.99835811225, MillimetresOfMercury.ToKilopascals(150.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToKilopascals(8.1), 1.079911338062, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.079911338062, MillimetresOfMercury.ToKilopascals(8.1));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToKilopascals(812.5), 108.3244397747, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 108.3244397747, MillimetresOfMercury.ToKilopascals(812.5));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToHectopascals(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToHectopascals(19.99), 26.65114524426, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 26.65114524426, MillimetresOfMercury.ToHectopascals(19.99));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToHectopascals(55.55), 74.06058620903, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 74.06058620903, MillimetresOfMercury.ToHectopascals(55.55));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToHectopascals(3.3), 4.399638784695, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.399638784695, MillimetresOfMercury.ToHectopascals(3.3));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToMegapascals(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToMegapascals(33000.0), 4.399638784695, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.399638784695, MillimetresOfMercury.ToMegapascals(33000.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToMegapascals(25000.0), 3.333059685375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.333059685375, MillimetresOfMercury.ToMegapascals(25000.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToMegapascals(19990.0), 2.665114524426, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.665114524426, MillimetresOfMercury.ToMegapascals(19990.0));
+    }
+}
+
+func TestConvertKnownMillimetresOfMercuryToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(MillimetresOfMercury.ToInchesOfMercury(250.0), 9.842519685039, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.842519685039, MillimetresOfMercury.ToInchesOfMercury(250.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToInchesOfMercury(81.0), 3.188976377953, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.188976377953, MillimetresOfMercury.ToInchesOfMercury(81.0));
+    }
+    if !cmp.Equal(MillimetresOfMercury.ToInchesOfMercury(78.9), 3.106299212598, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.106299212598, MillimetresOfMercury.ToInchesOfMercury(78.9));
+    }
+}
+
+func TestConvertKnownPascalsToAtmospheres(t *testing.T) {
     if !cmp.Equal(Pascals.ToAtmospheres(90000.0), 0.88823094, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.88823094, Pascals.ToAtmospheres(90000.0));
     }
@@ -127,7 +787,7 @@ func TestConvertKnownPascalsToAtmospheres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPascalsToBars(t * testing.T) {
+func TestConvertKnownPascalsToBars(t *testing.T) {
     if !cmp.Equal(Pascals.ToBars(10000.0), 0.1, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1, Pascals.ToBars(10000.0));
     }
@@ -139,7 +799,7 @@ func TestConvertKnownPascalsToBars(t * testing.T) {
     }
 }
 
-func TestConvertKnownPascalsToTorrs(t * testing.T) {
+func TestConvertKnownPascalsToTorrs(t *testing.T) {
     if !cmp.Equal(Pascals.ToTorrs(80000.0), 600.04935, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 600.04935, Pascals.ToTorrs(80000.0));
     }
@@ -151,7 +811,7 @@ func TestConvertKnownPascalsToTorrs(t * testing.T) {
     }
 }
 
-func TestConvertKnownPascalsToPsi(t * testing.T) {
+func TestConvertKnownPascalsToPsi(t *testing.T) {
     if !cmp.Equal(Pascals.ToPsi(800.0), 0.11603, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.11603, Pascals.ToPsi(800.0));
     }
@@ -163,7 +823,67 @@ func TestConvertKnownPascalsToPsi(t * testing.T) {
     }
 }
 
-func TestConvertKnownPsiToBars(t * testing.T) {
+func TestConvertKnownPascalsToKilopascals(t *testing.T) {
+    if !cmp.Equal(Pascals.ToKilopascals(7130.0), 7.13, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.13, Pascals.ToKilopascals(7130.0));
+    }
+    if !cmp.Equal(Pascals.ToKilopascals(1100.0), 1.1, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.1, Pascals.ToKilopascals(1100.0));
+    }
+    if !cmp.Equal(Pascals.ToKilopascals(1999.0), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, Pascals.ToKilopascals(1999.0));
+    }
+}
+
+func TestConvertKnownPascalsToHectopascals(t *testing.T) {
+    if !cmp.Equal(Pascals.ToHectopascals(250.0), 2.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.5, Pascals.ToHectopascals(250.0));
+    }
+    if !cmp.Equal(Pascals.ToHectopascals(508.0), 5.08, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.08, Pascals.ToHectopascals(508.0));
+    }
+    if !cmp.Equal(Pascals.ToHectopascals(812.5), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, Pascals.ToHectopascals(812.5));
+    }
+}
+
+func TestConvertKnownPascalsToMegapascals(t *testing.T) {
+    if !cmp.Equal(Pascals.ToMegapascals(2.5e+6), 2.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.5, Pascals.ToMegapascals(2.5e+6));
+    }
+    if !cmp.Equal(Pascals.ToMegapascals(5.08e+6), 5.08, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.08, Pascals.ToMegapascals(5.08e+6));
+    }
+    if !cmp.Equal(Pascals.ToMegapascals(3.66e+6), 3.66, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.66, Pascals.ToMegapascals(3.66e+6));
+    }
+}
+
+func TestConvertKnownPascalsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Pascals.ToMillimetresOfMercury(909.0), 6.818059724437, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.818059724437, Pascals.ToMillimetresOfMercury(909.0));
+    }
+    if !cmp.Equal(Pascals.ToMillimetresOfMercury(366.0), 2.745225367595, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.745225367595, Pascals.ToMillimetresOfMercury(366.0));
+    }
+    if !cmp.Equal(Pascals.ToMillimetresOfMercury(333.0), 2.497705047566, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.497705047566, Pascals.ToMillimetresOfMercury(333.0));
+    }
+}
+
+func TestConvertKnownPascalsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Pascals.ToInchesOfMercury(3660.0), 1.080797388817, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.080797388817, Pascals.ToInchesOfMercury(3660.0));
+    }
+    if !cmp.Equal(Pascals.ToInchesOfMercury(5555.0), 1.640390572371, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.640390572371, Pascals.ToInchesOfMercury(5555.0));
+    }
+    if !cmp.Equal(Pascals.ToInchesOfMercury(15000.0), 4.429497495152, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.429497495152, Pascals.ToInchesOfMercury(15000.0));
+    }
+}
+
+func TestConvertKnownPsiToBars(t *testing.T) {
     if !cmp.Equal(Psi.ToBars(900.0), 62.0528, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 62.0528, Psi.ToBars(900.0));
     }
@@ -175,7 +895,7 @@ func TestConvertKnownPsiToBars(t * testing.T) {
     }
 }
 
-func TestConvertKnownPsiToPascals(t * testing.T) {
+func TestConvertKnownPsiToPascals(t *testing.T) {
     if !cmp.Equal(Psi.ToPascals(0.9), 6205.28, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6205.28, Psi.ToPascals(0.9));
     }
@@ -187,7 +907,7 @@ func TestConvertKnownPsiToPascals(t * testing.T) {
     }
 }
 
-func TestConvertKnownPsiToAtmospheres(t * testing.T) {
+func TestConvertKnownPsiToAtmospheres(t *testing.T) {
     if !cmp.Equal(Psi.ToAtmospheres(2.0), 0.136092, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.136092, Psi.ToAtmospheres(2.0));
     }
@@ -199,7 +919,7 @@ func TestConvertKnownPsiToAtmospheres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPsiToTorrs(t * testing.T) {
+func TestConvertKnownPsiToTorrs(t *testing.T) {
     if !cmp.Equal(Psi.ToTorrs(6.0), 310.29, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 310.29, Psi.ToTorrs(6.0));
     }
@@ -211,7 +931,67 @@ func TestConvertKnownPsiToTorrs(t * testing.T) {
     }
 }
 
-func TestConvertKnownTorrsToBars(t * testing.T) {
+func TestConvertKnownPsiToKilopascals(t *testing.T) {
+    if !cmp.Equal(Psi.ToKilopascals(3.3), 22.75269906746, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22.75269906746, Psi.ToKilopascals(3.3));
+    }
+    if !cmp.Equal(Psi.ToKilopascals(17.0), 117.2108739839, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 117.2108739839, Psi.ToKilopascals(17.0));
+    }
+    if !cmp.Equal(Psi.ToKilopascals(25.0), 172.3689323292, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 172.3689323292, Psi.ToKilopascals(25.0));
+    }
+}
+
+func TestConvertKnownPsiToHectopascals(t *testing.T) {
+    if !cmp.Equal(Psi.ToHectopascals(2.5), 172.3689323292, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 172.3689323292, Psi.ToHectopascals(2.5));
+    }
+    if !cmp.Equal(Psi.ToHectopascals(19.99), 1378.261982904, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1378.261982904, Psi.ToHectopascals(19.99));
+    }
+    if !cmp.Equal(Psi.ToHectopascals(17.0), 1172.108739839, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1172.108739839, Psi.ToHectopascals(17.0));
+    }
+}
+
+func TestConvertKnownPsiToMegapascals(t *testing.T) {
+    if !cmp.Equal(Psi.ToMegapascals(1234.0), 8.50813049977, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.50813049977, Psi.ToMegapascals(1234.0));
+    }
+    if !cmp.Equal(Psi.ToMegapascals(670.0), 4.619487386423, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.619487386423, Psi.ToMegapascals(670.0));
+    }
+    if !cmp.Equal(Psi.ToMegapascals(555.5), 3.830037676355, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.830037676355, Psi.ToMegapascals(555.5));
+    }
+}
+
+func TestConvertKnownPsiToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Psi.ToMillimetresOfMercury(812.5), 42018.37672815, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 42018.37672815, Psi.ToMillimetresOfMercury(812.5));
+    }
+    if !cmp.Equal(Psi.ToMillimetresOfMercury(36.6), 1892.766262462, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1892.766262462, Psi.ToMillimetresOfMercury(36.6));
+    }
+    if !cmp.Equal(Psi.ToMillimetresOfMercury(17.0), 879.1537284658, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 879.1537284658, Psi.ToMillimetresOfMercury(17.0));
+    }
+}
+
+func TestConvertKnownPsiToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Psi.ToInchesOfMercury(55.55), 113.100948625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 113.100948625, Psi.ToInchesOfMercury(55.55));
+    }
+    if !cmp.Equal(Psi.ToInchesOfMercury(98.76), 201.0774020919, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 201.0774020919, Psi.ToInchesOfMercury(98.76));
+    }
+    if !cmp.Equal(Psi.ToInchesOfMercury(17.0), 34.6123515144, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 34.6123515144, Psi.ToInchesOfMercury(17.0));
+    }
+}
+
+func TestConvertKnownTorrsToBars(t *testing.T) {
     if !cmp.Equal(Torrs.ToBars(100.0), 0.133322, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.133322, Torrs.ToBars(100.0));
     }
@@ -223,7 +1003,7 @@ func TestConvertKnownTorrsToBars(t * testing.T) {
     }
 }
 
-func TestConvertKnownTorrsToPascals(t * testing.T) {
+func TestConvertKnownTorrsToPascals(t *testing.T) {
     if !cmp.Equal(Torrs.ToPascals(190.0), 25331.2499, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 25331.2499, Torrs.ToPascals(190.0));
     }
@@ -235,7 +1015,7 @@ func TestConvertKnownTorrsToPascals(t * testing.T) {
     }
 }
 
-func TestConvertKnownTorrsToAtmospheres(t * testing.T) {
+func TestConvertKnownTorrsToAtmospheres(t *testing.T) {
     if !cmp.Equal(Torrs.ToAtmospheres(5678.0), 7.471053, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.471053, Torrs.ToAtmospheres(5678.0));
     }
@@ -247,7 +1027,7 @@ func TestConvertKnownTorrsToAtmospheres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTorrsToPsi(t * testing.T) {
+func TestConvertKnownTorrsToPsi(t *testing.T) {
     if !cmp.Equal(Torrs.ToPsi(4500.0), 87.01549, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 87.01549, Torrs.ToPsi(4500.0));
     }
@@ -256,6 +1036,66 @@ func TestConvertKnownTorrsToPsi(t * testing.T) {
     }
     if !cmp.Equal(Torrs.ToPsi(900.0), 17.4031, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 17.4031, Torrs.ToPsi(900.0));
+    }
+}
+
+func TestConvertKnownTorrsToKilopascals(t *testing.T) {
+    if !cmp.Equal(Torrs.ToKilopascals(71.3), 9.505884868421, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.505884868421, Torrs.ToKilopascals(71.3));
+    }
+    if !cmp.Equal(Torrs.ToKilopascals(98.76), 13.16691710526, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 13.16691710526, Torrs.ToKilopascals(98.76));
+    }
+    if !cmp.Equal(Torrs.ToKilopascals(50.8), 6.772776315789, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.772776315789, Torrs.ToKilopascals(50.8));
+    }
+}
+
+func TestConvertKnownTorrsToHectopascals(t *testing.T) {
+    if !cmp.Equal(Torrs.ToHectopascals(98.76), 131.6691710526, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 131.6691710526, Torrs.ToHectopascals(98.76));
+    }
+    if !cmp.Equal(Torrs.ToHectopascals(3.3), 4.399638157895, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.399638157895, Torrs.ToHectopascals(3.3));
+    }
+    if !cmp.Equal(Torrs.ToHectopascals(7.89), 10.51913486842, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10.51913486842, Torrs.ToHectopascals(7.89));
+    }
+}
+
+func TestConvertKnownTorrsToMegapascals(t *testing.T) {
+    if !cmp.Equal(Torrs.ToMegapascals(70000.0), 9.332565789474, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.332565789474, Torrs.ToMegapascals(70000.0));
+    }
+    if !cmp.Equal(Torrs.ToMegapascals(12340.0), 1.645198026316, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.645198026316, Torrs.ToMegapascals(12340.0));
+    }
+    if !cmp.Equal(Torrs.ToMegapascals(11000.0), 1.466546052632, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.466546052632, Torrs.ToMegapascals(11000.0));
+    }
+}
+
+func TestConvertKnownTorrsToMillimetresOfMercury(t *testing.T) {
+    if !cmp.Equal(Torrs.ToMillimetresOfMercury(8.1), 8.099998846023, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.099998846023, Torrs.ToMillimetresOfMercury(8.1));
+    }
+    if !cmp.Equal(Torrs.ToMillimetresOfMercury(7.0), 6.999999002736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.999999002736, Torrs.ToMillimetresOfMercury(7.0));
+    }
+    if !cmp.Equal(Torrs.ToMillimetresOfMercury(4.5), 4.499999358902, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.499999358902, Torrs.ToMillimetresOfMercury(4.5));
+    }
+}
+
+func TestConvertKnownTorrsToInchesOfMercury(t *testing.T) {
+    if !cmp.Equal(Torrs.ToInchesOfMercury(250.0), 9.842518282812, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.842518282812, Torrs.ToInchesOfMercury(250.0));
+    }
+    if !cmp.Equal(Torrs.ToInchesOfMercury(812.5), 31.98818441914, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 31.98818441914, Torrs.ToInchesOfMercury(812.5));
+    }
+    if !cmp.Equal(Torrs.ToInchesOfMercury(45.0), 1.771653290906, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.771653290906, Torrs.ToInchesOfMercury(45.0));
     }
 }
 

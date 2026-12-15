@@ -139,7 +139,7 @@ type SquareKilometres float64
 
 // ToSquareMetres converts the supplied Square Kilometres value to Square Metres
 func (value SquareKilometres) ToSquareMetres() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToSquareMiles converts the supplied Square Kilometres value to Square Miles
 func (value SquareKilometres) ToSquareMiles() float64 { 
@@ -171,7 +171,7 @@ type SquareMetres float64
 
 // ToSquareKilometres converts the supplied Square Metres value to Square Kilometres
 func (value SquareMetres) ToSquareKilometres() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToSquareMiles converts the supplied Square Metres value to Square Miles
 func (value SquareMetres) ToSquareMiles() float64 { 

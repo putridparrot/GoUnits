@@ -6,6 +6,50 @@
 
 package mass
 
+// AtomicMassUnits (Atomic Mass Units) conversion functions
+type AtomicMassUnits float64
+
+// ToMilligrams converts the supplied Atomic Mass Units value to Milligrams
+func (value AtomicMassUnits) ToMilligrams() float64 { 
+	return float64(value * 1.66053906892e-21)
+}
+// ToGrams converts the supplied Atomic Mass Units value to Grams
+func (value AtomicMassUnits) ToGrams() float64 { 
+	return float64(value * 1.66053906892e-24)
+}
+// ToKilograms converts the supplied Atomic Mass Units value to Kilograms
+func (value AtomicMassUnits) ToKilograms() float64 { 
+	return float64(value * 1.66053906892e-27)
+}
+// ToTonnes converts the supplied Atomic Mass Units value to Tonnes
+func (value AtomicMassUnits) ToTonnes() float64 { 
+	return float64(value * 1.66053906892e-30)
+}
+// ToOunces converts the supplied Atomic Mass Units value to Ounces
+func (value AtomicMassUnits) ToOunces() float64 { 
+	return float64(value / 1.7072481855809801e+25)
+}
+// ToPounds converts the supplied Atomic Mass Units value to Pounds
+func (value AtomicMassUnits) ToPounds() float64 { 
+	return float64(value / 2.7315970969295681e+26)
+}
+// ToStones converts the supplied Atomic Mass Units value to Stones
+func (value AtomicMassUnits) ToStones() float64 { 
+	return float64(value * 2.614901425574811e-28)
+}
+// ToCarats converts the supplied Atomic Mass Units value to Carats
+func (value AtomicMassUnits) ToCarats() float64 { 
+	return float64(value * 8.3026953446e-24)
+}
+// ToUSTons converts the supplied Atomic Mass Units value to US Tons
+func (value AtomicMassUnits) ToUSTons() float64 { 
+	return float64(value / 5.4631941938591362e+29)
+}
+// ToImperialTons converts the supplied Atomic Mass Units value to Imperial Tons
+func (value AtomicMassUnits) ToImperialTons() float64 { 
+	return float64(value / 6.1187774971222325e+29)
+}
+
 // Carats (Carats) conversion functions
 type Carats float64
 
@@ -23,7 +67,7 @@ func (value Carats) ToKilograms() float64 {
 }
 // ToTonnes converts the supplied Carats value to Tonnes
 func (value Carats) ToTonnes() float64 { 
-	return float64(value / 5e+6)
+	return float64(value / 5.0e+6)
 }
 // ToOunces converts the supplied Carats value to Ounces
 func (value Carats) ToOunces() float64 { 
@@ -36,6 +80,18 @@ func (value Carats) ToPounds() float64 {
 // ToStones converts the supplied Carats value to Stones
 func (value Carats) ToStones() float64 { 
 	return float64(value * 3.1495e-5)
+}
+// ToUSTons converts the supplied Carats value to US Tons
+func (value Carats) ToUSTons() float64 { 
+	return float64(value / 4535923.7)
+}
+// ToImperialTons converts the supplied Carats value to Imperial Tons
+func (value Carats) ToImperialTons() float64 { 
+	return float64(value / 5080234.544)
+}
+// ToAtomicMassUnits converts the supplied Carats value to Atomic Mass Units
+func (value Carats) ToAtomicMassUnits() float64 { 
+	return float64(value / 8.3026953446e-24)
 }
 
 // Grams (Grams) conversion functions
@@ -51,7 +107,7 @@ func (value Grams) ToKilograms() float64 {
 }
 // ToTonnes converts the supplied Grams value to Tonnes
 func (value Grams) ToTonnes() float64 { 
-	return float64(value * 1e-6)
+	return float64(value * 1.0e-6)
 }
 // ToOunces converts the supplied Grams value to Ounces
 func (value Grams) ToOunces() float64 { 
@@ -69,13 +125,69 @@ func (value Grams) ToStones() float64 {
 func (value Grams) ToCarats() float64 { 
 	return float64(value * 5.0)
 }
+// ToUSTons converts the supplied Grams value to US Tons
+func (value Grams) ToUSTons() float64 { 
+	return float64(value / 907184.74)
+}
+// ToImperialTons converts the supplied Grams value to Imperial Tons
+func (value Grams) ToImperialTons() float64 { 
+	return float64(value / 1016046.9088)
+}
+// ToAtomicMassUnits converts the supplied Grams value to Atomic Mass Units
+func (value Grams) ToAtomicMassUnits() float64 { 
+	return float64(value / 1.66053906892e-24)
+}
+
+// ImperialTons (Imperial Tons) conversion functions
+type ImperialTons float64
+
+// ToMilligrams converts the supplied Imperial Tons value to Milligrams
+func (value ImperialTons) ToMilligrams() float64 { 
+	return float64(value * 1016046908.8)
+}
+// ToGrams converts the supplied Imperial Tons value to Grams
+func (value ImperialTons) ToGrams() float64 { 
+	return float64(value * 1016046.9088)
+}
+// ToKilograms converts the supplied Imperial Tons value to Kilograms
+func (value ImperialTons) ToKilograms() float64 { 
+	return float64(value * 1016.0469088)
+}
+// ToTonnes converts the supplied Imperial Tons value to Tonnes
+func (value ImperialTons) ToTonnes() float64 { 
+	return float64(value * 1.0160469088)
+}
+// ToOunces converts the supplied Imperial Tons value to Ounces
+func (value ImperialTons) ToOunces() float64 { 
+	return float64(value * 35840.0)
+}
+// ToPounds converts the supplied Imperial Tons value to Pounds
+func (value ImperialTons) ToPounds() float64 { 
+	return float64(value * 2240.0)
+}
+// ToStones converts the supplied Imperial Tons value to Stones
+func (value ImperialTons) ToStones() float64 { 
+	return float64(value * 160.0)
+}
+// ToCarats converts the supplied Imperial Tons value to Carats
+func (value ImperialTons) ToCarats() float64 { 
+	return float64(value * 5080234.544)
+}
+// ToUSTons converts the supplied Imperial Tons value to US Tons
+func (value ImperialTons) ToUSTons() float64 { 
+	return float64(value * 1.12)
+}
+// ToAtomicMassUnits converts the supplied Imperial Tons value to Atomic Mass Units
+func (value ImperialTons) ToAtomicMassUnits() float64 { 
+	return float64(value * 6.1187774971222325e+29)
+}
 
 // Kilograms (Kilograms) conversion functions
 type Kilograms float64
 
 // ToMilligrams converts the supplied Kilograms value to Milligrams
 func (value Kilograms) ToMilligrams() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToGrams converts the supplied Kilograms value to Grams
 func (value Kilograms) ToGrams() float64 { 
@@ -101,6 +213,18 @@ func (value Kilograms) ToStones() float64 {
 func (value Kilograms) ToCarats() float64 { 
 	return float64(value * 5000.0)
 }
+// ToUSTons converts the supplied Kilograms value to US Tons
+func (value Kilograms) ToUSTons() float64 { 
+	return float64(value / 907.18474)
+}
+// ToImperialTons converts the supplied Kilograms value to Imperial Tons
+func (value Kilograms) ToImperialTons() float64 { 
+	return float64(value / 1016.0469088)
+}
+// ToAtomicMassUnits converts the supplied Kilograms value to Atomic Mass Units
+func (value Kilograms) ToAtomicMassUnits() float64 { 
+	return float64(value / 1.66053906892e-27)
+}
 
 // Milligrams (Milligrams) conversion functions
 type Milligrams float64
@@ -111,11 +235,11 @@ func (value Milligrams) ToGrams() float64 {
 }
 // ToKilograms converts the supplied Milligrams value to Kilograms
 func (value Milligrams) ToKilograms() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToTonnes converts the supplied Milligrams value to Tonnes
 func (value Milligrams) ToTonnes() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
 }
 // ToOunces converts the supplied Milligrams value to Ounces
 func (value Milligrams) ToOunces() float64 { 
@@ -132,6 +256,18 @@ func (value Milligrams) ToStones() float64 {
 // ToCarats converts the supplied Milligrams value to Carats
 func (value Milligrams) ToCarats() float64 { 
 	return float64(value / 200.0)
+}
+// ToUSTons converts the supplied Milligrams value to US Tons
+func (value Milligrams) ToUSTons() float64 { 
+	return float64(value / 907184740.0)
+}
+// ToImperialTons converts the supplied Milligrams value to Imperial Tons
+func (value Milligrams) ToImperialTons() float64 { 
+	return float64(value / 1016046908.8)
+}
+// ToAtomicMassUnits converts the supplied Milligrams value to Atomic Mass Units
+func (value Milligrams) ToAtomicMassUnits() float64 { 
+	return float64(value / 1.66053906892e-21)
 }
 
 // Ounces (Ounces) conversion functions
@@ -165,6 +301,18 @@ func (value Ounces) ToStones() float64 {
 func (value Ounces) ToCarats() float64 { 
 	return float64(value / 0.00705479)
 }
+// ToUSTons converts the supplied Ounces value to US Tons
+func (value Ounces) ToUSTons() float64 { 
+	return float64(value / 32000.0)
+}
+// ToImperialTons converts the supplied Ounces value to Imperial Tons
+func (value Ounces) ToImperialTons() float64 { 
+	return float64(value / 35840.0)
+}
+// ToAtomicMassUnits converts the supplied Ounces value to Atomic Mass Units
+func (value Ounces) ToAtomicMassUnits() float64 { 
+	return float64(value * 1.7072481855809801e+25)
+}
 
 // Pounds (Pounds) conversion functions
 type Pounds float64
@@ -196,6 +344,18 @@ func (value Pounds) ToStones() float64 {
 // ToCarats converts the supplied Pounds value to Carats
 func (value Pounds) ToCarats() float64 { 
 	return float64(value / 0.000440925)
+}
+// ToUSTons converts the supplied Pounds value to US Tons
+func (value Pounds) ToUSTons() float64 { 
+	return float64(value / 2000.0)
+}
+// ToImperialTons converts the supplied Pounds value to Imperial Tons
+func (value Pounds) ToImperialTons() float64 { 
+	return float64(value / 2240.0)
+}
+// ToAtomicMassUnits converts the supplied Pounds value to Atomic Mass Units
+func (value Pounds) ToAtomicMassUnits() float64 { 
+	return float64(value * 2.7315970969295681e+26)
 }
 
 // Stones (Stones) conversion functions
@@ -229,17 +389,29 @@ func (value Stones) ToPounds() float64 {
 func (value Stones) ToCarats() float64 { 
 	return float64(value / 3.1495e-5)
 }
+// ToUSTons converts the supplied Stones value to US Tons
+func (value Stones) ToUSTons() float64 { 
+	return float64(value * 0.007)
+}
+// ToImperialTons converts the supplied Stones value to Imperial Tons
+func (value Stones) ToImperialTons() float64 { 
+	return float64(value / 160.0)
+}
+// ToAtomicMassUnits converts the supplied Stones value to Atomic Mass Units
+func (value Stones) ToAtomicMassUnits() float64 { 
+	return float64(value / 2.614901425574811e-28)
+}
 
 // Tonnes (Tonnes) conversion functions
 type Tonnes float64
 
 // ToMilligrams converts the supplied Tonnes value to Milligrams
 func (value Tonnes) ToMilligrams() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToGrams converts the supplied Tonnes value to Grams
 func (value Tonnes) ToGrams() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToKilograms converts the supplied Tonnes value to Kilograms
 func (value Tonnes) ToKilograms() float64 { 
@@ -259,5 +431,61 @@ func (value Tonnes) ToStones() float64 {
 }
 // ToCarats converts the supplied Tonnes value to Carats
 func (value Tonnes) ToCarats() float64 { 
-	return float64(value * 5e+6)
+	return float64(value * 5.0e+6)
+}
+// ToUSTons converts the supplied Tonnes value to US Tons
+func (value Tonnes) ToUSTons() float64 { 
+	return float64(value / 0.90718474)
+}
+// ToImperialTons converts the supplied Tonnes value to Imperial Tons
+func (value Tonnes) ToImperialTons() float64 { 
+	return float64(value / 1.0160469088)
+}
+// ToAtomicMassUnits converts the supplied Tonnes value to Atomic Mass Units
+func (value Tonnes) ToAtomicMassUnits() float64 { 
+	return float64(value / 1.66053906892e-30)
+}
+
+// USTons (US Tons) conversion functions
+type USTons float64
+
+// ToMilligrams converts the supplied US Tons value to Milligrams
+func (value USTons) ToMilligrams() float64 { 
+	return float64(value * 907184740.0)
+}
+// ToGrams converts the supplied US Tons value to Grams
+func (value USTons) ToGrams() float64 { 
+	return float64(value * 907184.74)
+}
+// ToKilograms converts the supplied US Tons value to Kilograms
+func (value USTons) ToKilograms() float64 { 
+	return float64(value * 907.18474)
+}
+// ToTonnes converts the supplied US Tons value to Tonnes
+func (value USTons) ToTonnes() float64 { 
+	return float64(value * 0.90718474)
+}
+// ToOunces converts the supplied US Tons value to Ounces
+func (value USTons) ToOunces() float64 { 
+	return float64(value * 32000.0)
+}
+// ToPounds converts the supplied US Tons value to Pounds
+func (value USTons) ToPounds() float64 { 
+	return float64(value * 2000.0)
+}
+// ToStones converts the supplied US Tons value to Stones
+func (value USTons) ToStones() float64 { 
+	return float64(value / 0.007)
+}
+// ToCarats converts the supplied US Tons value to Carats
+func (value USTons) ToCarats() float64 { 
+	return float64(value * 4535923.7)
+}
+// ToImperialTons converts the supplied US Tons value to Imperial Tons
+func (value USTons) ToImperialTons() float64 { 
+	return float64(value / 1.12)
+}
+// ToAtomicMassUnits converts the supplied US Tons value to Atomic Mass Units
+func (value USTons) ToAtomicMassUnits() float64 { 
+	return float64(value * 5.4631941938591362e+29)
 }

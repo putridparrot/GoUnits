@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownCubicFeetToMillilitres(t * testing.T) {
+func TestConvertKnownCubicFeetToMillilitres(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToMillilitres(0.08), 2265.348, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2265.348, CubicFeet.ToMillilitres(0.08));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownCubicFeetToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToLitres(t * testing.T) {
+func TestConvertKnownCubicFeetToLitres(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToLitres(0.3), 8.49505, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.49505, CubicFeet.ToLitres(0.3));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownCubicFeetToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToKilolitres(t * testing.T) {
+func TestConvertKnownCubicFeetToKilolitres(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToKilolitres(300.0), 8.49505, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.49505, CubicFeet.ToKilolitres(300.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownCubicFeetToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToTeaspoons(t * testing.T) {
+func TestConvertKnownCubicFeetToTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToTeaspoons(0.3), 1435.12, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1435.12, CubicFeet.ToTeaspoons(0.3));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownCubicFeetToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToTablespoons(t * testing.T) {
+func TestConvertKnownCubicFeetToTablespoons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToTablespoons(0.7), 1116.21, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1116.21, CubicFeet.ToTablespoons(0.7));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownCubicFeetToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToQuarts(t * testing.T) {
+func TestConvertKnownCubicFeetToQuarts(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToQuarts(0.6), 14.9492, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14.9492, CubicFeet.ToQuarts(0.6));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownCubicFeetToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToPints(t * testing.T) {
+func TestConvertKnownCubicFeetToPints(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToPints(0.6), 29.8984, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 29.8984, CubicFeet.ToPints(0.6));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownCubicFeetToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToGallons(t * testing.T) {
+func TestConvertKnownCubicFeetToGallons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToGallons(3.0), 18.6865, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 18.6865, CubicFeet.ToGallons(3.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownCubicFeetToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToFluidOunces(t * testing.T) {
+func TestConvertKnownCubicFeetToFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToFluidOunces(14.0), 13952.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13952.6, CubicFeet.ToFluidOunces(14.0));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownCubicFeetToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSTeaspoons(t * testing.T) {
+func TestConvertKnownCubicFeetToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSTeaspoons(5.0), 28725.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 28725.2, CubicFeet.ToUSTeaspoons(5.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownCubicFeetToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSTablespoons(t * testing.T) {
+func TestConvertKnownCubicFeetToUSTablespoons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSTablespoons(1.4), 2681.02, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2681.02, CubicFeet.ToUSTablespoons(1.4));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownCubicFeetToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSQuarts(t * testing.T) {
+func TestConvertKnownCubicFeetToUSQuarts(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSQuarts(6.0), 179.532, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 179.532, CubicFeet.ToUSQuarts(6.0));
     }
@@ -163,7 +163,7 @@ func TestConvertKnownCubicFeetToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSPints(t * testing.T) {
+func TestConvertKnownCubicFeetToUSPints(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSPints(6.9), 412.925, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 412.925, CubicFeet.ToUSPints(6.9));
     }
@@ -175,7 +175,7 @@ func TestConvertKnownCubicFeetToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSGallons(t * testing.T) {
+func TestConvertKnownCubicFeetToUSGallons(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSGallons(77.0), 576.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 576.0, CubicFeet.ToUSGallons(77.0));
     }
@@ -187,7 +187,7 @@ func TestConvertKnownCubicFeetToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSFluidOunces(t * testing.T) {
+func TestConvertKnownCubicFeetToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToUSFluidOunces(20.0), 19150.119, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 19150.119, CubicFeet.ToUSFluidOunces(20.0));
     }
@@ -199,19 +199,19 @@ func TestConvertKnownCubicFeetToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToUSCups(t * testing.T) {
-    if !cmp.Equal(CubicFeet.ToUSCups(77.0), 9084.99, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 9084.99, CubicFeet.ToUSCups(77.0));
+func TestConvertKnownCubicFeetToUSCups(t *testing.T) {
+    if !cmp.Equal(CubicFeet.ToUSCups(12.0), 1436.25974026, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1436.25974026, CubicFeet.ToUSCups(12.0));
     }
-    if !cmp.Equal(CubicFeet.ToUSCups(8.0), 943.895, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 943.895, CubicFeet.ToUSCups(8.0));
+    if !cmp.Equal(CubicFeet.ToUSCups(1.1), 131.6571428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 131.6571428571, CubicFeet.ToUSCups(1.1));
     }
-    if !cmp.Equal(CubicFeet.ToUSCups(4.79714), 566.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 566.0, CubicFeet.ToUSCups(4.79714));
+    if !cmp.Equal(CubicFeet.ToUSCups(64.0), 7660.051948052, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7660.051948052, CubicFeet.ToUSCups(64.0));
     }
 }
 
-func TestConvertKnownCubicFeetToCubicMetres(t * testing.T) {
+func TestConvertKnownCubicFeetToCubicMetres(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToCubicMetres(28.2517), 0.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.8, CubicFeet.ToCubicMetres(28.2517));
     }
@@ -223,7 +223,7 @@ func TestConvertKnownCubicFeetToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToCubicInches(t * testing.T) {
+func TestConvertKnownCubicFeetToCubicInches(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToCubicInches(6.8), 11750.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11750.4, CubicFeet.ToCubicInches(6.8));
     }
@@ -235,7 +235,7 @@ func TestConvertKnownCubicFeetToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicFeetToOilBarrels(t * testing.T) {
+func TestConvertKnownCubicFeetToOilBarrels(t *testing.T) {
     if !cmp.Equal(CubicFeet.ToOilBarrels(67.0), 11.9332, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.9332, CubicFeet.ToOilBarrels(67.0));
     }
@@ -247,7 +247,7 @@ func TestConvertKnownCubicFeetToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToMillilitres(t * testing.T) {
+func TestConvertKnownCubicInchesToMillilitres(t *testing.T) {
     if !cmp.Equal(CubicInches.ToMillilitres(3.9), 63.9095, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 63.9095, CubicInches.ToMillilitres(3.9));
     }
@@ -259,7 +259,7 @@ func TestConvertKnownCubicInchesToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToLitres(t * testing.T) {
+func TestConvertKnownCubicInchesToLitres(t *testing.T) {
     if !cmp.Equal(CubicInches.ToLitres(560.0), 9.17676, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.17676, CubicInches.ToLitres(560.0));
     }
@@ -271,7 +271,7 @@ func TestConvertKnownCubicInchesToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToKilolitres(t * testing.T) {
+func TestConvertKnownCubicInchesToKilolitres(t *testing.T) {
     if !cmp.Equal(CubicInches.ToKilolitres(560.0), 0.009176, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.009176, CubicInches.ToKilolitres(560.0));
     }
@@ -283,7 +283,7 @@ func TestConvertKnownCubicInchesToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToTeaspoons(t * testing.T) {
+func TestConvertKnownCubicInchesToTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToTeaspoons(5.0), 13.8419, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13.8419, CubicInches.ToTeaspoons(5.0));
     }
@@ -295,7 +295,7 @@ func TestConvertKnownCubicInchesToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToTablespoons(t * testing.T) {
+func TestConvertKnownCubicInchesToTablespoons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToTablespoons(34.0), 31.3749, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 31.3749, CubicInches.ToTablespoons(34.0));
     }
@@ -307,7 +307,7 @@ func TestConvertKnownCubicInchesToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToQuarts(t * testing.T) {
+func TestConvertKnownCubicInchesToQuarts(t *testing.T) {
     if !cmp.Equal(CubicInches.ToQuarts(800.0), 11.5349, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.5349, CubicInches.ToQuarts(800.0));
     }
@@ -319,7 +319,7 @@ func TestConvertKnownCubicInchesToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToPints(t * testing.T) {
+func TestConvertKnownCubicInchesToPints(t *testing.T) {
     if !cmp.Equal(CubicInches.ToPints(89.5), 2.58093, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.58093, CubicInches.ToPints(89.5));
     }
@@ -331,7 +331,7 @@ func TestConvertKnownCubicInchesToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToGallons(t * testing.T) {
+func TestConvertKnownCubicInchesToGallons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToGallons(900.0), 3.24419, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.24419, CubicInches.ToGallons(900.0));
     }
@@ -343,7 +343,7 @@ func TestConvertKnownCubicInchesToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToFluidOunces(t * testing.T) {
+func TestConvertKnownCubicInchesToFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicInches.ToFluidOunces(77.0), 44.4093, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 44.4093, CubicInches.ToFluidOunces(77.0));
     }
@@ -355,7 +355,7 @@ func TestConvertKnownCubicInchesToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSTeaspoons(t * testing.T) {
+func TestConvertKnownCubicInchesToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSTeaspoons(678.0), 2254.13, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2254.13, CubicInches.ToUSTeaspoons(678.0));
     }
@@ -367,7 +367,7 @@ func TestConvertKnownCubicInchesToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSTablespoons(t * testing.T) {
+func TestConvertKnownCubicInchesToUSTablespoons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSTablespoons(66.0), 73.1429, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 73.1429, CubicInches.ToUSTablespoons(66.0));
     }
@@ -379,7 +379,7 @@ func TestConvertKnownCubicInchesToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSQuarts(t * testing.T) {
+func TestConvertKnownCubicInchesToUSQuarts(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSQuarts(345.0), 5.97403, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.97403, CubicInches.ToUSQuarts(345.0));
     }
@@ -391,7 +391,7 @@ func TestConvertKnownCubicInchesToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSPints(t * testing.T) {
+func TestConvertKnownCubicInchesToUSPints(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSPints(89.0), 3.08225, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.08225, CubicInches.ToUSPints(89.0));
     }
@@ -403,7 +403,7 @@ func TestConvertKnownCubicInchesToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSGallons(t * testing.T) {
+func TestConvertKnownCubicInchesToUSGallons(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSGallons(600.0), 2.5974, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.5974, CubicInches.ToUSGallons(600.0));
     }
@@ -415,7 +415,7 @@ func TestConvertKnownCubicInchesToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSFluidOunces(t * testing.T) {
+func TestConvertKnownCubicInchesToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicInches.ToUSFluidOunces(900.0), 498.700607, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 498.700607, CubicInches.ToUSFluidOunces(900.0));
     }
@@ -427,19 +427,19 @@ func TestConvertKnownCubicInchesToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToUSCups(t * testing.T) {
-    if !cmp.Equal(CubicInches.ToUSCups(7.0), 0.477956, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.477956, CubicInches.ToUSCups(7.0));
+func TestConvertKnownCubicInchesToUSCups(t *testing.T) {
+    if !cmp.Equal(CubicInches.ToUSCups(25.0), 1.731601731602, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.731601731602, CubicInches.ToUSCups(25.0));
     }
-    if !cmp.Equal(CubicInches.ToUSCups(77.0), 5.25752, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 5.25752, CubicInches.ToUSCups(77.0));
+    if !cmp.Equal(CubicInches.ToUSCups(110.0), 7.619047619048, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.619047619048, CubicInches.ToUSCups(110.0));
     }
-    if !cmp.Equal(CubicInches.ToUSCups(123.0), 8.39837, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 8.39837, CubicInches.ToUSCups(123.0));
+    if !cmp.Equal(CubicInches.ToUSCups(333.0), 23.06493506494, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 23.06493506494, CubicInches.ToUSCups(333.0));
     }
 }
 
-func TestConvertKnownCubicInchesToCubicMetres(t * testing.T) {
+func TestConvertKnownCubicInchesToCubicMetres(t *testing.T) {
     if !cmp.Equal(CubicInches.ToCubicMetres(24409.5), 0.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.4, CubicInches.ToCubicMetres(24409.5));
     }
@@ -451,7 +451,7 @@ func TestConvertKnownCubicInchesToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToCubicFeet(t * testing.T) {
+func TestConvertKnownCubicInchesToCubicFeet(t *testing.T) {
     if !cmp.Equal(CubicInches.ToCubicFeet(11750.4), 6.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.8, CubicInches.ToCubicFeet(11750.4));
     }
@@ -463,7 +463,7 @@ func TestConvertKnownCubicInchesToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicInchesToOilBarrels(t * testing.T) {
+func TestConvertKnownCubicInchesToOilBarrels(t *testing.T) {
     if !cmp.Equal(CubicInches.ToOilBarrels(90000.0), 9.2764378, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.2764378, CubicInches.ToOilBarrels(90000.0));
     }
@@ -475,7 +475,7 @@ func TestConvertKnownCubicInchesToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToMillilitres(t * testing.T) {
+func TestConvertKnownCubicMetresToMillilitres(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToMillilitres(0.01), 10000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10000.0, CubicMetres.ToMillilitres(0.01));
     }
@@ -487,7 +487,7 @@ func TestConvertKnownCubicMetresToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToLitres(t * testing.T) {
+func TestConvertKnownCubicMetresToLitres(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToLitres(0.1), 100.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 100.0, CubicMetres.ToLitres(0.1));
     }
@@ -499,7 +499,7 @@ func TestConvertKnownCubicMetresToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToKilolitres(t * testing.T) {
+func TestConvertKnownCubicMetresToKilolitres(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToKilolitres(0.9), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, CubicMetres.ToKilolitres(0.9));
     }
@@ -511,7 +511,7 @@ func TestConvertKnownCubicMetresToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToTeaspoons(t * testing.T) {
+func TestConvertKnownCubicMetresToTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToTeaspoons(0.1), 16893.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16893.6, CubicMetres.ToTeaspoons(0.1));
     }
@@ -523,7 +523,7 @@ func TestConvertKnownCubicMetresToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToTablespoons(t * testing.T) {
+func TestConvertKnownCubicMetresToTablespoons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToTablespoons(0.9), 50680.8899, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 50680.8899, CubicMetres.ToTablespoons(0.9));
     }
@@ -535,7 +535,7 @@ func TestConvertKnownCubicMetresToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToQuarts(t * testing.T) {
+func TestConvertKnownCubicMetresToQuarts(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToQuarts(0.8), 703.902, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 703.902, CubicMetres.ToQuarts(0.8));
     }
@@ -547,7 +547,7 @@ func TestConvertKnownCubicMetresToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToPints(t * testing.T) {
+func TestConvertKnownCubicMetresToPints(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToPints(0.7), 1231.83, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1231.83, CubicMetres.ToPints(0.7));
     }
@@ -559,7 +559,7 @@ func TestConvertKnownCubicMetresToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToGallons(t * testing.T) {
+func TestConvertKnownCubicMetresToGallons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToGallons(0.2), 43.9938, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 43.9938, CubicMetres.ToGallons(0.2));
     }
@@ -571,7 +571,7 @@ func TestConvertKnownCubicMetresToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToFluidOunces(t * testing.T) {
+func TestConvertKnownCubicMetresToFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToFluidOunces(0.7), 24636.569, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 24636.569, CubicMetres.ToFluidOunces(0.7));
     }
@@ -583,7 +583,7 @@ func TestConvertKnownCubicMetresToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSTeaspoons(t * testing.T) {
+func TestConvertKnownCubicMetresToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSTeaspoons(0.5), 101442.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 101442.0, CubicMetres.ToUSTeaspoons(0.5));
     }
@@ -595,7 +595,7 @@ func TestConvertKnownCubicMetresToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSTablespoons(t * testing.T) {
+func TestConvertKnownCubicMetresToUSTablespoons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSTablespoons(0.2), 13525.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13525.6, CubicMetres.ToUSTablespoons(0.2));
     }
@@ -607,7 +607,7 @@ func TestConvertKnownCubicMetresToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSQuarts(t * testing.T) {
+func TestConvertKnownCubicMetresToUSQuarts(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSQuarts(0.2), 211.338, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 211.338, CubicMetres.ToUSQuarts(0.2));
     }
@@ -619,7 +619,7 @@ func TestConvertKnownCubicMetresToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSPints(t * testing.T) {
+func TestConvertKnownCubicMetresToUSPints(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSPints(0.4), 845.351, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 845.351, CubicMetres.ToUSPints(0.4));
     }
@@ -631,7 +631,7 @@ func TestConvertKnownCubicMetresToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSGallons(t * testing.T) {
+func TestConvertKnownCubicMetresToUSGallons(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSGallons(0.7), 184.92, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 184.92, CubicMetres.ToUSGallons(0.7));
     }
@@ -643,7 +643,7 @@ func TestConvertKnownCubicMetresToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSFluidOunces(t * testing.T) {
+func TestConvertKnownCubicMetresToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToUSFluidOunces(0.9), 30432.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30432.6, CubicMetres.ToUSFluidOunces(0.9));
     }
@@ -655,19 +655,19 @@ func TestConvertKnownCubicMetresToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToUSCups(t * testing.T) {
-    if !cmp.Equal(CubicMetres.ToUSCups(7.0), 29166.7, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 29166.7, CubicMetres.ToUSCups(7.0));
+func TestConvertKnownCubicMetresToUSCups(t *testing.T) {
+    if !cmp.Equal(CubicMetres.ToUSCups(5.08), 21471.90441567, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 21471.90441567, CubicMetres.ToUSCups(5.08));
     }
-    if !cmp.Equal(CubicMetres.ToUSCups(11.0), 45833.37, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 45833.37, CubicMetres.ToUSCups(11.0));
+    if !cmp.Equal(CubicMetres.ToUSCups(98.76), 417434.1102543, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 417434.1102543, CubicMetres.ToUSCups(98.76));
     }
-    if !cmp.Equal(CubicMetres.ToUSCups(66.0), 275000.22, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 275000.22, CubicMetres.ToUSCups(66.0));
+    if !cmp.Equal(CubicMetres.ToUSCups(71.3), 301367.4773302, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 301367.4773302, CubicMetres.ToUSCups(71.3));
     }
 }
 
-func TestConvertKnownCubicMetresToCubicFeet(t * testing.T) {
+func TestConvertKnownCubicMetresToCubicFeet(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToCubicFeet(0.8), 28.2517, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 28.2517, CubicMetres.ToCubicFeet(0.8));
     }
@@ -679,7 +679,7 @@ func TestConvertKnownCubicMetresToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToCubicInches(t * testing.T) {
+func TestConvertKnownCubicMetresToCubicInches(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToCubicInches(0.4), 24409.48, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 24409.48, CubicMetres.ToCubicInches(0.4));
     }
@@ -691,7 +691,7 @@ func TestConvertKnownCubicMetresToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownCubicMetresToOilBarrels(t * testing.T) {
+func TestConvertKnownCubicMetresToOilBarrels(t *testing.T) {
     if !cmp.Equal(CubicMetres.ToOilBarrels(0.09), 0.566083, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.566083, CubicMetres.ToOilBarrels(0.09));
     }
@@ -703,7 +703,7 @@ func TestConvertKnownCubicMetresToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToMillilitres(t * testing.T) {
+func TestConvertKnownFluidOuncesToMillilitres(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToMillilitres(12.0), 340.957, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 340.957, FluidOunces.ToMillilitres(12.0));
     }
@@ -715,7 +715,7 @@ func TestConvertKnownFluidOuncesToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToLitres(t * testing.T) {
+func TestConvertKnownFluidOuncesToLitres(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToLitres(800.0), 22.7305, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 22.7305, FluidOunces.ToLitres(800.0));
     }
@@ -727,7 +727,7 @@ func TestConvertKnownFluidOuncesToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToKilolitres(t * testing.T) {
+func TestConvertKnownFluidOuncesToKilolitres(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToKilolitres(56909.0), 1.616959, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.616959, FluidOunces.ToKilolitres(56909.0));
     }
@@ -739,7 +739,7 @@ func TestConvertKnownFluidOuncesToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToTeaspoons(t * testing.T) {
+func TestConvertKnownFluidOuncesToTeaspoons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToTeaspoons(123.0), 590.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 590.4, FluidOunces.ToTeaspoons(123.0));
     }
@@ -751,7 +751,7 @@ func TestConvertKnownFluidOuncesToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToTablespoons(t * testing.T) {
+func TestConvertKnownFluidOuncesToTablespoons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToTablespoons(7.0), 11.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.2, FluidOunces.ToTablespoons(7.0));
     }
@@ -763,7 +763,7 @@ func TestConvertKnownFluidOuncesToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToQuarts(t * testing.T) {
+func TestConvertKnownFluidOuncesToQuarts(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToQuarts(89.0), 2.225, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.225, FluidOunces.ToQuarts(89.0));
     }
@@ -775,7 +775,7 @@ func TestConvertKnownFluidOuncesToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToPints(t * testing.T) {
+func TestConvertKnownFluidOuncesToPints(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToPints(1300.0), 65.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 65.0, FluidOunces.ToPints(1300.0));
     }
@@ -787,7 +787,7 @@ func TestConvertKnownFluidOuncesToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToGallons(t * testing.T) {
+func TestConvertKnownFluidOuncesToGallons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToGallons(1900.0), 11.875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.875, FluidOunces.ToGallons(1900.0));
     }
@@ -799,7 +799,7 @@ func TestConvertKnownFluidOuncesToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSTeaspoons(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSTeaspoons(12345.0), 71163.512, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 71163.512, FluidOunces.ToUSTeaspoons(12345.0));
     }
@@ -811,7 +811,7 @@ func TestConvertKnownFluidOuncesToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSTablespoons(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSTablespoons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSTablespoons(190.0), 365.089, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 365.089, FluidOunces.ToUSTablespoons(190.0));
     }
@@ -823,7 +823,7 @@ func TestConvertKnownFluidOuncesToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSQuarts(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSQuarts(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSQuarts(45.0), 1.35107, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.35107, FluidOunces.ToUSQuarts(45.0));
     }
@@ -835,7 +835,7 @@ func TestConvertKnownFluidOuncesToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSPints(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSPints(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSPints(678.0), 40.7122, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 40.7122, FluidOunces.ToUSPints(678.0));
     }
@@ -847,7 +847,7 @@ func TestConvertKnownFluidOuncesToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSGallons(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSGallons(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSGallons(1890.0), 14.18622, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14.18622, FluidOunces.ToUSGallons(1890.0));
     }
@@ -859,7 +859,7 @@ func TestConvertKnownFluidOuncesToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSFluidOunces(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSFluidOunces(190.0), 182.544, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 182.544, FluidOunces.ToUSFluidOunces(190.0));
     }
@@ -871,7 +871,7 @@ func TestConvertKnownFluidOuncesToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToUSCups(t * testing.T) {
+func TestConvertKnownFluidOuncesToUSCups(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToUSCups(6.0), 0.72057, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.72057, FluidOunces.ToUSCups(6.0));
     }
@@ -883,7 +883,7 @@ func TestConvertKnownFluidOuncesToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToCubicMetres(t * testing.T) {
+func TestConvertKnownFluidOuncesToCubicMetres(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToCubicMetres(316756.0), 9.00000284, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.00000284, FluidOunces.ToCubicMetres(316756.0));
     }
@@ -895,7 +895,7 @@ func TestConvertKnownFluidOuncesToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToCubicFeet(t * testing.T) {
+func TestConvertKnownFluidOuncesToCubicFeet(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToCubicFeet(888.0), 0.891017, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.891017, FluidOunces.ToCubicFeet(888.0));
     }
@@ -907,7 +907,7 @@ func TestConvertKnownFluidOuncesToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToCubicInches(t * testing.T) {
+func TestConvertKnownFluidOuncesToCubicInches(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToCubicInches(7.0), 12.1371, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.1371, FluidOunces.ToCubicInches(7.0));
     }
@@ -919,7 +919,7 @@ func TestConvertKnownFluidOuncesToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownFluidOuncesToOilBarrels(t * testing.T) {
+func TestConvertKnownFluidOuncesToOilBarrels(t *testing.T) {
     if !cmp.Equal(FluidOunces.ToOilBarrels(430859.0), 77.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 77.0, FluidOunces.ToOilBarrels(430859.0));
     }
@@ -931,7 +931,7 @@ func TestConvertKnownFluidOuncesToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToMillilitres(t * testing.T) {
+func TestConvertKnownGallonsToMillilitres(t *testing.T) {
     if !cmp.Equal(Gallons.ToMillilitres(1.3), 5909.92, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5909.92, Gallons.ToMillilitres(1.3));
     }
@@ -943,7 +943,7 @@ func TestConvertKnownGallonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToLitres(t * testing.T) {
+func TestConvertKnownGallonsToLitres(t *testing.T) {
     if !cmp.Equal(Gallons.ToLitres(123.0), 559.169, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 559.169, Gallons.ToLitres(123.0));
     }
@@ -955,7 +955,7 @@ func TestConvertKnownGallonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToKilolitres(t * testing.T) {
+func TestConvertKnownGallonsToKilolitres(t *testing.T) {
     if !cmp.Equal(Gallons.ToKilolitres(1009.0), 4.587005, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.587005, Gallons.ToKilolitres(1009.0));
     }
@@ -967,7 +967,7 @@ func TestConvertKnownGallonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToTeaspoons(t * testing.T) {
+func TestConvertKnownGallonsToTeaspoons(t *testing.T) {
     if !cmp.Equal(Gallons.ToTeaspoons(6.0), 4608.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4608.0, Gallons.ToTeaspoons(6.0));
     }
@@ -979,7 +979,7 @@ func TestConvertKnownGallonsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToTablespoons(t * testing.T) {
+func TestConvertKnownGallonsToTablespoons(t *testing.T) {
     if !cmp.Equal(Gallons.ToTablespoons(0.9), 230.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 230.4, Gallons.ToTablespoons(0.9));
     }
@@ -991,7 +991,7 @@ func TestConvertKnownGallonsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToQuarts(t * testing.T) {
+func TestConvertKnownGallonsToQuarts(t *testing.T) {
     if !cmp.Equal(Gallons.ToQuarts(109.0), 436.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 436.0, Gallons.ToQuarts(109.0));
     }
@@ -1003,7 +1003,7 @@ func TestConvertKnownGallonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToPints(t * testing.T) {
+func TestConvertKnownGallonsToPints(t *testing.T) {
     if !cmp.Equal(Gallons.ToPints(0.23), 1.84, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.84, Gallons.ToPints(0.23));
     }
@@ -1015,7 +1015,7 @@ func TestConvertKnownGallonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToFluidOunces(t * testing.T) {
+func TestConvertKnownGallonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(Gallons.ToFluidOunces(24.7), 3952.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3952.0, Gallons.ToFluidOunces(24.7));
     }
@@ -1027,7 +1027,7 @@ func TestConvertKnownGallonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownGallonsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSTeaspoons(5.8), 5349.51, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5349.51, Gallons.ToUSTeaspoons(5.8));
     }
@@ -1039,7 +1039,7 @@ func TestConvertKnownGallonsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSTablespoons(t * testing.T) {
+func TestConvertKnownGallonsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSTablespoons(1.8), 553.398, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 553.398, Gallons.ToUSTablespoons(1.8));
     }
@@ -1051,7 +1051,7 @@ func TestConvertKnownGallonsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSQuarts(t * testing.T) {
+func TestConvertKnownGallonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSQuarts(78.0), 374.696, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 374.696, Gallons.ToUSQuarts(78.0));
     }
@@ -1063,7 +1063,7 @@ func TestConvertKnownGallonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSPints(t * testing.T) {
+func TestConvertKnownGallonsToUSPints(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSPints(13.4), 128.7418, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 128.7418, Gallons.ToUSPints(13.4));
     }
@@ -1075,7 +1075,7 @@ func TestConvertKnownGallonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSGallons(t * testing.T) {
+func TestConvertKnownGallonsToUSGallons(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSGallons(1.5), 1.80142, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.80142, Gallons.ToUSGallons(1.5));
     }
@@ -1087,7 +1087,7 @@ func TestConvertKnownGallonsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownGallonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSFluidOunces(111.0), 17063.1, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 17063.1, Gallons.ToUSFluidOunces(111.0));
     }
@@ -1099,7 +1099,7 @@ func TestConvertKnownGallonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToUSCups(t * testing.T) {
+func TestConvertKnownGallonsToUSCups(t *testing.T) {
     if !cmp.Equal(Gallons.ToUSCups(1.2), 23.0582, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23.0582, Gallons.ToUSCups(1.2));
     }
@@ -1111,7 +1111,7 @@ func TestConvertKnownGallonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToCubicMetres(t * testing.T) {
+func TestConvertKnownGallonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(Gallons.ToCubicMetres(9898.62), 45.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 45.0, Gallons.ToCubicMetres(9898.62));
     }
@@ -1123,7 +1123,7 @@ func TestConvertKnownGallonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToCubicFeet(t * testing.T) {
+func TestConvertKnownGallonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(Gallons.ToCubicFeet(55.0), 8.8299, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.8299, Gallons.ToCubicFeet(55.0));
     }
@@ -1135,7 +1135,7 @@ func TestConvertKnownGallonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToCubicInches(t * testing.T) {
+func TestConvertKnownGallonsToCubicInches(t *testing.T) {
     if !cmp.Equal(Gallons.ToCubicInches(66.0), 18309.6539, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 18309.6539, Gallons.ToCubicInches(66.0));
     }
@@ -1147,7 +1147,7 @@ func TestConvertKnownGallonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownGallonsToOilBarrels(t * testing.T) {
+func TestConvertKnownGallonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(Gallons.ToOilBarrels(174.862), 5.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.0, Gallons.ToOilBarrels(174.862));
     }
@@ -1159,7 +1159,7 @@ func TestConvertKnownGallonsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToMillilitres(t * testing.T) {
+func TestConvertKnownKilolitresToMillilitres(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToMillilitres(0.09), 90000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 90000.0, Kilolitres.ToMillilitres(0.09));
     }
@@ -1171,7 +1171,7 @@ func TestConvertKnownKilolitresToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToLitres(t * testing.T) {
+func TestConvertKnownKilolitresToLitres(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToLitres(1.2), 1200.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1200.0, Kilolitres.ToLitres(1.2));
     }
@@ -1183,7 +1183,7 @@ func TestConvertKnownKilolitresToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToTeaspoons(t * testing.T) {
+func TestConvertKnownKilolitresToTeaspoons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToTeaspoons(0.7), 118255.41900799, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 118255.41900799, Kilolitres.ToTeaspoons(0.7));
     }
@@ -1195,7 +1195,7 @@ func TestConvertKnownKilolitresToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToTablespoons(t * testing.T) {
+func TestConvertKnownKilolitresToTablespoons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToTablespoons(0.3), 16893.631286856, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16893.631286856, Kilolitres.ToTablespoons(0.3));
     }
@@ -1207,7 +1207,7 @@ func TestConvertKnownKilolitresToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToQuarts(t * testing.T) {
+func TestConvertKnownKilolitresToQuarts(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToQuarts(0.09), 79.18893, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 79.18893, Kilolitres.ToQuarts(0.09));
     }
@@ -1219,7 +1219,7 @@ func TestConvertKnownKilolitresToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToPints(t * testing.T) {
+func TestConvertKnownKilolitresToPints(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToPints(0.4), 703.902, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 703.902, Kilolitres.ToPints(0.4));
     }
@@ -1231,7 +1231,7 @@ func TestConvertKnownKilolitresToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToGallons(t * testing.T) {
+func TestConvertKnownKilolitresToGallons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToGallons(109.0), 23976.638149, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23976.638149, Kilolitres.ToGallons(109.0));
     }
@@ -1243,7 +1243,7 @@ func TestConvertKnownKilolitresToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToFluidOunces(t * testing.T) {
+func TestConvertKnownKilolitresToFluidOunces(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToFluidOunces(0.2), 7039.02, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7039.02, Kilolitres.ToFluidOunces(0.2));
     }
@@ -1255,7 +1255,7 @@ func TestConvertKnownKilolitresToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSTeaspoons(t * testing.T) {
+func TestConvertKnownKilolitresToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSTeaspoons(4.0), 811536.5448442, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 811536.5448442, Kilolitres.ToUSTeaspoons(4.0));
     }
@@ -1267,7 +1267,7 @@ func TestConvertKnownKilolitresToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSTablespoons(t * testing.T) {
+func TestConvertKnownKilolitresToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSTablespoons(1.3), 87916.45902479, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 87916.45902479, Kilolitres.ToUSTablespoons(1.3));
     }
@@ -1279,7 +1279,7 @@ func TestConvertKnownKilolitresToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSQuarts(t * testing.T) {
+func TestConvertKnownKilolitresToUSQuarts(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSQuarts(0.09), 95.10194, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 95.10194, Kilolitres.ToUSQuarts(0.09));
     }
@@ -1291,7 +1291,7 @@ func TestConvertKnownKilolitresToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSPints(t * testing.T) {
+func TestConvertKnownKilolitresToUSPints(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSPints(67.0), 141596.2200639, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 141596.2200639, Kilolitres.ToUSPints(67.0));
     }
@@ -1303,7 +1303,7 @@ func TestConvertKnownKilolitresToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSGallons(t * testing.T) {
+func TestConvertKnownKilolitresToUSGallons(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSGallons(1.6), 422.675, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 422.675, Kilolitres.ToUSGallons(1.6));
     }
@@ -1315,7 +1315,7 @@ func TestConvertKnownKilolitresToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSFluidOunces(t * testing.T) {
+func TestConvertKnownKilolitresToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSFluidOunces(0.07), 2366.982, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2366.982, Kilolitres.ToUSFluidOunces(0.07));
     }
@@ -1327,7 +1327,7 @@ func TestConvertKnownKilolitresToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToUSCups(t * testing.T) {
+func TestConvertKnownKilolitresToUSCups(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToUSCups(12.0), 50721.03405276, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 50721.03405276, Kilolitres.ToUSCups(12.0));
     }
@@ -1339,7 +1339,7 @@ func TestConvertKnownKilolitresToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToCubicMetres(t * testing.T) {
+func TestConvertKnownKilolitresToCubicMetres(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToCubicMetres(1000.0), 1000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1000.0, Kilolitres.ToCubicMetres(1000.0));
     }
@@ -1351,7 +1351,7 @@ func TestConvertKnownKilolitresToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToCubicFeet(t * testing.T) {
+func TestConvertKnownKilolitresToCubicFeet(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToCubicFeet(0.0566337), 2.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.0, Kilolitres.ToCubicFeet(0.0566337));
     }
@@ -1363,7 +1363,7 @@ func TestConvertKnownKilolitresToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToCubicInches(t * testing.T) {
+func TestConvertKnownKilolitresToCubicInches(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToCubicInches(6.0), 366142.19999, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 366142.19999, Kilolitres.ToCubicInches(6.0));
     }
@@ -1375,7 +1375,7 @@ func TestConvertKnownKilolitresToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilolitresToOilBarrels(t * testing.T) {
+func TestConvertKnownKilolitresToOilBarrels(t *testing.T) {
     if !cmp.Equal(Kilolitres.ToOilBarrels(0.476962), 3.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.0, Kilolitres.ToOilBarrels(0.476962));
     }
@@ -1387,7 +1387,7 @@ func TestConvertKnownKilolitresToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToMillilitres(t * testing.T) {
+func TestConvertKnownLitresToMillilitres(t *testing.T) {
     if !cmp.Equal(Litres.ToMillilitres(34.0), 34000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 34000.0, Litres.ToMillilitres(34.0));
     }
@@ -1399,7 +1399,7 @@ func TestConvertKnownLitresToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToKilolitres(t * testing.T) {
+func TestConvertKnownLitresToKilolitres(t *testing.T) {
     if !cmp.Equal(Litres.ToKilolitres(200.0), 0.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2, Litres.ToKilolitres(200.0));
     }
@@ -1411,7 +1411,7 @@ func TestConvertKnownLitresToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToTeaspoons(t * testing.T) {
+func TestConvertKnownLitresToTeaspoons(t *testing.T) {
     if !cmp.Equal(Litres.ToTeaspoons(3.0), 506.809, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 506.809, Litres.ToTeaspoons(3.0));
     }
@@ -1423,7 +1423,7 @@ func TestConvertKnownLitresToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToTablespoons(t * testing.T) {
+func TestConvertKnownLitresToTablespoons(t *testing.T) {
     if !cmp.Equal(Litres.ToTablespoons(3.0), 168.936, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 168.936, Litres.ToTablespoons(3.0));
     }
@@ -1435,7 +1435,7 @@ func TestConvertKnownLitresToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToQuarts(t * testing.T) {
+func TestConvertKnownLitresToQuarts(t *testing.T) {
     if !cmp.Equal(Litres.ToQuarts(54.0), 47.5134, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 47.5134, Litres.ToQuarts(54.0));
     }
@@ -1447,7 +1447,7 @@ func TestConvertKnownLitresToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToPints(t * testing.T) {
+func TestConvertKnownLitresToPints(t *testing.T) {
     if !cmp.Equal(Litres.ToPints(0.5), 0.879877, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.879877, Litres.ToPints(0.5));
     }
@@ -1459,7 +1459,7 @@ func TestConvertKnownLitresToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToGallons(t * testing.T) {
+func TestConvertKnownLitresToGallons(t *testing.T) {
     if !cmp.Equal(Litres.ToGallons(12.9), 2.837603, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.837603, Litres.ToGallons(12.9));
     }
@@ -1471,7 +1471,7 @@ func TestConvertKnownLitresToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToFluidOunces(t * testing.T) {
+func TestConvertKnownLitresToFluidOunces(t *testing.T) {
     if !cmp.Equal(Litres.ToFluidOunces(5.0), 175.975, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 175.975, Litres.ToFluidOunces(5.0));
     }
@@ -1483,7 +1483,7 @@ func TestConvertKnownLitresToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSTeaspoons(t * testing.T) {
+func TestConvertKnownLitresToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Litres.ToUSTeaspoons(12.0), 2434.61, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2434.61, Litres.ToUSTeaspoons(12.0));
     }
@@ -1495,7 +1495,7 @@ func TestConvertKnownLitresToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSTablespoons(t * testing.T) {
+func TestConvertKnownLitresToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Litres.ToUSTablespoons(12.0), 811.537, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 811.537, Litres.ToUSTablespoons(12.0));
     }
@@ -1507,7 +1507,7 @@ func TestConvertKnownLitresToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSQuarts(t * testing.T) {
+func TestConvertKnownLitresToUSQuarts(t *testing.T) {
     if !cmp.Equal(Litres.ToUSQuarts(12.0), 12.6803, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.6803, Litres.ToUSQuarts(12.0));
     }
@@ -1519,7 +1519,7 @@ func TestConvertKnownLitresToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSPints(t * testing.T) {
+func TestConvertKnownLitresToUSPints(t *testing.T) {
     if !cmp.Equal(Litres.ToUSPints(3.4), 7.18548, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.18548, Litres.ToUSPints(3.4));
     }
@@ -1531,7 +1531,7 @@ func TestConvertKnownLitresToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSGallons(t * testing.T) {
+func TestConvertKnownLitresToUSGallons(t *testing.T) {
     if !cmp.Equal(Litres.ToUSGallons(109.1), 28.821171, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 28.821171, Litres.ToUSGallons(109.1));
     }
@@ -1543,7 +1543,7 @@ func TestConvertKnownLitresToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSFluidOunces(t * testing.T) {
+func TestConvertKnownLitresToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Litres.ToUSFluidOunces(81.0), 2738.94, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2738.94, Litres.ToUSFluidOunces(81.0));
     }
@@ -1555,7 +1555,7 @@ func TestConvertKnownLitresToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToUSCups(t * testing.T) {
+func TestConvertKnownLitresToUSCups(t *testing.T) {
     if !cmp.Equal(Litres.ToUSCups(0.9), 3.80408, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.80408, Litres.ToUSCups(0.9));
     }
@@ -1567,7 +1567,7 @@ func TestConvertKnownLitresToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToCubicMetres(t * testing.T) {
+func TestConvertKnownLitresToCubicMetres(t *testing.T) {
     if !cmp.Equal(Litres.ToCubicMetres(400.5), 0.4005, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.4005, Litres.ToCubicMetres(400.5));
     }
@@ -1579,7 +1579,7 @@ func TestConvertKnownLitresToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToCubicFeet(t * testing.T) {
+func TestConvertKnownLitresToCubicFeet(t *testing.T) {
     if !cmp.Equal(Litres.ToCubicFeet(5.0), 0.176573, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.176573, Litres.ToCubicFeet(5.0));
     }
@@ -1591,7 +1591,7 @@ func TestConvertKnownLitresToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToCubicInches(t * testing.T) {
+func TestConvertKnownLitresToCubicInches(t *testing.T) {
     if !cmp.Equal(Litres.ToCubicInches(666.0), 40641.7842, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 40641.7842, Litres.ToCubicInches(666.0));
     }
@@ -1603,7 +1603,7 @@ func TestConvertKnownLitresToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownLitresToOilBarrels(t * testing.T) {
+func TestConvertKnownLitresToOilBarrels(t *testing.T) {
     if !cmp.Equal(Litres.ToOilBarrels(8744.3), 55.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 55.0, Litres.ToOilBarrels(8744.3));
     }
@@ -1615,7 +1615,7 @@ func TestConvertKnownLitresToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToLitres(t * testing.T) {
+func TestConvertKnownMillilitresToLitres(t *testing.T) {
     if !cmp.Equal(Millilitres.ToLitres(1900.0), 1.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.9, Millilitres.ToLitres(1900.0));
     }
@@ -1627,7 +1627,7 @@ func TestConvertKnownMillilitresToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToKilolitres(t * testing.T) {
+func TestConvertKnownMillilitresToKilolitres(t *testing.T) {
     if !cmp.Equal(Millilitres.ToKilolitres(10060000.0), 10.06, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10.06, Millilitres.ToKilolitres(10060000.0));
     }
@@ -1639,7 +1639,7 @@ func TestConvertKnownMillilitresToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToTeaspoons(t * testing.T) {
+func TestConvertKnownMillilitresToTeaspoons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToTeaspoons(1.0), 0.168936, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.168936, Millilitres.ToTeaspoons(1.0));
     }
@@ -1651,7 +1651,7 @@ func TestConvertKnownMillilitresToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToTablespoons(t * testing.T) {
+func TestConvertKnownMillilitresToTablespoons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToTablespoons(109.0), 6.13802, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.13802, Millilitres.ToTablespoons(109.0));
     }
@@ -1663,7 +1663,7 @@ func TestConvertKnownMillilitresToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToQuarts(t * testing.T) {
+func TestConvertKnownMillilitresToQuarts(t *testing.T) {
     if !cmp.Equal(Millilitres.ToQuarts(890.0), 0.783091, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.783091, Millilitres.ToQuarts(890.0));
     }
@@ -1675,7 +1675,7 @@ func TestConvertKnownMillilitresToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToPints(t * testing.T) {
+func TestConvertKnownMillilitresToPints(t *testing.T) {
     if !cmp.Equal(Millilitres.ToPints(124.0), 0.218209, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.218209, Millilitres.ToPints(124.0));
     }
@@ -1687,7 +1687,7 @@ func TestConvertKnownMillilitresToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToGallons(t * testing.T) {
+func TestConvertKnownMillilitresToGallons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToGallons(1234.0), 0.2714421, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2714421, Millilitres.ToGallons(1234.0));
     }
@@ -1699,7 +1699,7 @@ func TestConvertKnownMillilitresToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToFluidOunces(t * testing.T) {
+func TestConvertKnownMillilitresToFluidOunces(t *testing.T) {
     if !cmp.Equal(Millilitres.ToFluidOunces(78.0), 2.74522, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.74522, Millilitres.ToFluidOunces(78.0));
     }
@@ -1711,7 +1711,7 @@ func TestConvertKnownMillilitresToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSTeaspoons(t * testing.T) {
+func TestConvertKnownMillilitresToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSTeaspoons(100.0), 20.2884, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 20.2884, Millilitres.ToUSTeaspoons(100.0));
     }
@@ -1723,7 +1723,7 @@ func TestConvertKnownMillilitresToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSTablespoons(t * testing.T) {
+func TestConvertKnownMillilitresToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSTablespoons(38.0), 2.56987, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.56987, Millilitres.ToUSTablespoons(38.0));
     }
@@ -1735,7 +1735,7 @@ func TestConvertKnownMillilitresToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSQuarts(t * testing.T) {
+func TestConvertKnownMillilitresToUSQuarts(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSQuarts(1009.0), 1.066198, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.066198, Millilitres.ToUSQuarts(1009.0));
     }
@@ -1747,7 +1747,7 @@ func TestConvertKnownMillilitresToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSPints(t * testing.T) {
+func TestConvertKnownMillilitresToUSPints(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSPints(110.0), 0.232471, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.232471, Millilitres.ToUSPints(110.0));
     }
@@ -1759,7 +1759,7 @@ func TestConvertKnownMillilitresToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSGallons(t * testing.T) {
+func TestConvertKnownMillilitresToUSGallons(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSGallons(5000.0), 1.32086, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.32086, Millilitres.ToUSGallons(5000.0));
     }
@@ -1771,7 +1771,7 @@ func TestConvertKnownMillilitresToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSFluidOunces(t * testing.T) {
+func TestConvertKnownMillilitresToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSFluidOunces(67.0), 2.26554, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.26554, Millilitres.ToUSFluidOunces(67.0));
     }
@@ -1783,7 +1783,7 @@ func TestConvertKnownMillilitresToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToUSCups(t * testing.T) {
+func TestConvertKnownMillilitresToUSCups(t *testing.T) {
     if !cmp.Equal(Millilitres.ToUSCups(348.0), 1.47091, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.47091, Millilitres.ToUSCups(348.0));
     }
@@ -1795,7 +1795,7 @@ func TestConvertKnownMillilitresToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToCubicMetres(t * testing.T) {
+func TestConvertKnownMillilitresToCubicMetres(t *testing.T) {
     if !cmp.Equal(Millilitres.ToCubicMetres(9999999.0), 9.999999, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.999999, Millilitres.ToCubicMetres(9999999.0));
     }
@@ -1807,7 +1807,7 @@ func TestConvertKnownMillilitresToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToCubicFeet(t * testing.T) {
+func TestConvertKnownMillilitresToCubicFeet(t *testing.T) {
     if !cmp.Equal(Millilitres.ToCubicFeet(254852.0), 9.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.0, Millilitres.ToCubicFeet(254852.0));
     }
@@ -1819,7 +1819,7 @@ func TestConvertKnownMillilitresToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToCubicInches(t * testing.T) {
+func TestConvertKnownMillilitresToCubicInches(t *testing.T) {
     if !cmp.Equal(Millilitres.ToCubicInches(777.0), 47.4154, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 47.4154, Millilitres.ToCubicInches(777.0));
     }
@@ -1831,7 +1831,7 @@ func TestConvertKnownMillilitresToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownMillilitresToOilBarrels(t * testing.T) {
+func TestConvertKnownMillilitresToOilBarrels(t *testing.T) {
     if !cmp.Equal(Millilitres.ToOilBarrels(47696.2), 0.3, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3, Millilitres.ToOilBarrels(47696.2));
     }
@@ -1843,7 +1843,7 @@ func TestConvertKnownMillilitresToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToMillilitres(t * testing.T) {
+func TestConvertKnownOilBarrelsToMillilitres(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToMillilitres(0.8), 127189.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 127189.6, OilBarrels.ToMillilitres(0.8));
     }
@@ -1855,7 +1855,7 @@ func TestConvertKnownOilBarrelsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToLitres(t * testing.T) {
+func TestConvertKnownOilBarrelsToLitres(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToLitres(12.0), 1907.85, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1907.85, OilBarrels.ToLitres(12.0));
     }
@@ -1867,7 +1867,7 @@ func TestConvertKnownOilBarrelsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToKilolitres(t * testing.T) {
+func TestConvertKnownOilBarrelsToKilolitres(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToKilolitres(12.0), 1.90785, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.90785, OilBarrels.ToKilolitres(12.0));
     }
@@ -1879,7 +1879,7 @@ func TestConvertKnownOilBarrelsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToTeaspoons(t * testing.T) {
+func TestConvertKnownOilBarrelsToTeaspoons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToTeaspoons(0.6), 16115.219, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16115.219, OilBarrels.ToTeaspoons(0.6));
     }
@@ -1891,7 +1891,7 @@ func TestConvertKnownOilBarrelsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToTablespoons(t * testing.T) {
+func TestConvertKnownOilBarrelsToTablespoons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToTablespoons(0.7), 6267.04, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6267.04, OilBarrels.ToTablespoons(0.7));
     }
@@ -1903,7 +1903,7 @@ func TestConvertKnownOilBarrelsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToQuarts(t * testing.T) {
+func TestConvertKnownOilBarrelsToQuarts(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToQuarts(88.0), 12310.232, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12310.232, OilBarrels.ToQuarts(88.0));
     }
@@ -1915,7 +1915,7 @@ func TestConvertKnownOilBarrelsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToPints(t * testing.T) {
+func TestConvertKnownOilBarrelsToPints(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToPints(8.0), 2238.23, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2238.23, OilBarrels.ToPints(8.0));
     }
@@ -1927,7 +1927,7 @@ func TestConvertKnownOilBarrelsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToGallons(t * testing.T) {
+func TestConvertKnownOilBarrelsToGallons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToGallons(4.0), 139.889, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 139.889, OilBarrels.ToGallons(4.0));
     }
@@ -1939,7 +1939,7 @@ func TestConvertKnownOilBarrelsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToFluidOunces(t * testing.T) {
+func TestConvertKnownOilBarrelsToFluidOunces(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToFluidOunces(0.5), 2797.79, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2797.79, OilBarrels.ToFluidOunces(0.5));
     }
@@ -1951,7 +1951,7 @@ func TestConvertKnownOilBarrelsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSTeaspoons(0.3), 9676.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9676.8, OilBarrels.ToUSTeaspoons(0.3));
     }
@@ -1963,7 +1963,7 @@ func TestConvertKnownOilBarrelsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSTablespoons(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSTablespoons(0.2), 2150.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2150.4, OilBarrels.ToUSTablespoons(0.2));
     }
@@ -1975,7 +1975,7 @@ func TestConvertKnownOilBarrelsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSQuarts(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSQuarts(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSQuarts(4.5), 756.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 756.0, OilBarrels.ToUSQuarts(4.5));
     }
@@ -1987,7 +1987,7 @@ func TestConvertKnownOilBarrelsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSPints(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSPints(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSPints(7.8), 2620.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2620.8, OilBarrels.ToUSPints(7.8));
     }
@@ -1999,7 +1999,7 @@ func TestConvertKnownOilBarrelsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSGallons(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSGallons(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSGallons(78.0), 3276.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3276.0, OilBarrels.ToUSGallons(78.0));
     }
@@ -2011,7 +2011,7 @@ func TestConvertKnownOilBarrelsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownOilBarrelsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToUSFluidOunces(4.9), 26342.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 26342.4, OilBarrels.ToUSFluidOunces(4.9));
     }
@@ -2023,19 +2023,19 @@ func TestConvertKnownOilBarrelsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToUSCups(t * testing.T) {
-    if !cmp.Equal(OilBarrels.ToUSCups(55.0), 36434.5849, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 36434.5849, OilBarrels.ToUSCups(55.0));
+func TestConvertKnownOilBarrelsToUSCups(t *testing.T) {
+    if !cmp.Equal(OilBarrels.ToUSCups(6.7), 4502.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4502.4, OilBarrels.ToUSCups(6.7));
     }
-    if !cmp.Equal(OilBarrels.ToUSCups(0.686847), 455.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 455.0, OilBarrels.ToUSCups(0.686847));
+    if !cmp.Equal(OilBarrels.ToUSCups(64.0), 43008.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 43008.0, OilBarrels.ToUSCups(64.0));
     }
-    if !cmp.Equal(OilBarrels.ToUSCups(9.2), 6094.51, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 6094.51, OilBarrels.ToUSCups(9.2));
+    if !cmp.Equal(OilBarrels.ToUSCups(333.0), 223776.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 223776.0, OilBarrels.ToUSCups(333.0));
     }
 }
 
-func TestConvertKnownOilBarrelsToCubicMetres(t * testing.T) {
+func TestConvertKnownOilBarrelsToCubicMetres(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToCubicMetres(7.0), 1.1129112, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.1129112, OilBarrels.ToCubicMetres(7.0));
     }
@@ -2047,7 +2047,7 @@ func TestConvertKnownOilBarrelsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToCubicFeet(t * testing.T) {
+func TestConvertKnownOilBarrelsToCubicFeet(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToCubicFeet(88.0), 494.083, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 494.083, OilBarrels.ToCubicFeet(88.0));
     }
@@ -2059,7 +2059,7 @@ func TestConvertKnownOilBarrelsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownOilBarrelsToCubicInches(t * testing.T) {
+func TestConvertKnownOilBarrelsToCubicInches(t *testing.T) {
     if !cmp.Equal(OilBarrels.ToCubicInches(100.4), 974080.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 974080.8, OilBarrels.ToCubicInches(100.4));
     }
@@ -2071,7 +2071,7 @@ func TestConvertKnownOilBarrelsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToMillilitres(t * testing.T) {
+func TestConvertKnownPintsToMillilitres(t *testing.T) {
     if !cmp.Equal(Pints.ToMillilitres(0.7), 397.783, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 397.783, Pints.ToMillilitres(0.7));
     }
@@ -2083,7 +2083,7 @@ func TestConvertKnownPintsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToLitres(t * testing.T) {
+func TestConvertKnownPintsToLitres(t *testing.T) {
     if !cmp.Equal(Pints.ToLitres(6.0), 3.40957, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.40957, Pints.ToLitres(6.0));
     }
@@ -2095,7 +2095,7 @@ func TestConvertKnownPintsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToKilolitres(t * testing.T) {
+func TestConvertKnownPintsToKilolitres(t *testing.T) {
     if !cmp.Equal(Pints.ToKilolitres(456.0), 0.259127, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.259127, Pints.ToKilolitres(456.0));
     }
@@ -2107,7 +2107,7 @@ func TestConvertKnownPintsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToTeaspoons(t * testing.T) {
+func TestConvertKnownPintsToTeaspoons(t *testing.T) {
     if !cmp.Equal(Pints.ToTeaspoons(5.0), 480.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 480.0, Pints.ToTeaspoons(5.0));
     }
@@ -2119,7 +2119,7 @@ func TestConvertKnownPintsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToTablespoons(t * testing.T) {
+func TestConvertKnownPintsToTablespoons(t *testing.T) {
     if !cmp.Equal(Pints.ToTablespoons(187.0), 5984.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5984.0, Pints.ToTablespoons(187.0));
     }
@@ -2131,7 +2131,7 @@ func TestConvertKnownPintsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToQuarts(t * testing.T) {
+func TestConvertKnownPintsToQuarts(t *testing.T) {
     if !cmp.Equal(Pints.ToQuarts(5.6), 2.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.8, Pints.ToQuarts(5.6));
     }
@@ -2143,7 +2143,7 @@ func TestConvertKnownPintsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToGallons(t * testing.T) {
+func TestConvertKnownPintsToGallons(t *testing.T) {
     if !cmp.Equal(Pints.ToGallons(0.3), 0.0375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0375, Pints.ToGallons(0.3));
     }
@@ -2155,7 +2155,7 @@ func TestConvertKnownPintsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToFluidOunces(t * testing.T) {
+func TestConvertKnownPintsToFluidOunces(t *testing.T) {
     if !cmp.Equal(Pints.ToFluidOunces(1.5), 30.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30.0, Pints.ToFluidOunces(1.5));
     }
@@ -2167,7 +2167,7 @@ func TestConvertKnownPintsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownPintsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Pints.ToUSTeaspoons(1020.8), 117689.298303295, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 117689.298303295, Pints.ToUSTeaspoons(1020.8));
     }
@@ -2179,7 +2179,7 @@ func TestConvertKnownPintsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSTablespoons(t * testing.T) {
+func TestConvertKnownPintsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Pints.ToUSTablespoons(104.0), 3996.76, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3996.76, Pints.ToUSTablespoons(104.0));
     }
@@ -2191,7 +2191,7 @@ func TestConvertKnownPintsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSQuarts(t * testing.T) {
+func TestConvertKnownPintsToUSQuarts(t *testing.T) {
     if !cmp.Equal(Pints.ToUSQuarts(0.55), 0.3302612, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3302612, Pints.ToUSQuarts(0.55));
     }
@@ -2203,7 +2203,7 @@ func TestConvertKnownPintsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSPints(t * testing.T) {
+func TestConvertKnownPintsToUSPints(t *testing.T) {
     if !cmp.Equal(Pints.ToUSPints(12.0), 14.4114, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14.4114, Pints.ToUSPints(12.0));
     }
@@ -2215,7 +2215,7 @@ func TestConvertKnownPintsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSGallons(t * testing.T) {
+func TestConvertKnownPintsToUSGallons(t *testing.T) {
     if !cmp.Equal(Pints.ToUSGallons(1.2), 0.180142, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.180142, Pints.ToUSGallons(1.2));
     }
@@ -2227,7 +2227,7 @@ func TestConvertKnownPintsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownPintsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Pints.ToUSFluidOunces(108.0), 2075.24, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2075.24, Pints.ToUSFluidOunces(108.0));
     }
@@ -2239,7 +2239,7 @@ func TestConvertKnownPintsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToUSCups(t * testing.T) {
+func TestConvertKnownPintsToUSCups(t *testing.T) {
     if !cmp.Equal(Pints.ToUSCups(23.0), 55.2437, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 55.2437, Pints.ToUSCups(23.0));
     }
@@ -2251,7 +2251,7 @@ func TestConvertKnownPintsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToCubicMetres(t * testing.T) {
+func TestConvertKnownPintsToCubicMetres(t *testing.T) {
     if !cmp.Equal(Pints.ToCubicMetres(21117.0), 12.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.0, Pints.ToCubicMetres(21117.0));
     }
@@ -2263,7 +2263,7 @@ func TestConvertKnownPintsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToCubicFeet(t * testing.T) {
+func TestConvertKnownPintsToCubicFeet(t *testing.T) {
     if !cmp.Equal(Pints.ToCubicFeet(44.0), 0.88299, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.88299, Pints.ToCubicFeet(44.0));
     }
@@ -2275,7 +2275,7 @@ func TestConvertKnownPintsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToCubicInches(t * testing.T) {
+func TestConvertKnownPintsToCubicInches(t *testing.T) {
     if !cmp.Equal(Pints.ToCubicInches(5.0), 173.387, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 173.387, Pints.ToCubicInches(5.0));
     }
@@ -2287,7 +2287,7 @@ func TestConvertKnownPintsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownPintsToOilBarrels(t * testing.T) {
+func TestConvertKnownPintsToOilBarrels(t *testing.T) {
     if !cmp.Equal(Pints.ToOilBarrels(1398.89), 5.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.0, Pints.ToOilBarrels(1398.89));
     }
@@ -2299,7 +2299,7 @@ func TestConvertKnownPintsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToMillilitres(t * testing.T) {
+func TestConvertKnownQuartsToMillilitres(t *testing.T) {
     if !cmp.Equal(Quarts.ToMillilitres(1.4), 1591.13, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1591.13, Quarts.ToMillilitres(1.4));
     }
@@ -2311,7 +2311,7 @@ func TestConvertKnownQuartsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToLitres(t * testing.T) {
+func TestConvertKnownQuartsToLitres(t *testing.T) {
     if !cmp.Equal(Quarts.ToLitres(675.0), 767.153, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 767.153, Quarts.ToLitres(675.0));
     }
@@ -2323,7 +2323,7 @@ func TestConvertKnownQuartsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToKilolitres(t * testing.T) {
+func TestConvertKnownQuartsToKilolitres(t *testing.T) {
     if !cmp.Equal(Quarts.ToKilolitres(8009.0), 9.102409, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.102409, Quarts.ToKilolitres(8009.0));
     }
@@ -2335,7 +2335,7 @@ func TestConvertKnownQuartsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToTeaspoons(t * testing.T) {
+func TestConvertKnownQuartsToTeaspoons(t *testing.T) {
     if !cmp.Equal(Quarts.ToTeaspoons(6.0), 1152.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1152.0, Quarts.ToTeaspoons(6.0));
     }
@@ -2347,7 +2347,7 @@ func TestConvertKnownQuartsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToTablespoons(t * testing.T) {
+func TestConvertKnownQuartsToTablespoons(t *testing.T) {
     if !cmp.Equal(Quarts.ToTablespoons(5.9), 377.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 377.6, Quarts.ToTablespoons(5.9));
     }
@@ -2359,7 +2359,7 @@ func TestConvertKnownQuartsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToPints(t * testing.T) {
+func TestConvertKnownQuartsToPints(t *testing.T) {
     if !cmp.Equal(Quarts.ToPints(4.5), 9.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.0, Quarts.ToPints(4.5));
     }
@@ -2371,7 +2371,7 @@ func TestConvertKnownQuartsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToGallons(t * testing.T) {
+func TestConvertKnownQuartsToGallons(t *testing.T) {
     if !cmp.Equal(Quarts.ToGallons(0.46), 0.115, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.115, Quarts.ToGallons(0.46));
     }
@@ -2383,7 +2383,7 @@ func TestConvertKnownQuartsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToFluidOunces(t * testing.T) {
+func TestConvertKnownQuartsToFluidOunces(t *testing.T) {
     if !cmp.Equal(Quarts.ToFluidOunces(67.6), 2704.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2704.0, Quarts.ToFluidOunces(67.6));
     }
@@ -2395,7 +2395,7 @@ func TestConvertKnownQuartsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownQuartsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSTeaspoons(6.2), 1429.61, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1429.61, Quarts.ToUSTeaspoons(6.2));
     }
@@ -2407,7 +2407,7 @@ func TestConvertKnownQuartsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSTablespoons(t * testing.T) {
+func TestConvertKnownQuartsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSTablespoons(80.0), 6148.86, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6148.86, Quarts.ToUSTablespoons(80.0));
     }
@@ -2419,7 +2419,7 @@ func TestConvertKnownQuartsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSQuarts(t * testing.T) {
+func TestConvertKnownQuartsToUSQuarts(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSQuarts(0.44), 0.528418, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.528418, Quarts.ToUSQuarts(0.44));
     }
@@ -2431,7 +2431,7 @@ func TestConvertKnownQuartsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSPints(t * testing.T) {
+func TestConvertKnownQuartsToUSPints(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSPints(18.0), 43.2342, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 43.2342, Quarts.ToUSPints(18.0));
     }
@@ -2443,7 +2443,7 @@ func TestConvertKnownQuartsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSGallons(t * testing.T) {
+func TestConvertKnownQuartsToUSGallons(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSGallons(4.8), 1.44114, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.44114, Quarts.ToUSGallons(4.8));
     }
@@ -2455,7 +2455,7 @@ func TestConvertKnownQuartsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownQuartsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSFluidOunces(6.0), 230.582, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 230.582, Quarts.ToUSFluidOunces(6.0));
     }
@@ -2467,7 +2467,7 @@ func TestConvertKnownQuartsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToUSCups(t * testing.T) {
+func TestConvertKnownQuartsToUSCups(t *testing.T) {
     if !cmp.Equal(Quarts.ToUSCups(2.0), 9.6076, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.6076, Quarts.ToUSCups(2.0));
     }
@@ -2479,7 +2479,7 @@ func TestConvertKnownQuartsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToCubicMetres(t * testing.T) {
+func TestConvertKnownQuartsToCubicMetres(t *testing.T) {
     if !cmp.Equal(Quarts.ToCubicMetres(7918.89), 9.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.0, Quarts.ToCubicMetres(7918.89));
     }
@@ -2491,7 +2491,7 @@ func TestConvertKnownQuartsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToCubicFeet(t * testing.T) {
+func TestConvertKnownQuartsToCubicFeet(t *testing.T) {
     if !cmp.Equal(Quarts.ToCubicFeet(20.0), 0.802718, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.802718, Quarts.ToCubicFeet(20.0));
     }
@@ -2503,7 +2503,7 @@ func TestConvertKnownQuartsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToCubicInches(t * testing.T) {
+func TestConvertKnownQuartsToCubicInches(t *testing.T) {
     if !cmp.Equal(Quarts.ToCubicInches(777.0), 53888.75729, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 53888.75729, Quarts.ToCubicInches(777.0));
     }
@@ -2515,7 +2515,7 @@ func TestConvertKnownQuartsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownQuartsToOilBarrels(t * testing.T) {
+func TestConvertKnownQuartsToOilBarrels(t *testing.T) {
     if !cmp.Equal(Quarts.ToOilBarrels(839.336), 6.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.0, Quarts.ToOilBarrels(839.336));
     }
@@ -2527,7 +2527,7 @@ func TestConvertKnownQuartsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToMillilitres(t * testing.T) {
+func TestConvertKnownTablespoonsToMillilitres(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToMillilitres(2.7), 47.9471, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 47.9471, Tablespoons.ToMillilitres(2.7));
     }
@@ -2539,7 +2539,7 @@ func TestConvertKnownTablespoonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToLitres(t * testing.T) {
+func TestConvertKnownTablespoonsToLitres(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToLitres(55.0), 0.976699, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.976699, Tablespoons.ToLitres(55.0));
     }
@@ -2551,7 +2551,7 @@ func TestConvertKnownTablespoonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToKilolitres(t * testing.T) {
+func TestConvertKnownTablespoonsToKilolitres(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToKilolitres(10000.0), 0.1775817, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1775817, Tablespoons.ToKilolitres(10000.0));
     }
@@ -2563,7 +2563,7 @@ func TestConvertKnownTablespoonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToTeaspoons(t * testing.T) {
+func TestConvertKnownTablespoonsToTeaspoons(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToTeaspoons(12.0), 36.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 36.0, Tablespoons.ToTeaspoons(12.0));
     }
@@ -2575,7 +2575,7 @@ func TestConvertKnownTablespoonsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToQuarts(t * testing.T) {
+func TestConvertKnownTablespoonsToQuarts(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToQuarts(190.0), 2.96875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.96875, Tablespoons.ToQuarts(190.0));
     }
@@ -2587,7 +2587,7 @@ func TestConvertKnownTablespoonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToPints(t * testing.T) {
+func TestConvertKnownTablespoonsToPints(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToPints(4.7), 0.146875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.146875, Tablespoons.ToPints(4.7));
     }
@@ -2599,7 +2599,7 @@ func TestConvertKnownTablespoonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToGallons(t * testing.T) {
+func TestConvertKnownTablespoonsToGallons(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToGallons(8000.0), 31.25001, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 31.25001, Tablespoons.ToGallons(8000.0));
     }
@@ -2611,7 +2611,7 @@ func TestConvertKnownTablespoonsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToFluidOunces(t * testing.T) {
+func TestConvertKnownTablespoonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToFluidOunces(80.8), 50.50002, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 50.50002, Tablespoons.ToFluidOunces(80.8));
     }
@@ -2623,7 +2623,7 @@ func TestConvertKnownTablespoonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownTablespoonsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSTeaspoons(12.0), 43.2342, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 43.2342, Tablespoons.ToUSTeaspoons(12.0));
     }
@@ -2635,7 +2635,7 @@ func TestConvertKnownTablespoonsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSTablespoons(t * testing.T) {
+func TestConvertKnownTablespoonsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSTablespoons(67.0), 80.4637, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 80.4637, Tablespoons.ToUSTablespoons(67.0));
     }
@@ -2647,7 +2647,7 @@ func TestConvertKnownTablespoonsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSQuarts(t * testing.T) {
+func TestConvertKnownTablespoonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSQuarts(54.0), 1.0133, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.0133, Tablespoons.ToUSQuarts(54.0));
     }
@@ -2659,7 +2659,7 @@ func TestConvertKnownTablespoonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSPints(t * testing.T) {
+func TestConvertKnownTablespoonsToUSPints(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSPints(34.0), 1.27601, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.27601, Tablespoons.ToUSPints(34.0));
     }
@@ -2671,7 +2671,7 @@ func TestConvertKnownTablespoonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSGallons(t * testing.T) {
+func TestConvertKnownTablespoonsToUSGallons(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSGallons(900.0), 4.22209, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.22209, Tablespoons.ToUSGallons(900.0));
     }
@@ -2683,7 +2683,7 @@ func TestConvertKnownTablespoonsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownTablespoonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSFluidOunces(1009.0), 605.8795, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 605.8795, Tablespoons.ToUSFluidOunces(1009.0));
     }
@@ -2695,7 +2695,7 @@ func TestConvertKnownTablespoonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToUSCups(t * testing.T) {
+func TestConvertKnownTablespoonsToUSCups(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToUSCups(109.0), 8.18147, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.18147, Tablespoons.ToUSCups(109.0));
     }
@@ -2707,7 +2707,7 @@ func TestConvertKnownTablespoonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToCubicMetres(t * testing.T) {
+func TestConvertKnownTablespoonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToCubicMetres(10000.0), 0.1775817, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1775817, Tablespoons.ToCubicMetres(10000.0));
     }
@@ -2719,7 +2719,7 @@ func TestConvertKnownTablespoonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToCubicFeet(t * testing.T) {
+func TestConvertKnownTablespoonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToCubicFeet(780.0), 0.489157, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.489157, Tablespoons.ToCubicFeet(780.0));
     }
@@ -2731,7 +2731,7 @@ func TestConvertKnownTablespoonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToCubicInches(t * testing.T) {
+func TestConvertKnownTablespoonsToCubicInches(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToCubicInches(66.0), 71.5222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 71.5222, Tablespoons.ToCubicInches(66.0));
     }
@@ -2743,7 +2743,7 @@ func TestConvertKnownTablespoonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownTablespoonsToOilBarrels(t * testing.T) {
+func TestConvertKnownTablespoonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(Tablespoons.ToOilBarrels(44764.5), 5.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.0, Tablespoons.ToOilBarrels(44764.5));
     }
@@ -2755,7 +2755,7 @@ func TestConvertKnownTablespoonsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToMillilitres(t * testing.T) {
+func TestConvertKnownTeaspoonsToMillilitres(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToMillilitres(0.6), 3.55163, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.55163, Teaspoons.ToMillilitres(0.6));
     }
@@ -2767,7 +2767,7 @@ func TestConvertKnownTeaspoonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToLitres(t * testing.T) {
+func TestConvertKnownTeaspoonsToLitres(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToLitres(32.0), 0.18942, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.18942, Teaspoons.ToLitres(32.0));
     }
@@ -2779,7 +2779,7 @@ func TestConvertKnownTeaspoonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToKilolitres(t * testing.T) {
+func TestConvertKnownTeaspoonsToKilolitres(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToKilolitres(236511.0), 1.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.4, Teaspoons.ToKilolitres(236511.0));
     }
@@ -2791,7 +2791,7 @@ func TestConvertKnownTeaspoonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToTablespoons(t * testing.T) {
+func TestConvertKnownTeaspoonsToTablespoons(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToTablespoons(12.0), 4.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.0, Teaspoons.ToTablespoons(12.0));
     }
@@ -2803,7 +2803,7 @@ func TestConvertKnownTeaspoonsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToQuarts(t * testing.T) {
+func TestConvertKnownTeaspoonsToQuarts(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToQuarts(109.0), 0.567709, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.567709, Teaspoons.ToQuarts(109.0));
     }
@@ -2815,7 +2815,7 @@ func TestConvertKnownTeaspoonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToPints(t * testing.T) {
+func TestConvertKnownTeaspoonsToPints(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToPints(678.0), 7.0625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.0625, Teaspoons.ToPints(678.0));
     }
@@ -2827,7 +2827,7 @@ func TestConvertKnownTeaspoonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToGallons(t * testing.T) {
+func TestConvertKnownTeaspoonsToGallons(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToGallons(190.0), 0.247396, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.247396, Teaspoons.ToGallons(190.0));
     }
@@ -2839,7 +2839,7 @@ func TestConvertKnownTeaspoonsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToFluidOunces(t * testing.T) {
+func TestConvertKnownTeaspoonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToFluidOunces(109.0), 22.7083, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 22.7083, Teaspoons.ToFluidOunces(109.0));
     }
@@ -2851,7 +2851,7 @@ func TestConvertKnownTeaspoonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSTeaspoons(90.0), 108.086, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 108.086, Teaspoons.ToUSTeaspoons(90.0));
     }
@@ -2863,7 +2863,7 @@ func TestConvertKnownTeaspoonsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSTablespoons(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSTablespoons(56.0), 22.4177, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 22.4177, Teaspoons.ToUSTablespoons(56.0));
     }
@@ -2875,7 +2875,7 @@ func TestConvertKnownTeaspoonsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSQuarts(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSQuarts(199.0), 1.24474, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.24474, Teaspoons.ToUSQuarts(199.0));
     }
@@ -2887,7 +2887,7 @@ func TestConvertKnownTeaspoonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSPints(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSPints(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSPints(106.0), 1.32605, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.32605, Teaspoons.ToUSPints(106.0));
     }
@@ -2899,7 +2899,7 @@ func TestConvertKnownTeaspoonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSGallons(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSGallons(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSGallons(900.0), 1.40736, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.40736, Teaspoons.ToUSGallons(900.0));
     }
@@ -2911,7 +2911,7 @@ func TestConvertKnownTeaspoonsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSFluidOunces(56.0), 11.2089, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.2089, Teaspoons.ToUSFluidOunces(56.0));
     }
@@ -2923,7 +2923,7 @@ func TestConvertKnownTeaspoonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToUSCups(t * testing.T) {
+func TestConvertKnownTeaspoonsToUSCups(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToUSCups(8000.0), 200.1584, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 200.1584, Teaspoons.ToUSCups(8000.0));
     }
@@ -2935,7 +2935,7 @@ func TestConvertKnownTeaspoonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToCubicMetres(t * testing.T) {
+func TestConvertKnownTeaspoonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToCubicMetres(152043.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, Teaspoons.ToCubicMetres(152043.0));
     }
@@ -2947,7 +2947,7 @@ func TestConvertKnownTeaspoonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToCubicFeet(t * testing.T) {
+func TestConvertKnownTeaspoonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToCubicFeet(600.0), 0.125425, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.125425, Teaspoons.ToCubicFeet(600.0));
     }
@@ -2959,7 +2959,7 @@ func TestConvertKnownTeaspoonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToCubicInches(t * testing.T) {
+func TestConvertKnownTeaspoonsToCubicInches(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToCubicInches(8.0), 2.88979, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.88979, Teaspoons.ToCubicInches(8.0));
     }
@@ -2971,7 +2971,7 @@ func TestConvertKnownTeaspoonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeaspoonsToOilBarrels(t * testing.T) {
+func TestConvertKnownTeaspoonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(Teaspoons.ToOilBarrels(10743.5), 0.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.4, Teaspoons.ToOilBarrels(10743.5));
     }
@@ -2983,7 +2983,7 @@ func TestConvertKnownTeaspoonsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToMillilitres(t * testing.T) {
+func TestConvertKnownUSCupsToMillilitres(t *testing.T) {
     if !cmp.Equal(USCups.ToMillilitres(11.0), 2602.47, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2602.47, USCups.ToMillilitres(11.0));
     }
@@ -2995,7 +2995,7 @@ func TestConvertKnownUSCupsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToLitres(t * testing.T) {
+func TestConvertKnownUSCupsToLitres(t *testing.T) {
     if !cmp.Equal(USCups.ToLitres(56.0), 13.2489, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13.2489, USCups.ToLitres(56.0));
     }
@@ -3007,7 +3007,7 @@ func TestConvertKnownUSCupsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToKilolitres(t * testing.T) {
+func TestConvertKnownUSCupsToKilolitres(t *testing.T) {
     if !cmp.Equal(USCups.ToKilolitres(67.0), 0.0158514, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0158514, USCups.ToKilolitres(67.0));
     }
@@ -3019,7 +3019,7 @@ func TestConvertKnownUSCupsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSCupsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USCups.ToTeaspoons(4.0), 159.873, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 159.873, USCups.ToTeaspoons(4.0));
     }
@@ -3031,7 +3031,7 @@ func TestConvertKnownUSCupsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToTablespoons(t * testing.T) {
+func TestConvertKnownUSCupsToTablespoons(t *testing.T) {
     if !cmp.Equal(USCups.ToTablespoons(4.3), 57.288, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 57.288, USCups.ToTablespoons(4.3));
     }
@@ -3043,7 +3043,7 @@ func TestConvertKnownUSCupsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToQuarts(t * testing.T) {
+func TestConvertKnownUSCupsToQuarts(t *testing.T) {
     if !cmp.Equal(USCups.ToQuarts(1009.0), 210.0421, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 210.0421, USCups.ToQuarts(1009.0));
     }
@@ -3055,7 +3055,7 @@ func TestConvertKnownUSCupsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToPints(t * testing.T) {
+func TestConvertKnownUSCupsToPints(t *testing.T) {
     if !cmp.Equal(USCups.ToPints(5.0), 2.08169, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.08169, USCups.ToPints(5.0));
     }
@@ -3067,7 +3067,7 @@ func TestConvertKnownUSCupsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToGallons(t * testing.T) {
+func TestConvertKnownUSCupsToGallons(t *testing.T) {
     if !cmp.Equal(USCups.ToGallons(56.0), 2.91436, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.91436, USCups.ToGallons(56.0));
     }
@@ -3079,7 +3079,7 @@ func TestConvertKnownUSCupsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSCupsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USCups.ToFluidOunces(55.0), 457.971, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 457.971, USCups.ToFluidOunces(55.0));
     }
@@ -3091,7 +3091,7 @@ func TestConvertKnownUSCupsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSCupsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USCups.ToUSTeaspoons(12.0), 576.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 576.0, USCups.ToUSTeaspoons(12.0));
     }
@@ -3103,7 +3103,7 @@ func TestConvertKnownUSCupsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSCupsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USCups.ToUSTablespoons(677.0), 10832.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10832.0, USCups.ToUSTablespoons(677.0));
     }
@@ -3115,7 +3115,7 @@ func TestConvertKnownUSCupsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSQuarts(t * testing.T) {
+func TestConvertKnownUSCupsToUSQuarts(t *testing.T) {
     if !cmp.Equal(USCups.ToUSQuarts(800.8), 200.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 200.2, USCups.ToUSQuarts(800.8));
     }
@@ -3127,7 +3127,7 @@ func TestConvertKnownUSCupsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSPints(t * testing.T) {
+func TestConvertKnownUSCupsToUSPints(t *testing.T) {
     if !cmp.Equal(USCups.ToUSPints(0.99), 0.495, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.495, USCups.ToUSPints(0.99));
     }
@@ -3139,7 +3139,7 @@ func TestConvertKnownUSCupsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSGallons(t * testing.T) {
+func TestConvertKnownUSCupsToUSGallons(t *testing.T) {
     if !cmp.Equal(USCups.ToUSGallons(1000.0), 62.5, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 62.5, USCups.ToUSGallons(1000.0));
     }
@@ -3151,7 +3151,7 @@ func TestConvertKnownUSCupsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSCupsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USCups.ToUSFluidOunces(123.123), 984.984, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 984.984, USCups.ToUSFluidOunces(123.123));
     }
@@ -3163,55 +3163,55 @@ func TestConvertKnownUSCupsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSCupsToCubicMetres(t * testing.T) {
-    if !cmp.Equal(USCups.ToCubicMetres(4555.0), 1.0932, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.0932, USCups.ToCubicMetres(4555.0));
+func TestConvertKnownUSCupsToCubicMetres(t *testing.T) {
+    if !cmp.Equal(USCups.ToCubicMetres(9876.0), 2.336545423674, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.336545423674, USCups.ToCubicMetres(9876.0));
     }
-    if !cmp.Equal(USCups.ToCubicMetres(100900.0), 24.216, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 24.216, USCups.ToCubicMetres(100900.0));
+    if !cmp.Equal(USCups.ToCubicMetres(33300.0), 7.87838827545, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.87838827545, USCups.ToCubicMetres(33300.0));
     }
-    if !cmp.Equal(USCups.ToCubicMetres(7800.0), 1.872, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.872, USCups.ToCubicMetres(7800.0));
-    }
-}
-
-func TestConvertKnownUSCupsToCubicFeet(t * testing.T) {
-    if !cmp.Equal(USCups.ToCubicFeet(88.0), 0.745846, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.745846, USCups.ToCubicFeet(88.0));
-    }
-    if !cmp.Equal(USCups.ToCubicFeet(471.947), 4.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 4.0, USCups.ToCubicFeet(471.947));
-    }
-    if !cmp.Equal(USCups.ToCubicFeet(123.0), 1.04249, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.04249, USCups.ToCubicFeet(123.0));
+    if !cmp.Equal(USCups.ToCubicMetres(25000.0), 5.9147059125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.9147059125, USCups.ToCubicMetres(25000.0));
     }
 }
 
-func TestConvertKnownUSCupsToCubicInches(t * testing.T) {
-    if !cmp.Equal(USCups.ToCubicInches(6.0), 87.8742, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 87.8742, USCups.ToCubicInches(6.0));
+func TestConvertKnownUSCupsToCubicFeet(t *testing.T) {
+    if !cmp.Equal(USCups.ToCubicFeet(670.0), 5.597873263889, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.597873263889, USCups.ToCubicFeet(670.0));
     }
-    if !cmp.Equal(USCups.ToCubicInches(2.3), 33.6851, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 33.6851, USCups.ToCubicInches(2.3));
+    if !cmp.Equal(USCups.ToCubicFeet(700.0), 5.848524305556, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.848524305556, USCups.ToCubicFeet(700.0));
     }
-    if !cmp.Equal(USCups.ToCubicInches(0.9), 13.1811, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 13.1811, USCups.ToCubicInches(0.9));
-    }
-}
-
-func TestConvertKnownUSCupsToOilBarrels(t * testing.T) {
-    if !cmp.Equal(USCups.ToOilBarrels(43721.5), 66.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 66.0, USCups.ToOilBarrels(43721.5));
-    }
-    if !cmp.Equal(USCups.ToOilBarrels(1111.0), 1.677115, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.677115, USCups.ToOilBarrels(1111.0));
-    }
-    if !cmp.Equal(USCups.ToOilBarrels(3312.24), 5.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 5.0, USCups.ToOilBarrels(3312.24));
+    if !cmp.Equal(USCups.ToCubicFeet(333.0), 2.7822265625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.7822265625, USCups.ToCubicFeet(333.0));
     }
 }
 
-func TestConvertKnownUSFluidOuncesToMillilitres(t * testing.T) {
+func TestConvertKnownUSCupsToCubicInches(t *testing.T) {
+    if !cmp.Equal(USCups.ToCubicInches(1.1), 15.88125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 15.88125, USCups.ToCubicInches(1.1));
+    }
+    if !cmp.Equal(USCups.ToCubicInches(333.0), 4807.6875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4807.6875, USCups.ToCubicInches(333.0));
+    }
+    if !cmp.Equal(USCups.ToCubicInches(64.0), 924.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 924.0, USCups.ToCubicInches(64.0));
+    }
+}
+
+func TestConvertKnownUSCupsToOilBarrels(t *testing.T) {
+    if !cmp.Equal(USCups.ToOilBarrels(3660.0), 5.446428571429, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.446428571429, USCups.ToOilBarrels(3660.0));
+    }
+    if !cmp.Equal(USCups.ToOilBarrels(1999.0), 2.974702380952, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.974702380952, USCups.ToOilBarrels(1999.0));
+    }
+    if !cmp.Equal(USCups.ToOilBarrels(3330.0), 4.955357142857, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.955357142857, USCups.ToOilBarrels(3330.0));
+    }
+}
+
+func TestConvertKnownUSFluidOuncesToMillilitres(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToMillilitres(0.98), 28.98206, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 28.98206, USFluidOunces.ToMillilitres(0.98));
     }
@@ -3223,7 +3223,7 @@ func TestConvertKnownUSFluidOuncesToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToLitres(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToLitres(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToLitres(12.0), 0.354882, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.354882, USFluidOunces.ToLitres(12.0));
     }
@@ -3235,7 +3235,7 @@ func TestConvertKnownUSFluidOuncesToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToKilolitres(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToKilolitres(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToKilolitres(34.0), 0.0010055, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0010055, USFluidOunces.ToKilolitres(34.0));
     }
@@ -3247,7 +3247,7 @@ func TestConvertKnownUSFluidOuncesToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToTeaspoons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToTeaspoons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToTeaspoons(4.0), 19.9842, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 19.9842, USFluidOunces.ToTeaspoons(4.0));
     }
@@ -3259,7 +3259,7 @@ func TestConvertKnownUSFluidOuncesToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToTablespoons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToTablespoons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToTablespoons(800.0), 1332.28, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1332.28, USFluidOunces.ToTablespoons(800.0));
     }
@@ -3271,7 +3271,7 @@ func TestConvertKnownUSFluidOuncesToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToQuarts(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToQuarts(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToQuarts(3.5), 0.0910737, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0910737, USFluidOunces.ToQuarts(3.5));
     }
@@ -3283,7 +3283,7 @@ func TestConvertKnownUSFluidOuncesToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToPints(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToPints(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToPints(12.0), 0.624506, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.624506, USFluidOunces.ToPints(12.0));
     }
@@ -3295,7 +3295,7 @@ func TestConvertKnownUSFluidOuncesToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToGallons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToGallons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToGallons(3.0), 0.0195158, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0195158, USFluidOunces.ToGallons(3.0));
     }
@@ -3307,7 +3307,7 @@ func TestConvertKnownUSFluidOuncesToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToFluidOunces(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToFluidOunces(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToFluidOunces(0.6), 0.624506, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.624506, USFluidOunces.ToFluidOunces(0.6));
     }
@@ -3319,7 +3319,7 @@ func TestConvertKnownUSFluidOuncesToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSTeaspoons(45.0), 270.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 270.0, USFluidOunces.ToUSTeaspoons(45.0));
     }
@@ -3331,7 +3331,7 @@ func TestConvertKnownUSFluidOuncesToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSTablespoons(4.0), 8.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.0, USFluidOunces.ToUSTablespoons(4.0));
     }
@@ -3343,7 +3343,7 @@ func TestConvertKnownUSFluidOuncesToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSQuarts(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSQuarts(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSQuarts(8811.0), 275.3438, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 275.3438, USFluidOunces.ToUSQuarts(8811.0));
     }
@@ -3355,7 +3355,7 @@ func TestConvertKnownUSFluidOuncesToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSPints(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSPints(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSPints(109.0), 6.8125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.8125, USFluidOunces.ToUSPints(109.0));
     }
@@ -3367,7 +3367,7 @@ func TestConvertKnownUSFluidOuncesToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSGallons(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSGallons(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSGallons(45.0), 0.351563, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.351563, USFluidOunces.ToUSGallons(45.0));
     }
@@ -3379,7 +3379,7 @@ func TestConvertKnownUSFluidOuncesToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToUSCups(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToUSCups(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToUSCups(45.0), 5.625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.625, USFluidOunces.ToUSCups(45.0));
     }
@@ -3391,7 +3391,7 @@ func TestConvertKnownUSFluidOuncesToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToCubicMetres(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToCubicMetres(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToCubicMetres(800900.0), 23.6854398, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23.6854398, USFluidOunces.ToCubicMetres(800900.0));
     }
@@ -3403,7 +3403,7 @@ func TestConvertKnownUSFluidOuncesToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToCubicFeet(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToCubicFeet(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToCubicFeet(344.0), 0.359266, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.359266, USFluidOunces.ToCubicFeet(344.0));
     }
@@ -3415,7 +3415,7 @@ func TestConvertKnownUSFluidOuncesToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToCubicInches(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToCubicInches(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToCubicInches(66.0), 119.109, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 119.109, USFluidOunces.ToCubicInches(66.0));
     }
@@ -3427,7 +3427,7 @@ func TestConvertKnownUSFluidOuncesToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSFluidOuncesToOilBarrels(t * testing.T) {
+func TestConvertKnownUSFluidOuncesToOilBarrels(t *testing.T) {
     if !cmp.Equal(USFluidOunces.ToOilBarrels(32256.0), 6.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.0, USFluidOunces.ToOilBarrels(32256.0));
     }
@@ -3439,7 +3439,7 @@ func TestConvertKnownUSFluidOuncesToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToMillilitres(t * testing.T) {
+func TestConvertKnownUSGallonsToMillilitres(t *testing.T) {
     if !cmp.Equal(USGallons.ToMillilitres(2.0), 7570.82, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7570.82, USGallons.ToMillilitres(2.0));
     }
@@ -3451,7 +3451,7 @@ func TestConvertKnownUSGallonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToLitres(t * testing.T) {
+func TestConvertKnownUSGallonsToLitres(t *testing.T) {
     if !cmp.Equal(USGallons.ToLitres(56.0), 211.983, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 211.983, USGallons.ToLitres(56.0));
     }
@@ -3463,7 +3463,7 @@ func TestConvertKnownUSGallonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToKilolitres(t * testing.T) {
+func TestConvertKnownUSGallonsToKilolitres(t *testing.T) {
     if !cmp.Equal(USGallons.ToKilolitres(111.0), 0.420181, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.420181, USGallons.ToKilolitres(111.0));
     }
@@ -3475,7 +3475,7 @@ func TestConvertKnownUSGallonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSGallonsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USGallons.ToTeaspoons(5.0), 3197.47, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3197.47, USGallons.ToTeaspoons(5.0));
     }
@@ -3487,7 +3487,7 @@ func TestConvertKnownUSGallonsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToTablespoons(t * testing.T) {
+func TestConvertKnownUSGallonsToTablespoons(t *testing.T) {
     if !cmp.Equal(USGallons.ToTablespoons(79.0), 16840.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16840.0, USGallons.ToTablespoons(79.0));
     }
@@ -3499,7 +3499,7 @@ func TestConvertKnownUSGallonsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToQuarts(t * testing.T) {
+func TestConvertKnownUSGallonsToQuarts(t *testing.T) {
     if !cmp.Equal(USGallons.ToQuarts(54.0), 179.858, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 179.858, USGallons.ToQuarts(54.0));
     }
@@ -3511,7 +3511,7 @@ func TestConvertKnownUSGallonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToPints(t * testing.T) {
+func TestConvertKnownUSGallonsToPints(t *testing.T) {
     if !cmp.Equal(USGallons.ToPints(2.0), 13.3228, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13.3228, USGallons.ToPints(2.0));
     }
@@ -3523,7 +3523,7 @@ func TestConvertKnownUSGallonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToGallons(t * testing.T) {
+func TestConvertKnownUSGallonsToGallons(t *testing.T) {
     if !cmp.Equal(USGallons.ToGallons(23.0), 19.1515, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 19.1515, USGallons.ToGallons(23.0));
     }
@@ -3535,7 +3535,7 @@ func TestConvertKnownUSGallonsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSGallonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USGallons.ToFluidOunces(1.09), 145.2184, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 145.2184, USGallons.ToFluidOunces(1.09));
     }
@@ -3547,7 +3547,7 @@ func TestConvertKnownUSGallonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSGallonsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSTeaspoons(4.0), 3072.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3072.0, USGallons.ToUSTeaspoons(4.0));
     }
@@ -3559,7 +3559,7 @@ func TestConvertKnownUSGallonsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSGallonsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSTablespoons(34.0), 8704.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8704.0, USGallons.ToUSTablespoons(34.0));
     }
@@ -3571,7 +3571,7 @@ func TestConvertKnownUSGallonsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSQuarts(t * testing.T) {
+func TestConvertKnownUSGallonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSQuarts(0.091), 0.364, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.364, USGallons.ToUSQuarts(0.091));
     }
@@ -3583,7 +3583,7 @@ func TestConvertKnownUSGallonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSPints(t * testing.T) {
+func TestConvertKnownUSGallonsToUSPints(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSPints(1000.8), 8006.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8006.4, USGallons.ToUSPints(1000.8));
     }
@@ -3595,7 +3595,7 @@ func TestConvertKnownUSGallonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSGallonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSFluidOunces(0.71), 90.88, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 90.88, USGallons.ToUSFluidOunces(0.71));
     }
@@ -3607,7 +3607,7 @@ func TestConvertKnownUSGallonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToUSCups(t * testing.T) {
+func TestConvertKnownUSGallonsToUSCups(t *testing.T) {
     if !cmp.Equal(USGallons.ToUSCups(777.0), 12432.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12432.0, USGallons.ToUSCups(777.0));
     }
@@ -3619,7 +3619,7 @@ func TestConvertKnownUSGallonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToCubicMetres(t * testing.T) {
+func TestConvertKnownUSGallonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(USGallons.ToCubicMetres(1849.2), 7.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.0, USGallons.ToCubicMetres(1849.2));
     }
@@ -3631,7 +3631,7 @@ func TestConvertKnownUSGallonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToCubicFeet(t * testing.T) {
+func TestConvertKnownUSGallonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(USGallons.ToCubicFeet(6.0), 0.802083, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.802083, USGallons.ToCubicFeet(6.0));
     }
@@ -3643,7 +3643,7 @@ func TestConvertKnownUSGallonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToCubicInches(t * testing.T) {
+func TestConvertKnownUSGallonsToCubicInches(t *testing.T) {
     if !cmp.Equal(USGallons.ToCubicInches(6.0), 1386.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1386.0, USGallons.ToCubicInches(6.0));
     }
@@ -3655,7 +3655,7 @@ func TestConvertKnownUSGallonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSGallonsToOilBarrels(t * testing.T) {
+func TestConvertKnownUSGallonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(USGallons.ToOilBarrels(966.0), 23.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 23.0, USGallons.ToOilBarrels(966.0));
     }
@@ -3667,7 +3667,7 @@ func TestConvertKnownUSGallonsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToMillilitres(t * testing.T) {
+func TestConvertKnownUSPintsToMillilitres(t *testing.T) {
     if !cmp.Equal(USPints.ToMillilitres(0.66), 312.2965, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 312.2965, USPints.ToMillilitres(0.66));
     }
@@ -3679,7 +3679,7 @@ func TestConvertKnownUSPintsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToLitres(t * testing.T) {
+func TestConvertKnownUSPintsToLitres(t *testing.T) {
     if !cmp.Equal(USPints.ToLitres(1.5), 0.709765, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.709765, USPints.ToLitres(1.5));
     }
@@ -3691,7 +3691,7 @@ func TestConvertKnownUSPintsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToKilolitres(t * testing.T) {
+func TestConvertKnownUSPintsToKilolitres(t *testing.T) {
     if !cmp.Equal(USPints.ToKilolitres(1900.0), 0.8990353, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.8990353, USPints.ToKilolitres(1900.0));
     }
@@ -3703,7 +3703,7 @@ func TestConvertKnownUSPintsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSPintsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USPints.ToTeaspoons(6.0), 479.62, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 479.62, USPints.ToTeaspoons(6.0));
     }
@@ -3715,7 +3715,7 @@ func TestConvertKnownUSPintsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToTablespoons(t * testing.T) {
+func TestConvertKnownUSPintsToTablespoons(t *testing.T) {
     if !cmp.Equal(USPints.ToTablespoons(2.0), 53.2911, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 53.2911, USPints.ToTablespoons(2.0));
     }
@@ -3727,7 +3727,7 @@ func TestConvertKnownUSPintsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToQuarts(t * testing.T) {
+func TestConvertKnownUSPintsToQuarts(t *testing.T) {
     if !cmp.Equal(USPints.ToQuarts(12.0), 4.99605, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.99605, USPints.ToQuarts(12.0));
     }
@@ -3739,7 +3739,7 @@ func TestConvertKnownUSPintsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToPints(t * testing.T) {
+func TestConvertKnownUSPintsToPints(t *testing.T) {
     if !cmp.Equal(USPints.ToPints(0.9), 0.749407, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.749407, USPints.ToPints(0.9));
     }
@@ -3751,7 +3751,7 @@ func TestConvertKnownUSPintsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToGallons(t * testing.T) {
+func TestConvertKnownUSPintsToGallons(t *testing.T) {
     if !cmp.Equal(USPints.ToGallons(80.0), 8.32674, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.32674, USPints.ToGallons(80.0));
     }
@@ -3763,7 +3763,7 @@ func TestConvertKnownUSPintsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSPintsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USPints.ToFluidOunces(12.0), 199.842, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 199.842, USPints.ToFluidOunces(12.0));
     }
@@ -3775,7 +3775,7 @@ func TestConvertKnownUSPintsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSPintsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USPints.ToUSTeaspoons(4.0), 384.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 384.0, USPints.ToUSTeaspoons(4.0));
     }
@@ -3787,7 +3787,7 @@ func TestConvertKnownUSPintsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSPintsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USPints.ToUSTablespoons(80.0), 2560.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2560.0, USPints.ToUSTablespoons(80.0));
     }
@@ -3799,7 +3799,7 @@ func TestConvertKnownUSPintsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSQuarts(t * testing.T) {
+func TestConvertKnownUSPintsToUSQuarts(t *testing.T) {
     if !cmp.Equal(USPints.ToUSQuarts(0.6), 0.3, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3, USPints.ToUSQuarts(0.6));
     }
@@ -3811,7 +3811,7 @@ func TestConvertKnownUSPintsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSGallons(t * testing.T) {
+func TestConvertKnownUSPintsToUSGallons(t *testing.T) {
     if !cmp.Equal(USPints.ToUSGallons(4.56), 0.57, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.57, USPints.ToUSGallons(4.56));
     }
@@ -3823,7 +3823,7 @@ func TestConvertKnownUSPintsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSPintsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USPints.ToUSFluidOunces(47.2), 755.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 755.2, USPints.ToUSFluidOunces(47.2));
     }
@@ -3835,7 +3835,7 @@ func TestConvertKnownUSPintsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToUSCups(t * testing.T) {
+func TestConvertKnownUSPintsToUSCups(t *testing.T) {
     if !cmp.Equal(USPints.ToUSCups(23.9), 47.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 47.8, USPints.ToUSCups(23.9));
     }
@@ -3847,7 +3847,7 @@ func TestConvertKnownUSPintsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToCubicMetres(t * testing.T) {
+func TestConvertKnownUSPintsToCubicMetres(t *testing.T) {
     if !cmp.Equal(USPints.ToCubicMetres(14793.6), 7.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.0, USPints.ToCubicMetres(14793.6));
     }
@@ -3859,7 +3859,7 @@ func TestConvertKnownUSPintsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToCubicFeet(t * testing.T) {
+func TestConvertKnownUSPintsToCubicFeet(t *testing.T) {
     if !cmp.Equal(USPints.ToCubicFeet(66.0), 1.10286, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.10286, USPints.ToCubicFeet(66.0));
     }
@@ -3871,7 +3871,7 @@ func TestConvertKnownUSPintsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToCubicInches(t * testing.T) {
+func TestConvertKnownUSPintsToCubicInches(t *testing.T) {
     if !cmp.Equal(USPints.ToCubicInches(66.0), 1905.75, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1905.75, USPints.ToCubicInches(66.0));
     }
@@ -3883,7 +3883,7 @@ func TestConvertKnownUSPintsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSPintsToOilBarrels(t * testing.T) {
+func TestConvertKnownUSPintsToOilBarrels(t *testing.T) {
     if !cmp.Equal(USPints.ToOilBarrels(223776.0), 666.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 666.0, USPints.ToOilBarrels(223776.0));
     }
@@ -3895,7 +3895,7 @@ func TestConvertKnownUSPintsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToMillilitres(t * testing.T) {
+func TestConvertKnownUSQuartsToMillilitres(t *testing.T) {
     if !cmp.Equal(USQuarts.ToMillilitres(9000.0), 8517176.51400, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8517176.51400, USQuarts.ToMillilitres(9000.0));
     }
@@ -3907,7 +3907,7 @@ func TestConvertKnownUSQuartsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToLitres(t * testing.T) {
+func TestConvertKnownUSQuartsToLitres(t *testing.T) {
     if !cmp.Equal(USQuarts.ToLitres(9.0), 8.51718, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.51718, USQuarts.ToLitres(9.0));
     }
@@ -3919,7 +3919,7 @@ func TestConvertKnownUSQuartsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToKilolitres(t * testing.T) {
+func TestConvertKnownUSQuartsToKilolitres(t *testing.T) {
     if !cmp.Equal(USQuarts.ToKilolitres(1000.0), 0.946353, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.946353, USQuarts.ToKilolitres(1000.0));
     }
@@ -3931,7 +3931,7 @@ func TestConvertKnownUSQuartsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSQuartsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToTeaspoons(45.0), 7194.3, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7194.3, USQuarts.ToTeaspoons(45.0));
     }
@@ -3943,7 +3943,7 @@ func TestConvertKnownUSQuartsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToTablespoons(t * testing.T) {
+func TestConvertKnownUSQuartsToTablespoons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToTablespoons(6.0), 319.747, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 319.747, USQuarts.ToTablespoons(6.0));
     }
@@ -3955,7 +3955,7 @@ func TestConvertKnownUSQuartsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToQuarts(t * testing.T) {
+func TestConvertKnownUSQuartsToQuarts(t *testing.T) {
     if !cmp.Equal(USQuarts.ToQuarts(4.6), 3.8303, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.8303, USQuarts.ToQuarts(4.6));
     }
@@ -3967,7 +3967,7 @@ func TestConvertKnownUSQuartsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToPints(t * testing.T) {
+func TestConvertKnownUSQuartsToPints(t *testing.T) {
     if !cmp.Equal(USQuarts.ToPints(123.0), 204.838, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 204.838, USQuarts.ToPints(123.0));
     }
@@ -3979,7 +3979,7 @@ func TestConvertKnownUSQuartsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToGallons(t * testing.T) {
+func TestConvertKnownUSQuartsToGallons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToGallons(56.0), 11.6574, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.6574, USQuarts.ToGallons(56.0));
     }
@@ -3991,7 +3991,7 @@ func TestConvertKnownUSQuartsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSQuartsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USQuarts.ToFluidOunces(800.0), 26645.56289492, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 26645.56289492, USQuarts.ToFluidOunces(800.0));
     }
@@ -4003,7 +4003,7 @@ func TestConvertKnownUSQuartsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSQuartsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSTeaspoons(3.0), 576.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 576.0, USQuarts.ToUSTeaspoons(3.0));
     }
@@ -4015,7 +4015,7 @@ func TestConvertKnownUSQuartsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSQuartsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSTablespoons(4.5), 288.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 288.0, USQuarts.ToUSTablespoons(4.5));
     }
@@ -4027,7 +4027,7 @@ func TestConvertKnownUSQuartsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSPints(t * testing.T) {
+func TestConvertKnownUSQuartsToUSPints(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSPints(1.8), 3.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.6, USQuarts.ToUSPints(1.8));
     }
@@ -4039,7 +4039,7 @@ func TestConvertKnownUSQuartsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSGallons(t * testing.T) {
+func TestConvertKnownUSQuartsToUSGallons(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSGallons(12.45), 3.1125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.1125, USQuarts.ToUSGallons(12.45));
     }
@@ -4051,7 +4051,7 @@ func TestConvertKnownUSQuartsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSQuartsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSFluidOunces(100.9), 3228.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3228.8, USQuarts.ToUSFluidOunces(100.9));
     }
@@ -4063,7 +4063,7 @@ func TestConvertKnownUSQuartsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToUSCups(t * testing.T) {
+func TestConvertKnownUSQuartsToUSCups(t *testing.T) {
     if !cmp.Equal(USQuarts.ToUSCups(8.7), 34.8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 34.8, USQuarts.ToUSCups(8.7));
     }
@@ -4075,7 +4075,7 @@ func TestConvertKnownUSQuartsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToCubicMetres(t * testing.T) {
+func TestConvertKnownUSQuartsToCubicMetres(t *testing.T) {
     if !cmp.Equal(USQuarts.ToCubicMetres(8453.51), 8.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.0, USQuarts.ToCubicMetres(8453.51));
     }
@@ -4087,7 +4087,7 @@ func TestConvertKnownUSQuartsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToCubicFeet(t * testing.T) {
+func TestConvertKnownUSQuartsToCubicFeet(t *testing.T) {
     if !cmp.Equal(USQuarts.ToCubicFeet(44.0), 1.47049, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.47049, USQuarts.ToCubicFeet(44.0));
     }
@@ -4099,7 +4099,7 @@ func TestConvertKnownUSQuartsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToCubicInches(t * testing.T) {
+func TestConvertKnownUSQuartsToCubicInches(t *testing.T) {
     if !cmp.Equal(USQuarts.ToCubicInches(44.0), 2541.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2541.0, USQuarts.ToCubicInches(44.0));
     }
@@ -4111,7 +4111,7 @@ func TestConvertKnownUSQuartsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSQuartsToOilBarrels(t * testing.T) {
+func TestConvertKnownUSQuartsToOilBarrels(t *testing.T) {
     if !cmp.Equal(USQuarts.ToOilBarrels(9240.0), 55.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 55.0, USQuarts.ToOilBarrels(9240.0));
     }
@@ -4123,7 +4123,7 @@ func TestConvertKnownUSQuartsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToMillilitres(t * testing.T) {
+func TestConvertKnownUSTablespoonsToMillilitres(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToMillilitres(12.0), 177.441, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 177.441, USTablespoons.ToMillilitres(12.0));
     }
@@ -4135,7 +4135,7 @@ func TestConvertKnownUSTablespoonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToLitres(t * testing.T) {
+func TestConvertKnownUSTablespoonsToLitres(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToLitres(567.0), 8.3841, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.3841, USTablespoons.ToLitres(567.0));
     }
@@ -4147,7 +4147,7 @@ func TestConvertKnownUSTablespoonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToKilolitres(t * testing.T) {
+func TestConvertKnownUSTablespoonsToKilolitres(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToKilolitres(9900.0), 0.146389, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.146389, USTablespoons.ToKilolitres(9900.0));
     }
@@ -4159,7 +4159,7 @@ func TestConvertKnownUSTablespoonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSTablespoonsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToTeaspoons(14.0), 34.9723, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 34.9723, USTablespoons.ToTeaspoons(14.0));
     }
@@ -4171,7 +4171,7 @@ func TestConvertKnownUSTablespoonsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToTablespoons(t * testing.T) {
+func TestConvertKnownUSTablespoonsToTablespoons(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToTablespoons(109.0), 90.7614, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 90.7614, USTablespoons.ToTablespoons(109.0));
     }
@@ -4183,7 +4183,7 @@ func TestConvertKnownUSTablespoonsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToQuarts(t * testing.T) {
+func TestConvertKnownUSTablespoonsToQuarts(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToQuarts(345.0), 4.48863, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.48863, USTablespoons.ToQuarts(345.0));
     }
@@ -4195,7 +4195,7 @@ func TestConvertKnownUSTablespoonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToPints(t * testing.T) {
+func TestConvertKnownUSTablespoonsToPints(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToPints(12.0), 0.312253, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.312253, USTablespoons.ToPints(12.0));
     }
@@ -4207,7 +4207,7 @@ func TestConvertKnownUSTablespoonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToGallons(t * testing.T) {
+func TestConvertKnownUSTablespoonsToGallons(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToGallons(400.0), 1.30105, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.30105, USTablespoons.ToGallons(400.0));
     }
@@ -4219,7 +4219,7 @@ func TestConvertKnownUSTablespoonsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSTablespoonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToFluidOunces(4.0), 2.08169, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.08169, USTablespoons.ToFluidOunces(4.0));
     }
@@ -4231,7 +4231,7 @@ func TestConvertKnownUSTablespoonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSTeaspoons(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSTeaspoons(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSTeaspoons(90.0), 270.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 270.0, USTablespoons.ToUSTeaspoons(90.0));
     }
@@ -4243,7 +4243,7 @@ func TestConvertKnownUSTablespoonsToUSTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSQuarts(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSQuarts(456.0), 7.125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.125, USTablespoons.ToUSQuarts(456.0));
     }
@@ -4255,7 +4255,7 @@ func TestConvertKnownUSTablespoonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSPints(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSPints(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSPints(194.9), 6.090625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.090625, USTablespoons.ToUSPints(194.9));
     }
@@ -4267,7 +4267,7 @@ func TestConvertKnownUSTablespoonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSGallons(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSGallons(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSGallons(18.7), 0.07304687, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.07304687, USTablespoons.ToUSGallons(18.7));
     }
@@ -4279,7 +4279,7 @@ func TestConvertKnownUSTablespoonsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSFluidOunces(1234.0), 617.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 617.0, USTablespoons.ToUSFluidOunces(1234.0));
     }
@@ -4291,7 +4291,7 @@ func TestConvertKnownUSTablespoonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToUSCups(t * testing.T) {
+func TestConvertKnownUSTablespoonsToUSCups(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToUSCups(90.99), 5.686875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.686875, USTablespoons.ToUSCups(90.99));
     }
@@ -4303,7 +4303,7 @@ func TestConvertKnownUSTablespoonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToCubicMetres(t * testing.T) {
+func TestConvertKnownUSTablespoonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToCubicMetres(541024.0), 8.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.0, USTablespoons.ToCubicMetres(541024.0));
     }
@@ -4315,7 +4315,7 @@ func TestConvertKnownUSTablespoonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToCubicFeet(t * testing.T) {
+func TestConvertKnownUSTablespoonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToCubicFeet(66.0), 0.0344645, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0344645, USTablespoons.ToCubicFeet(66.0));
     }
@@ -4327,7 +4327,7 @@ func TestConvertKnownUSTablespoonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToCubicInches(t * testing.T) {
+func TestConvertKnownUSTablespoonsToCubicInches(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToCubicInches(900.0), 812.109, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 812.109, USTablespoons.ToCubicInches(900.0));
     }
@@ -4339,7 +4339,7 @@ func TestConvertKnownUSTablespoonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTablespoonsToOilBarrels(t * testing.T) {
+func TestConvertKnownUSTablespoonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(USTablespoons.ToOilBarrels(591360.0), 55.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 55.0, USTablespoons.ToOilBarrels(591360.0));
     }
@@ -4351,7 +4351,7 @@ func TestConvertKnownUSTablespoonsToOilBarrels(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToMillilitres(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToMillilitres(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToMillilitres(6.9), 34.0095, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 34.0095, USTeaspoons.ToMillilitres(6.9));
     }
@@ -4363,7 +4363,7 @@ func TestConvertKnownUSTeaspoonsToMillilitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToLitres(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToLitres(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToLitres(7.0), 0.0345024, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0345024, USTeaspoons.ToLitres(7.0));
     }
@@ -4375,7 +4375,7 @@ func TestConvertKnownUSTeaspoonsToLitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToKilolitres(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToKilolitres(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToKilolitres(10009000.0), 49.33356028, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 49.33356028, USTeaspoons.ToKilolitres(10009000.0));
     }
@@ -4387,7 +4387,7 @@ func TestConvertKnownUSTeaspoonsToKilolitres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToTeaspoons(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToTeaspoons(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToTeaspoons(122.0), 101.586, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 101.586, USTeaspoons.ToTeaspoons(122.0));
     }
@@ -4399,7 +4399,7 @@ func TestConvertKnownUSTeaspoonsToTeaspoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToTablespoons(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToTablespoons(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToTablespoons(500.0), 138.779, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 138.779, USTeaspoons.ToTablespoons(500.0));
     }
@@ -4411,7 +4411,7 @@ func TestConvertKnownUSTeaspoonsToTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToQuarts(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToQuarts(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToQuarts(78.0), 0.338274, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.338274, USTeaspoons.ToQuarts(78.0));
     }
@@ -4423,7 +4423,7 @@ func TestConvertKnownUSTeaspoonsToQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToPints(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToPints(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToPints(116.0), 1.00615, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.00615, USTeaspoons.ToPints(116.0));
     }
@@ -4435,7 +4435,7 @@ func TestConvertKnownUSTeaspoonsToPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToGallons(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToGallons(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToGallons(199.0), 0.215758, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.215758, USTeaspoons.ToGallons(199.0));
     }
@@ -4447,7 +4447,7 @@ func TestConvertKnownUSTeaspoonsToGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToFluidOunces(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToFluidOunces(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToFluidOunces(123.0), 21.3373, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 21.3373, USTeaspoons.ToFluidOunces(123.0));
     }
@@ -4459,7 +4459,7 @@ func TestConvertKnownUSTeaspoonsToFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSTablespoons(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSTablespoons(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSTablespoons(190.0), 63.3333, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 63.3333, USTeaspoons.ToUSTablespoons(190.0));
     }
@@ -4471,7 +4471,7 @@ func TestConvertKnownUSTeaspoonsToUSTablespoons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSQuarts(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSQuarts(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSQuarts(100.4), 0.5229165, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.5229165, USTeaspoons.ToUSQuarts(100.4));
     }
@@ -4483,7 +4483,7 @@ func TestConvertKnownUSTeaspoonsToUSQuarts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSPints(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSPints(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSPints(109.0), 1.13542, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.13542, USTeaspoons.ToUSPints(109.0));
     }
@@ -4495,7 +4495,7 @@ func TestConvertKnownUSTeaspoonsToUSPints(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSGallons(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSGallons(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSGallons(109.0), 0.141927, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.141927, USTeaspoons.ToUSGallons(109.0));
     }
@@ -4507,7 +4507,7 @@ func TestConvertKnownUSTeaspoonsToUSGallons(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSFluidOunces(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSFluidOunces(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSFluidOunces(180.0), 30.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30.0, USTeaspoons.ToUSFluidOunces(180.0));
     }
@@ -4519,7 +4519,7 @@ func TestConvertKnownUSTeaspoonsToUSFluidOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToUSCups(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToUSCups(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToUSCups(90.0), 1.875, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.875, USTeaspoons.ToUSCups(90.0));
     }
@@ -4531,7 +4531,7 @@ func TestConvertKnownUSTeaspoonsToUSCups(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToCubicMetres(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToCubicMetres(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToCubicMetres(405768.0), 2.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.0, USTeaspoons.ToCubicMetres(405768.0));
     }
@@ -4543,7 +4543,7 @@ func TestConvertKnownUSTeaspoonsToCubicMetres(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToCubicFeet(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToCubicFeet(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToCubicFeet(2000.0), 0.3481263, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.3481263, USTeaspoons.ToCubicFeet(2000.0));
     }
@@ -4555,7 +4555,7 @@ func TestConvertKnownUSTeaspoonsToCubicFeet(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToCubicInches(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToCubicInches(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToCubicInches(23.2727), 7.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.0, USTeaspoons.ToCubicInches(23.2727));
     }
@@ -4567,7 +4567,7 @@ func TestConvertKnownUSTeaspoonsToCubicInches(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSTeaspoonsToOilBarrels(t * testing.T) {
+func TestConvertKnownUSTeaspoonsToOilBarrels(t *testing.T) {
     if !cmp.Equal(USTeaspoons.ToOilBarrels(103219.0), 3.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.2, USTeaspoons.ToOilBarrels(103219.0));
     }

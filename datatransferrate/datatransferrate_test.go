@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToKiloBitsPerSecond(100.0), 0.1, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1, BitsPerSecond.ToKiloBitsPerSecond(100.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToMegaBitsPerSecond(9000000.0), 9.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.0, BitsPerSecond.ToMegaBitsPerSecond(9000000.0));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToGigaBitsPerSecond(190000000.0), 0.19, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.19, BitsPerSecond.ToGigaBitsPerSecond(190000000.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToTeraBitsPerSecond(987654321234.0), 0.987654321234, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.987654321234, BitsPerSecond.ToTeraBitsPerSecond(987654321234.0));
     }
@@ -67,7 +67,19 @@ func TestConvertKnownBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToPetaBitsPerSecond(1.2e+15), 1.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2, BitsPerSecond.ToPetaBitsPerSecond(1.2e+15));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPetaBitsPerSecond(7.13e+15), 7.13, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.13, BitsPerSecond.ToPetaBitsPerSecond(7.13e+15));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPetaBitsPerSecond(1.999e+15), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, BitsPerSecond.ToPetaBitsPerSecond(1.999e+15));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToKiloBytesPerSecond(900.0), 0.1125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1125, BitsPerSecond.ToKiloBytesPerSecond(900.0));
     }
@@ -79,7 +91,7 @@ func TestConvertKnownBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToMegaBytesPerSecond(123456.0), 0.015432, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.015432, BitsPerSecond.ToMegaBytesPerSecond(123456.0));
     }
@@ -91,7 +103,7 @@ func TestConvertKnownBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToGigaBytesPerSecond(999888777.0), 0.124986097125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.124986097125, BitsPerSecond.ToGigaBytesPerSecond(999888777.0));
     }
@@ -103,7 +115,7 @@ func TestConvertKnownBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToTeraBytesPerSecond(999888777666.0), 0.12498609720825, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.12498609720825, BitsPerSecond.ToTeraBytesPerSecond(999888777666.0));
     }
@@ -115,7 +127,19 @@ func TestConvertKnownBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToPetaBytesPerSecond(3.66e+16), 4.575, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.575, BitsPerSecond.ToPetaBytesPerSecond(3.66e+16));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPetaBytesPerSecond(9.09e+15), 1.13625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.13625, BitsPerSecond.ToPetaBytesPerSecond(9.09e+15));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPetaBytesPerSecond(1.5e+16), 1.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.875, BitsPerSecond.ToPetaBytesPerSecond(1.5e+16));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToKibibitsPerSecond(1800.0), 1.757813, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.757813, BitsPerSecond.ToKibibitsPerSecond(1800.0));
     }
@@ -127,7 +151,7 @@ func TestConvertKnownBitsPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownBitsPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(BitsPerSecond.ToMebibitsPerSecond(999888.0), 0.953567505, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.953567505, BitsPerSecond.ToMebibitsPerSecond(999888.0));
     }
@@ -139,7 +163,583 @@ func TestConvertKnownBitsPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToGibibitsPerSecond(7.13e+9), 6.640329957008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.640329957008, BitsPerSecond.ToGibibitsPerSecond(7.13e+9));
+    }
+    if !cmp.Equal(BitsPerSecond.ToGibibitsPerSecond(3.66e+9), 3.408640623093, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.408640623093, BitsPerSecond.ToGibibitsPerSecond(3.66e+9));
+    }
+    if !cmp.Equal(BitsPerSecond.ToGibibitsPerSecond(3.33e+9), 3.10130417347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.10130417347, BitsPerSecond.ToGibibitsPerSecond(3.33e+9));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToTebibitsPerSecond(2.5e+12), 2.273736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.273736754432, BitsPerSecond.ToTebibitsPerSecond(2.5e+12));
+    }
+    if !cmp.Equal(BitsPerSecond.ToTebibitsPerSecond(3.66e+12), 3.328750608489, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.328750608489, BitsPerSecond.ToTebibitsPerSecond(3.66e+12));
+    }
+    if !cmp.Equal(BitsPerSecond.ToTebibitsPerSecond(1.1e+12), 1.00044417195, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.00044417195, BitsPerSecond.ToTebibitsPerSecond(1.1e+12));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToPebibitsPerSecond(7.0e+15), 6.217248937901, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.217248937901, BitsPerSecond.ToPebibitsPerSecond(7.0e+15));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPebibitsPerSecond(2.5e+15), 2.22044604925, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.22044604925, BitsPerSecond.ToPebibitsPerSecond(2.5e+15));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPebibitsPerSecond(8.125e+15), 7.216449660064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.216449660064, BitsPerSecond.ToPebibitsPerSecond(8.125e+15));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToKibibytesPerSecond(19990.0), 2.440185546875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.440185546875, BitsPerSecond.ToKibibytesPerSecond(19990.0));
+    }
+    if !cmp.Equal(BitsPerSecond.ToKibibytesPerSecond(70000.0), 8.544921875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.544921875, BitsPerSecond.ToKibibytesPerSecond(70000.0));
+    }
+    if !cmp.Equal(BitsPerSecond.ToKibibytesPerSecond(67000.0), 8.1787109375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.1787109375, BitsPerSecond.ToKibibytesPerSecond(67000.0));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToMebibytesPerSecond(4.5e+7), 5.364418029785, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.364418029785, BitsPerSecond.ToMebibytesPerSecond(4.5e+7));
+    }
+    if !cmp.Equal(BitsPerSecond.ToMebibytesPerSecond(8.1e+7), 9.655952453613, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.655952453613, BitsPerSecond.ToMebibytesPerSecond(8.1e+7));
+    }
+    if !cmp.Equal(BitsPerSecond.ToMebibytesPerSecond(7.0e+7), 8.344650268555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.344650268555, BitsPerSecond.ToMebibytesPerSecond(7.0e+7));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToGibibytesPerSecond(1.2e+10), 1.396983861923, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.396983861923, BitsPerSecond.ToGibibytesPerSecond(1.2e+10));
+    }
+    if !cmp.Equal(BitsPerSecond.ToGibibytesPerSecond(2.5e+10), 2.910383045673, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.910383045673, BitsPerSecond.ToGibibytesPerSecond(2.5e+10));
+    }
+    if !cmp.Equal(BitsPerSecond.ToGibibytesPerSecond(8.125e+10), 9.458744898438, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.458744898438, BitsPerSecond.ToGibibytesPerSecond(8.125e+10));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToTebibytesPerSecond(42195000000000.0), 4.797016117664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.797016117664, BitsPerSecond.ToTebibytesPerSecond(42195000000000.0));
+    }
+    if !cmp.Equal(BitsPerSecond.ToTebibytesPerSecond(5.08e+13), 5.775291356258, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.775291356258, BitsPerSecond.ToTebibytesPerSecond(5.08e+13));
+    }
+    if !cmp.Equal(BitsPerSecond.ToTebibytesPerSecond(3.33e+13), 3.78577169613, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.78577169613, BitsPerSecond.ToTebibytesPerSecond(3.33e+13));
+    }
+}
+
+func TestConvertKnownBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(BitsPerSecond.ToPebibytesPerSecond(1.5e+16), 1.665334536938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.665334536938, BitsPerSecond.ToPebibytesPerSecond(1.5e+16));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPebibytesPerSecond(2.5e+16), 2.775557561563, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.775557561563, BitsPerSecond.ToPebibytesPerSecond(2.5e+16));
+    }
+    if !cmp.Equal(BitsPerSecond.ToPebibytesPerSecond(7.13e+16), 7.915890165577, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.915890165577, BitsPerSecond.ToPebibytesPerSecond(7.13e+16));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToBitsPerSecond(0.00012), 128849.01888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 128849.01888, GibibitsPerSecond.ToBitsPerSecond(0.00012));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToBitsPerSecond(0.000366), 392989.507584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 392989.507584, GibibitsPerSecond.ToBitsPerSecond(0.000366));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToBitsPerSecond(0.000508), 545460.846592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 545460.846592, GibibitsPerSecond.ToBitsPerSecond(0.000508));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBitsPerSecond(0.42195), 453065.3626368, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 453065.3626368, GibibitsPerSecond.ToKiloBitsPerSecond(0.42195));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBitsPerSecond(0.8125), 872415.232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 872415.232, GibibitsPerSecond.ToKiloBitsPerSecond(0.8125));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBitsPerSecond(0.25), 268435.456, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 268435.456, GibibitsPerSecond.ToKiloBitsPerSecond(0.25));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBitsPerSecond(3.3), 3543.3480192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3543.3480192, GibibitsPerSecond.ToMegaBitsPerSecond(3.3));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBitsPerSecond(36.6), 39298.9507584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 39298.9507584, GibibitsPerSecond.ToMegaBitsPerSecond(36.6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBitsPerSecond(12.0), 12884.901888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12884.901888, GibibitsPerSecond.ToMegaBitsPerSecond(12.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBitsPerSecond(25.0), 26.8435456, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 26.8435456, GibibitsPerSecond.ToGigaBitsPerSecond(25.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBitsPerSecond(8.1), 8.6973087744, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.6973087744, GibibitsPerSecond.ToGigaBitsPerSecond(8.1));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBitsPerSecond(7.89), 8.47182299136, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.47182299136, GibibitsPerSecond.ToGigaBitsPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBitsPerSecond(3660.0), 3.92989507584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.92989507584, GibibitsPerSecond.ToTeraBitsPerSecond(3660.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBitsPerSecond(5555.0), 5.96463583232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.96463583232, GibibitsPerSecond.ToTeraBitsPerSecond(5555.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBitsPerSecond(3300.0), 3.5433480192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.5433480192, GibibitsPerSecond.ToTeraBitsPerSecond(3300.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBitsPerSecond(6.7e+6), 7.1940702208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.1940702208, GibibitsPerSecond.ToPetaBitsPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBitsPerSecond(7.13e+6), 7.65577920512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.65577920512, GibibitsPerSecond.ToPetaBitsPerSecond(7.13e+6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBitsPerSecond(6.4e+6), 6.8719476736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8719476736, GibibitsPerSecond.ToPetaBitsPerSecond(6.4e+6));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBytesPerSecond(2.5), 335544.32, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 335544.32, GibibitsPerSecond.ToKiloBytesPerSecond(2.5));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBytesPerSecond(3.33), 446945.03424, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 446945.03424, GibibitsPerSecond.ToKiloBytesPerSecond(3.33));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKiloBytesPerSecond(6.4), 858993.4592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 858993.4592, GibibitsPerSecond.ToKiloBytesPerSecond(6.4));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBytesPerSecond(0.7), 93.9524096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 93.9524096, GibibitsPerSecond.ToMegaBytesPerSecond(0.7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBytesPerSecond(6.7), 899.2587776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 899.2587776, GibibitsPerSecond.ToMegaBytesPerSecond(6.7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMegaBytesPerSecond(8.1), 1087.1635968, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1087.1635968, GibibitsPerSecond.ToMegaBytesPerSecond(8.1));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBytesPerSecond(71.3), 9.5697240064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.5697240064, GibibitsPerSecond.ToGigaBytesPerSecond(71.3));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBytesPerSecond(50.8), 6.8182605824, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8182605824, GibibitsPerSecond.ToGigaBytesPerSecond(50.8));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGigaBytesPerSecond(55.55), 7.4557947904, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.4557947904, GibibitsPerSecond.ToGigaBytesPerSecond(55.55));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBytesPerSecond(9876.0), 1.325534281728, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.325534281728, GibibitsPerSecond.ToTeraBytesPerSecond(9876.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBytesPerSecond(17000.0), 2.281701376, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.281701376, GibibitsPerSecond.ToTeraBytesPerSecond(17000.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTeraBytesPerSecond(67000.0), 8.992587776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.992587776, GibibitsPerSecond.ToTeraBytesPerSecond(67000.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBytesPerSecond(5.08e+7), 6.8182605824, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8182605824, GibibitsPerSecond.ToPetaBytesPerSecond(5.08e+7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBytesPerSecond(1.5e+7), 2.01326592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.01326592, GibibitsPerSecond.ToPetaBytesPerSecond(1.5e+7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPetaBytesPerSecond(6.4e+7), 8.589934592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.589934592, GibibitsPerSecond.ToPetaBytesPerSecond(6.4e+7));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToKibibitsPerSecond(0.11), 115343.36, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115343.36, GibibitsPerSecond.ToKibibitsPerSecond(0.11));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKibibitsPerSecond(0.09876), 103557.36576, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 103557.36576, GibibitsPerSecond.ToKibibitsPerSecond(0.09876));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKibibitsPerSecond(0.909), 953155.584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 953155.584, GibibitsPerSecond.ToKibibitsPerSecond(0.909));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToMebibitsPerSecond(64.0), 65536.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 65536.0, GibibitsPerSecond.ToMebibitsPerSecond(64.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMebibitsPerSecond(7.89), 8079.36, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8079.36, GibibitsPerSecond.ToMebibitsPerSecond(7.89));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMebibitsPerSecond(90.9), 93081.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 93081.6, GibibitsPerSecond.ToMebibitsPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToTebibitsPerSecond(5080.0), 4.9609375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.9609375, GibibitsPerSecond.ToTebibitsPerSecond(5080.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTebibitsPerSecond(7130.0), 6.962890625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.962890625, GibibitsPerSecond.ToTebibitsPerSecond(7130.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTebibitsPerSecond(1200.0), 1.171875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.171875, GibibitsPerSecond.ToTebibitsPerSecond(1200.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToPebibitsPerSecond(1.999e+6), 1.906394958496, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.906394958496, GibibitsPerSecond.ToPebibitsPerSecond(1.999e+6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPebibitsPerSecond(3.33e+6), 3.175735473633, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.175735473633, GibibitsPerSecond.ToPebibitsPerSecond(3.33e+6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPebibitsPerSecond(3.3e+6), 3.147125244141, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.147125244141, GibibitsPerSecond.ToPebibitsPerSecond(3.3e+6));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToKibibytesPerSecond(6.7), 878182.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 878182.4, GibibitsPerSecond.ToKibibytesPerSecond(6.7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKibibytesPerSecond(3.33), 436469.76, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 436469.76, GibibitsPerSecond.ToKibibytesPerSecond(3.33));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToKibibytesPerSecond(0.789), 103415.808, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 103415.808, GibibitsPerSecond.ToKibibytesPerSecond(0.789));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToMebibytesPerSecond(5.08), 650.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 650.24, GibibitsPerSecond.ToMebibytesPerSecond(5.08));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMebibytesPerSecond(0.7), 89.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 89.6, GibibitsPerSecond.ToMebibytesPerSecond(0.7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToMebibytesPerSecond(812.5), 104000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104000.0, GibibitsPerSecond.ToMebibytesPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToGibibytesPerSecond(36.6), 4.575, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.575, GibibitsPerSecond.ToGibibytesPerSecond(36.6));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGibibytesPerSecond(42.195), 5.274375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.274375, GibibitsPerSecond.ToGibibytesPerSecond(42.195));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToGibibytesPerSecond(25.0), 3.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.125, GibibitsPerSecond.ToGibibytesPerSecond(25.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToTebibytesPerSecond(71300.0), 8.70361328125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.70361328125, GibibitsPerSecond.ToTebibytesPerSecond(71300.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTebibytesPerSecond(25000.0), 3.0517578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.0517578125, GibibitsPerSecond.ToTebibytesPerSecond(25000.0));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToTebibytesPerSecond(67000.0), 8.1787109375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.1787109375, GibibitsPerSecond.ToTebibytesPerSecond(67000.0));
+    }
+}
+
+func TestConvertKnownGibibitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibitsPerSecond.ToPebibytesPerSecond(7.0e+7), 8.344650268555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.344650268555, GibibitsPerSecond.ToPebibytesPerSecond(7.0e+7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPebibytesPerSecond(8.125e+7), 9.685754776001, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.685754776001, GibibitsPerSecond.ToPebibytesPerSecond(8.125e+7));
+    }
+    if !cmp.Equal(GibibitsPerSecond.ToPebibytesPerSecond(2.5e+7), 2.98023223877, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.98023223877, GibibitsPerSecond.ToPebibytesPerSecond(2.5e+7));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToBitsPerSecond(0.0000789), 677745.8393088, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 677745.8393088, GibibytesPerSecond.ToBitsPerSecond(0.0000789));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToBitsPerSecond(0.000067), 575525.617664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 575525.617664, GibibytesPerSecond.ToBitsPerSecond(0.000067));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToBitsPerSecond(0.0000508), 436368.6772736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 436368.6772736, GibibytesPerSecond.ToBitsPerSecond(0.0000508));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBitsPerSecond(0.064), 549755.813888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 549755.813888, GibibytesPerSecond.ToKiloBitsPerSecond(0.064));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBitsPerSecond(0.025), 214748.3648, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 214748.3648, GibibytesPerSecond.ToKiloBitsPerSecond(0.025));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBitsPerSecond(0.05555), 477170.8665856, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 477170.8665856, GibibytesPerSecond.ToKiloBitsPerSecond(0.05555));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBitsPerSecond(71.3), 612462.3364096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 612462.3364096, GibibytesPerSecond.ToMegaBitsPerSecond(71.3));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBitsPerSecond(25.0), 214748.3648, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 214748.3648, GibibytesPerSecond.ToMegaBitsPerSecond(25.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBitsPerSecond(36.6), 314391.6060672, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 314391.6060672, GibibytesPerSecond.ToMegaBitsPerSecond(36.6));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBitsPerSecond(17.0), 146.028888064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 146.028888064, GibibytesPerSecond.ToGigaBitsPerSecond(17.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBitsPerSecond(7.89), 67.77458393088, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 67.77458393088, GibibytesPerSecond.ToGigaBitsPerSecond(7.89));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBitsPerSecond(64.0), 549.755813888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 549.755813888, GibibytesPerSecond.ToGigaBitsPerSecond(64.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBitsPerSecond(700.0), 6.0129542144, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.0129542144, GibibytesPerSecond.ToTeraBitsPerSecond(700.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBitsPerSecond(450.0), 3.8654705664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.8654705664, GibibytesPerSecond.ToTeraBitsPerSecond(450.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBitsPerSecond(120.0), 1.03079215104, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.03079215104, GibibytesPerSecond.ToTeraBitsPerSecond(120.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBitsPerSecond(1.1e+6), 9.4489280512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.4489280512, GibibytesPerSecond.ToPetaBitsPerSecond(1.1e+6));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBitsPerSecond(555500.0), 4.771708665856, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.771708665856, GibibytesPerSecond.ToPetaBitsPerSecond(555500.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBitsPerSecond(812500.0), 6.979321856, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.979321856, GibibytesPerSecond.ToPetaBitsPerSecond(812500.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBytesPerSecond(0.1234), 132499.7410816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 132499.7410816, GibibytesPerSecond.ToKiloBytesPerSecond(0.1234));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBytesPerSecond(0.12), 128849.01888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 128849.01888, GibibytesPerSecond.ToKiloBytesPerSecond(0.12));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKiloBytesPerSecond(0.508), 545460.846592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 545460.846592, GibibytesPerSecond.ToKiloBytesPerSecond(0.508));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBytesPerSecond(71.3), 76557.7920512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 76557.7920512, GibibytesPerSecond.ToMegaBytesPerSecond(71.3));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBytesPerSecond(1.1), 1181.1160064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1181.1160064, GibibytesPerSecond.ToMegaBytesPerSecond(1.1));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMegaBytesPerSecond(17.0), 18253.611008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 18253.611008, GibibytesPerSecond.ToMegaBytesPerSecond(17.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBytesPerSecond(812.5), 872.415232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 872.415232, GibibytesPerSecond.ToGigaBytesPerSecond(812.5));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBytesPerSecond(4.5), 4.831838208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.831838208, GibibytesPerSecond.ToGigaBytesPerSecond(4.5));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGigaBytesPerSecond(36.6), 39.2989507584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 39.2989507584, GibibytesPerSecond.ToGigaBytesPerSecond(36.6));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBytesPerSecond(4500.0), 4.831838208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.831838208, GibibytesPerSecond.ToTeraBytesPerSecond(4500.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBytesPerSecond(7130.0), 7.65577920512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.65577920512, GibibytesPerSecond.ToTeraBytesPerSecond(7130.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTeraBytesPerSecond(6700.0), 7.1940702208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.1940702208, GibibytesPerSecond.ToTeraBytesPerSecond(6700.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBytesPerSecond(4219500.0), 4.530653626368, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.530653626368, GibibytesPerSecond.ToPetaBytesPerSecond(4219500.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBytesPerSecond(6.7e+6), 7.1940702208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.1940702208, GibibytesPerSecond.ToPetaBytesPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPetaBytesPerSecond(1.7e+6), 1.8253611008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.8253611008, GibibytesPerSecond.ToPetaBytesPerSecond(1.7e+6));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToKibibitsPerSecond(0.0366), 307023.0528, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 307023.0528, GibibytesPerSecond.ToKibibitsPerSecond(0.0366));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKibibitsPerSecond(0.033), 276824.064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 276824.064, GibibytesPerSecond.ToKibibitsPerSecond(0.033));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKibibitsPerSecond(0.015), 125829.12, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 125829.12, GibibytesPerSecond.ToKibibitsPerSecond(0.015));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToMebibitsPerSecond(19.99), 163758.08, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 163758.08, GibibytesPerSecond.ToMebibitsPerSecond(19.99));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMebibitsPerSecond(12.34), 101089.28, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101089.28, GibibytesPerSecond.ToMebibitsPerSecond(12.34));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMebibitsPerSecond(1.1), 9011.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9011.2, GibibytesPerSecond.ToMebibitsPerSecond(1.1));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToGibibitsPerSecond(333.0), 2664.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2664.0, GibibytesPerSecond.ToGibibitsPerSecond(333.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGibibitsPerSecond(1.1), 8.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.8, GibibytesPerSecond.ToGibibitsPerSecond(1.1));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToGibibitsPerSecond(42.195), 337.56, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 337.56, GibibytesPerSecond.ToGibibitsPerSecond(42.195));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToTebibitsPerSecond(508.0), 3.96875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.96875, GibibytesPerSecond.ToTebibitsPerSecond(508.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTebibitsPerSecond(700.0), 5.46875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.46875, GibibytesPerSecond.ToTebibitsPerSecond(700.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTebibitsPerSecond(640.0), 5.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.0, GibibytesPerSecond.ToTebibitsPerSecond(640.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToPebibitsPerSecond(170000.0), 1.296997070313, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.296997070313, GibibytesPerSecond.ToPebibitsPerSecond(170000.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPebibitsPerSecond(150000.0), 1.144409179688, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.144409179688, GibibytesPerSecond.ToPebibitsPerSecond(150000.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPebibitsPerSecond(421950.0), 3.219223022461, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.219223022461, GibibytesPerSecond.ToPebibitsPerSecond(421950.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToKibibytesPerSecond(0.17), 178257.92, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 178257.92, GibibytesPerSecond.ToKibibytesPerSecond(0.17));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKibibytesPerSecond(0.333), 349175.808, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 349175.808, GibibytesPerSecond.ToKibibytesPerSecond(0.333));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToKibibytesPerSecond(0.09876), 103557.36576, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 103557.36576, GibibytesPerSecond.ToKibibytesPerSecond(0.09876));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToMebibytesPerSecond(812.5), 832000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 832000.0, GibibytesPerSecond.ToMebibytesPerSecond(812.5));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMebibytesPerSecond(123.4), 126361.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 126361.6, GibibytesPerSecond.ToMebibytesPerSecond(123.4));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToMebibytesPerSecond(5.08), 5201.92, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5201.92, GibibytesPerSecond.ToMebibytesPerSecond(5.08));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToTebibytesPerSecond(5555.0), 5.4248046875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.4248046875, GibibytesPerSecond.ToTebibytesPerSecond(5555.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTebibytesPerSecond(8125.0), 7.9345703125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.9345703125, GibibytesPerSecond.ToTebibytesPerSecond(8125.0));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToTebibytesPerSecond(1234.0), 1.205078125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.205078125, GibibytesPerSecond.ToTebibytesPerSecond(1234.0));
+    }
+}
+
+func TestConvertKnownGibibytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GibibytesPerSecond.ToPebibytesPerSecond(4.5e+6), 4.291534423828, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.291534423828, GibibytesPerSecond.ToPebibytesPerSecond(4.5e+6));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPebibytesPerSecond(7.89e+6), 7.524490356445, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.524490356445, GibibytesPerSecond.ToPebibytesPerSecond(7.89e+6));
+    }
+    if !cmp.Equal(GibibytesPerSecond.ToPebibytesPerSecond(1.234e+6), 1.176834106445, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.176834106445, GibibytesPerSecond.ToPebibytesPerSecond(1.234e+6));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToBitsPerSecond(0.0009), 900000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900000.0, GigaBitsPerSecond.ToBitsPerSecond(0.0009));
     }
@@ -151,7 +751,7 @@ func TestConvertKnownGigaBitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToKiloBitsPerSecond(0.01), 10000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10000.0, GigaBitsPerSecond.ToKiloBitsPerSecond(0.01));
     }
@@ -163,7 +763,7 @@ func TestConvertKnownGigaBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToMegaBitsPerSecond(6.1), 6100.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6100.0, GigaBitsPerSecond.ToMegaBitsPerSecond(6.1));
     }
@@ -175,7 +775,7 @@ func TestConvertKnownGigaBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToTeraBitsPerSecond(1200.0), 1.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.2, GigaBitsPerSecond.ToTeraBitsPerSecond(1200.0));
     }
@@ -187,7 +787,19 @@ func TestConvertKnownGigaBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBitsPerSecond(4.5e+6), 4.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.5, GigaBitsPerSecond.ToPetaBitsPerSecond(4.5e+6));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBitsPerSecond(6.7e+6), 6.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7, GigaBitsPerSecond.ToPetaBitsPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBitsPerSecond(4219500.0), 4.2195, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.2195, GigaBitsPerSecond.ToPetaBitsPerSecond(4219500.0));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToKiloBytesPerSecond(1.2), 150000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 150000.0, GigaBitsPerSecond.ToKiloBytesPerSecond(1.2));
     }
@@ -199,7 +811,7 @@ func TestConvertKnownGigaBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToMegaBytesPerSecond(0.9), 112.5, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 112.5, GigaBitsPerSecond.ToMegaBytesPerSecond(0.9));
     }
@@ -211,7 +823,7 @@ func TestConvertKnownGigaBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToGigaBytesPerSecond(99.0), 12.375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.375, GigaBitsPerSecond.ToGigaBytesPerSecond(99.0));
     }
@@ -223,7 +835,7 @@ func TestConvertKnownGigaBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToTeraBytesPerSecond(9000.0), 1.125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.125, GigaBitsPerSecond.ToTeraBytesPerSecond(9000.0));
     }
@@ -235,7 +847,19 @@ func TestConvertKnownGigaBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBytesPerSecond(6.4e+7), 8.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.0, GigaBitsPerSecond.ToPetaBytesPerSecond(6.4e+7));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBytesPerSecond(1.2e+7), 1.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.5, GigaBitsPerSecond.ToPetaBytesPerSecond(1.2e+7));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPetaBytesPerSecond(8.125e+6), 1.015625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.015625, GigaBitsPerSecond.ToPetaBytesPerSecond(8.125e+6));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToKibibitsPerSecond(0.8), 781250.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 781250.0, GigaBitsPerSecond.ToKibibitsPerSecond(0.8));
     }
@@ -247,7 +871,7 @@ func TestConvertKnownGigaBitsPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBitsPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBitsPerSecond.ToMebibitsPerSecond(0.002), 1.9073486, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.9073486, GigaBitsPerSecond.ToMebibitsPerSecond(0.002));
     }
@@ -259,19 +883,115 @@ func TestConvertKnownGigaBitsPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibitsPerSecond(2.5), 2.328306436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.328306436539, GigaBitsPerSecond.ToGibibitsPerSecond(2.5));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibitsPerSecond(6.7), 6.239861249924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.239861249924, GigaBitsPerSecond.ToGibibitsPerSecond(6.7));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibitsPerSecond(12.0), 11.17587089539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.17587089539, GigaBitsPerSecond.ToGibibitsPerSecond(12.0));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibitsPerSecond(1500.0), 1.364242052659, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.364242052659, GigaBitsPerSecond.ToTebibitsPerSecond(1500.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibitsPerSecond(9876.0), 8.982169674709, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.982169674709, GigaBitsPerSecond.ToTebibitsPerSecond(9876.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibitsPerSecond(5555.0), 5.052243068349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.052243068349, GigaBitsPerSecond.ToTebibitsPerSecond(5555.0));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibitsPerSecond(2.5e+6), 2.22044604925, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.22044604925, GigaBitsPerSecond.ToPebibitsPerSecond(2.5e+6));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibitsPerSecond(4.5e+6), 3.996802888651, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.996802888651, GigaBitsPerSecond.ToPebibitsPerSecond(4.5e+6));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibitsPerSecond(9.09e+6), 8.073541835074, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.073541835074, GigaBitsPerSecond.ToPebibitsPerSecond(9.09e+6));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToKibibytesPerSecond(2.5), 305175.78125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 305175.78125, GigaBitsPerSecond.ToKibibytesPerSecond(2.5));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToKibibytesPerSecond(1.5), 183105.46875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 183105.46875, GigaBitsPerSecond.ToKibibytesPerSecond(1.5));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToKibibytesPerSecond(5.08), 620117.1875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 620117.1875, GigaBitsPerSecond.ToKibibytesPerSecond(5.08));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToMebibytesPerSecond(90.9), 10836.12442017, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10836.12442017, GigaBitsPerSecond.ToMebibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToMebibytesPerSecond(25.0), 2980.23223877, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2980.23223877, GigaBitsPerSecond.ToMebibytesPerSecond(25.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToMebibytesPerSecond(12.0), 1430.511474609, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1430.511474609, GigaBitsPerSecond.ToMebibytesPerSecond(12.0));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibytesPerSecond(64.0), 7.450580596924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.450580596924, GigaBitsPerSecond.ToGibibytesPerSecond(64.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibytesPerSecond(33.0), 3.841705620289, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.841705620289, GigaBitsPerSecond.ToGibibytesPerSecond(33.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToGibibytesPerSecond(78.9), 9.185168892145, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.185168892145, GigaBitsPerSecond.ToGibibytesPerSecond(78.9));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibytesPerSecond(17000.0), 1.932676241267, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.932676241267, GigaBitsPerSecond.ToTebibytesPerSecond(17000.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibytesPerSecond(15000.0), 1.705302565824, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.705302565824, GigaBitsPerSecond.ToTebibytesPerSecond(15000.0));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToTebibytesPerSecond(9876.0), 1.122771209339, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.122771209339, GigaBitsPerSecond.ToTebibytesPerSecond(9876.0));
+    }
+}
+
+func TestConvertKnownGigaBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibytesPerSecond(7.13e+7), 7.915890165577, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.915890165577, GigaBitsPerSecond.ToPebibytesPerSecond(7.13e+7));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibytesPerSecond(7.89e+7), 8.759659664292, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.759659664292, GigaBitsPerSecond.ToPebibytesPerSecond(7.89e+7));
+    }
+    if !cmp.Equal(GigaBitsPerSecond.ToPebibytesPerSecond(6.4e+7), 7.105427357601, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.105427357601, GigaBitsPerSecond.ToPebibytesPerSecond(6.4e+7));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToBitsPerSecond(0.004), 32000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 32000000.0, GigaBytesPerSecond.ToBitsPerSecond(0.004));
     }
     if !cmp.Equal(GigaBytesPerSecond.ToBitsPerSecond(0.012), 96000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 96000000.0, GigaBytesPerSecond.ToBitsPerSecond(0.012));
     }
-    if !cmp.Equal(GigaBytesPerSecond.ToBitsPerSecond(3e-9), 24.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 24.0, GigaBytesPerSecond.ToBitsPerSecond(3e-9));
+    if !cmp.Equal(GigaBytesPerSecond.ToBitsPerSecond(3.0e-9), 24.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24.0, GigaBytesPerSecond.ToBitsPerSecond(3.0e-9));
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToKiloBitsPerSecond(0.009), 72000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 72000.0, GigaBytesPerSecond.ToKiloBitsPerSecond(0.009));
     }
@@ -283,7 +1003,7 @@ func TestConvertKnownGigaBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToMegaBitsPerSecond(0.0078), 62.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 62.4, GigaBytesPerSecond.ToMegaBitsPerSecond(0.0078));
     }
@@ -295,7 +1015,7 @@ func TestConvertKnownGigaBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToGigaBitsPerSecond(5.0), 40.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 40.0, GigaBytesPerSecond.ToGigaBitsPerSecond(5.0));
     }
@@ -307,7 +1027,7 @@ func TestConvertKnownGigaBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToTeraBitsPerSecond(70.0), 0.56, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.56, GigaBytesPerSecond.ToTeraBitsPerSecond(70.0));
     }
@@ -319,7 +1039,19 @@ func TestConvertKnownGigaBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBitsPerSecond(700000.0), 5.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.6, GigaBytesPerSecond.ToPetaBitsPerSecond(700000.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBitsPerSecond(330000.0), 2.64, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.64, GigaBytesPerSecond.ToPetaBitsPerSecond(330000.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBitsPerSecond(199900.0), 1.5992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.5992, GigaBytesPerSecond.ToPetaBitsPerSecond(199900.0));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToKiloBytesPerSecond(0.2), 200000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 200000.0, GigaBytesPerSecond.ToKiloBytesPerSecond(0.2));
     }
@@ -331,7 +1063,7 @@ func TestConvertKnownGigaBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToMegaBytesPerSecond(0.9), 900.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900.0, GigaBytesPerSecond.ToMegaBytesPerSecond(0.9));
     }
@@ -343,7 +1075,7 @@ func TestConvertKnownGigaBytesPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToTeraBytesPerSecond(35.6), 0.0356, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0356, GigaBytesPerSecond.ToTeraBytesPerSecond(35.6));
     }
@@ -355,7 +1087,19 @@ func TestConvertKnownGigaBytesPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBytesPerSecond(9.09e+6), 9.09, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.09, GigaBytesPerSecond.ToPetaBytesPerSecond(9.09e+6));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBytesPerSecond(3.33e+6), 3.33, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.33, GigaBytesPerSecond.ToPetaBytesPerSecond(3.33e+6));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPetaBytesPerSecond(1.999e+6), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, GigaBytesPerSecond.ToPetaBytesPerSecond(1.999e+6));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToKibibitsPerSecond(0.05), 390625.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 390625.0, GigaBytesPerSecond.ToKibibitsPerSecond(0.05));
     }
@@ -367,19 +1111,115 @@ func TestConvertKnownGigaBytesPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownGigaBytesPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(GigaBytesPerSecond.ToMebibitsPerSecond(0.009), 68.66451, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 68.66451, GigaBytesPerSecond.ToMebibitsPerSecond(0.009));
     }
-    if !cmp.Equal(GigaBytesPerSecond.ToMebibitsPerSecond(1.2), 9155.268, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 9155.268, GigaBytesPerSecond.ToMebibitsPerSecond(1.2));
+    if !cmp.Equal(GigaBytesPerSecond.ToMebibitsPerSecond(17.0), 129699.7070313, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 129699.7070313, GigaBytesPerSecond.ToMebibitsPerSecond(17.0));
     }
-    if !cmp.Equal(GigaBytesPerSecond.ToMebibitsPerSecond(19.2), 146484.288, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 146484.288, GigaBytesPerSecond.ToMebibitsPerSecond(19.2));
+    if !cmp.Equal(GigaBytesPerSecond.ToMebibitsPerSecond(15.0), 114440.9179688, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 114440.9179688, GigaBytesPerSecond.ToMebibitsPerSecond(15.0));
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownGigaBytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibitsPerSecond(64.0), 476.8371582031, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 476.8371582031, GigaBytesPerSecond.ToGibibitsPerSecond(64.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibitsPerSecond(25.0), 186.2645149231, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 186.2645149231, GigaBytesPerSecond.ToGibibitsPerSecond(25.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibitsPerSecond(123.4), 919.4016456604, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 919.4016456604, GigaBytesPerSecond.ToGibibitsPerSecond(123.4));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibitsPerSecond(670.0), 4.874891601503, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.874891601503, GigaBytesPerSecond.ToTebibitsPerSecond(670.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibitsPerSecond(640.0), 4.656612873077, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.656612873077, GigaBytesPerSecond.ToTebibitsPerSecond(640.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibitsPerSecond(1234.0), 8.978531695902, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.978531695902, GigaBytesPerSecond.ToTebibitsPerSecond(1234.0));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibitsPerSecond(508000.0), 3.609557097661, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.609557097661, GigaBytesPerSecond.ToPebibitsPerSecond(508000.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibitsPerSecond(250000.0), 1.7763568394, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.7763568394, GigaBytesPerSecond.ToPebibitsPerSecond(250000.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibitsPerSecond(1.1e+6), 7.815970093361, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.815970093361, GigaBytesPerSecond.ToPebibitsPerSecond(1.1e+6));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToKibibytesPerSecond(0.67), 654296.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 654296.875, GigaBytesPerSecond.ToKibibytesPerSecond(0.67));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToKibibytesPerSecond(0.9876), 964453.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 964453.125, GigaBytesPerSecond.ToKibibytesPerSecond(0.9876));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToKibibytesPerSecond(0.25), 244140.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 244140.625, GigaBytesPerSecond.ToKibibytesPerSecond(0.25));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToMebibytesPerSecond(71.3), 67996.97875977, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 67996.97875977, GigaBytesPerSecond.ToMebibytesPerSecond(71.3));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToMebibytesPerSecond(150.0), 143051.1474609, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 143051.1474609, GigaBytesPerSecond.ToMebibytesPerSecond(150.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToMebibytesPerSecond(4.5), 4291.534423828, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4291.534423828, GigaBytesPerSecond.ToMebibytesPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibytesPerSecond(150.0), 139.6983861923, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 139.6983861923, GigaBytesPerSecond.ToGibibytesPerSecond(150.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibytesPerSecond(2.5), 2.328306436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.328306436539, GigaBytesPerSecond.ToGibibytesPerSecond(2.5));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToGibibytesPerSecond(4.5), 4.19095158577, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.19095158577, GigaBytesPerSecond.ToGibibytesPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibytesPerSecond(4219.5), 3.837612894131, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.837612894131, GigaBytesPerSecond.ToTebibytesPerSecond(4219.5));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibytesPerSecond(2500.0), 2.273736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.273736754432, GigaBytesPerSecond.ToTebibytesPerSecond(2500.0));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToTebibytesPerSecond(1500.0), 1.364242052659, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.364242052659, GigaBytesPerSecond.ToTebibytesPerSecond(1500.0));
+    }
+}
+
+func TestConvertKnownGigaBytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibytesPerSecond(3.33e+6), 2.957634137601, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.957634137601, GigaBytesPerSecond.ToPebibytesPerSecond(3.33e+6));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibytesPerSecond(1.234e+6), 1.09601216991, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.09601216991, GigaBytesPerSecond.ToPebibytesPerSecond(1.234e+6));
+    }
+    if !cmp.Equal(GigaBytesPerSecond.ToPebibytesPerSecond(1.7e+6), 1.50990331349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.50990331349, GigaBytesPerSecond.ToPebibytesPerSecond(1.7e+6));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToBitsPerSecond(2.0), 2048.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2048.0, KibibitsPerSecond.ToBitsPerSecond(2.0));
     }
@@ -391,7 +1231,7 @@ func TestConvertKnownKibibitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToKiloBitsPerSecond(6.2), 6.3488, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.3488, KibibitsPerSecond.ToKiloBitsPerSecond(6.2));
     }
@@ -403,7 +1243,7 @@ func TestConvertKnownKibibitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToMegaBitsPerSecond(87.0), 0.089088, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.089088, KibibitsPerSecond.ToMegaBitsPerSecond(87.0));
     }
@@ -415,7 +1255,7 @@ func TestConvertKnownKibibitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToGigaBitsPerSecond(123456.0), 0.126418944, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.126418944, KibibitsPerSecond.ToGigaBitsPerSecond(123456.0));
     }
@@ -427,7 +1267,7 @@ func TestConvertKnownKibibitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToTeraBitsPerSecond(800000000.0), 0.8192, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.8192, KibibitsPerSecond.ToTeraBitsPerSecond(800000000.0));
     }
@@ -439,7 +1279,19 @@ func TestConvertKnownKibibitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBitsPerSecond(3.33e+12), 3.40992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.40992, KibibitsPerSecond.ToPetaBitsPerSecond(3.33e+12));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBitsPerSecond(1.5e+12), 1.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.536, KibibitsPerSecond.ToPetaBitsPerSecond(1.5e+12));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBitsPerSecond(4219500000000.0), 4.320768, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.320768, KibibitsPerSecond.ToPetaBitsPerSecond(4219500000000.0));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToKiloBytesPerSecond(919.0), 117.632, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 117.632, KibibitsPerSecond.ToKiloBytesPerSecond(919.0));
     }
@@ -451,7 +1303,7 @@ func TestConvertKnownKibibitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToMegaBytesPerSecond(1000.0), 0.128, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.128, KibibitsPerSecond.ToMegaBytesPerSecond(1000.0));
     }
@@ -463,31 +1315,43 @@ func TestConvertKnownKibibitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToGigaBytesPerSecond(12345678.0), 1.580347926, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.580347926, KibibitsPerSecond.ToGigaBytesPerSecond(12345678.0));
     }
-    if !cmp.Equal(KibibitsPerSecond.ToGigaBytesPerSecond(8e12), 1024000.00, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1024000.00, KibibitsPerSecond.ToGigaBytesPerSecond(8e12));
+    if !cmp.Equal(KibibitsPerSecond.ToGigaBytesPerSecond(8.0e12), 1024000.00, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1024000.00, KibibitsPerSecond.ToGigaBytesPerSecond(8.0e12));
     }
     if !cmp.Equal(KibibitsPerSecond.ToGigaBytesPerSecond(1.2e5), 0.01536, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.01536, KibibitsPerSecond.ToGigaBytesPerSecond(1.2e5));
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToTeraBytesPerSecond(120000000.0), 0.01536, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.01536, KibibitsPerSecond.ToTeraBytesPerSecond(120000000.0));
     }
-    if !cmp.Equal(KibibitsPerSecond.ToTeraBytesPerSecond(88e12), 11264.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 11264.0, KibibitsPerSecond.ToTeraBytesPerSecond(88e12));
+    if !cmp.Equal(KibibitsPerSecond.ToTeraBytesPerSecond(88.0e12), 11264.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11264.0, KibibitsPerSecond.ToTeraBytesPerSecond(88.0e12));
     }
     if !cmp.Equal(KibibitsPerSecond.ToTeraBytesPerSecond(9000000.0), 0.001152, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.001152, KibibitsPerSecond.ToTeraBytesPerSecond(9000000.0));
     }
 }
 
-func TestConvertKnownKibibitsPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBytesPerSecond(7.0e+13), 8.96, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.96, KibibitsPerSecond.ToPetaBytesPerSecond(7.0e+13));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBytesPerSecond(1.234e+13), 1.57952, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.57952, KibibitsPerSecond.ToPetaBytesPerSecond(1.234e+13));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPetaBytesPerSecond(3.33e+13), 4.2624, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.2624, KibibitsPerSecond.ToPetaBytesPerSecond(3.33e+13));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(KibibitsPerSecond.ToMebibitsPerSecond(600.0), 0.5859375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.5859375, KibibitsPerSecond.ToMebibitsPerSecond(600.0));
     }
@@ -499,7 +1363,343 @@ func TestConvertKnownKibibitsPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownKibibitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToGibibitsPerSecond(7.13e+6), 6.799697875977, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.799697875977, KibibitsPerSecond.ToGibibitsPerSecond(7.13e+6));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToGibibitsPerSecond(1.999e+6), 1.906394958496, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.906394958496, KibibitsPerSecond.ToGibibitsPerSecond(1.999e+6));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToGibibitsPerSecond(7.89e+6), 7.524490356445, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.524490356445, KibibitsPerSecond.ToGibibitsPerSecond(7.89e+6));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToTebibitsPerSecond(2.5e+9), 2.328306436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.328306436539, KibibitsPerSecond.ToTebibitsPerSecond(2.5e+9));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToTebibitsPerSecond(7.13e+9), 6.640329957008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.640329957008, KibibitsPerSecond.ToTebibitsPerSecond(7.13e+9));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToTebibitsPerSecond(5.08e+9), 4.731118679047, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.731118679047, KibibitsPerSecond.ToTebibitsPerSecond(5.08e+9));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToPebibitsPerSecond(1.2e+12), 1.091393642128, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.091393642128, KibibitsPerSecond.ToPebibitsPerSecond(1.2e+12));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPebibitsPerSecond(3.3e+12), 3.001332515851, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.001332515851, KibibitsPerSecond.ToPebibitsPerSecond(3.3e+12));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPebibitsPerSecond(3.66e+12), 3.328750608489, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.328750608489, KibibitsPerSecond.ToPebibitsPerSecond(3.66e+12));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToKibibytesPerSecond(17.0), 2.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.125, KibibitsPerSecond.ToKibibytesPerSecond(17.0));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToKibibytesPerSecond(98.76), 12.345, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12.345, KibibitsPerSecond.ToKibibytesPerSecond(98.76));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToKibibytesPerSecond(55.55), 6.94375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.94375, KibibitsPerSecond.ToKibibytesPerSecond(55.55));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToMebibytesPerSecond(50800.0), 6.201171875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.201171875, KibibitsPerSecond.ToMebibytesPerSecond(50800.0));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToMebibytesPerSecond(25000.0), 3.0517578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.0517578125, KibibitsPerSecond.ToMebibytesPerSecond(25000.0));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToMebibytesPerSecond(12000.0), 1.46484375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.46484375, KibibitsPerSecond.ToMebibytesPerSecond(12000.0));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToGibibytesPerSecond(7.13e+7), 8.499622344971, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.499622344971, KibibitsPerSecond.ToGibibytesPerSecond(7.13e+7));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToGibibytesPerSecond(2.5e+7), 2.98023223877, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.98023223877, KibibitsPerSecond.ToGibibytesPerSecond(2.5e+7));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToGibibytesPerSecond(8.1e+7), 9.655952453613, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.655952453613, KibibitsPerSecond.ToGibibytesPerSecond(8.1e+7));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToTebibytesPerSecond(1.999e+10), 2.32714228332, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.32714228332, KibibitsPerSecond.ToTebibytesPerSecond(1.999e+10));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToTebibytesPerSecond(7.89e+10), 9.185168892145, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.185168892145, KibibitsPerSecond.ToTebibytesPerSecond(7.89e+10));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToTebibytesPerSecond(42195000000.0), 4.912144504488, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.912144504488, KibibitsPerSecond.ToTebibytesPerSecond(42195000000.0));
+    }
+}
+
+func TestConvertKnownKibibitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibitsPerSecond.ToPebibytesPerSecond(7.0e+13), 7.958078640513, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.958078640513, KibibitsPerSecond.ToPebibytesPerSecond(7.0e+13));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPebibytesPerSecond(6.4e+13), 7.275957614183, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.275957614183, KibibitsPerSecond.ToPebibytesPerSecond(6.4e+13));
+    }
+    if !cmp.Equal(KibibitsPerSecond.ToPebibytesPerSecond(9.876e+12), 1.122771209339, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.122771209339, KibibitsPerSecond.ToPebibytesPerSecond(9.876e+12));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToBitsPerSecond(7.89), 64634.88, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 64634.88, KibibytesPerSecond.ToBitsPerSecond(7.89));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToBitsPerSecond(64.0), 524288.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 524288.0, KibibytesPerSecond.ToBitsPerSecond(64.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToBitsPerSecond(12.0), 98304.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98304.0, KibibytesPerSecond.ToBitsPerSecond(12.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBitsPerSecond(812.5), 6656.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6656.0, KibibytesPerSecond.ToKiloBitsPerSecond(812.5));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBitsPerSecond(150.0), 1228.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1228.8, KibibytesPerSecond.ToKiloBitsPerSecond(150.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBitsPerSecond(90.9), 744.6528, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 744.6528, KibibytesPerSecond.ToKiloBitsPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBitsPerSecond(555.5), 4.550656, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.550656, KibibytesPerSecond.ToMegaBitsPerSecond(555.5));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBitsPerSecond(150.0), 1.2288, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2288, KibibytesPerSecond.ToMegaBitsPerSecond(150.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBitsPerSecond(987.6), 8.0904192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.0904192, KibibytesPerSecond.ToMegaBitsPerSecond(987.6));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBitsPerSecond(199900.0), 1.6375808, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.6375808, KibibytesPerSecond.ToGigaBitsPerSecond(199900.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBitsPerSecond(333000.0), 2.727936, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.727936, KibibytesPerSecond.ToGigaBitsPerSecond(333000.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBitsPerSecond(640000.0), 5.24288, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.24288, KibibytesPerSecond.ToGigaBitsPerSecond(640000.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBitsPerSecond(1.234e+8), 1.0108928, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.0108928, KibibytesPerSecond.ToTeraBitsPerSecond(1.234e+8));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBitsPerSecond(3.66e+8), 2.998272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.998272, KibibytesPerSecond.ToTeraBitsPerSecond(3.66e+8));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBitsPerSecond(6.7e+8), 5.48864, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.48864, KibibytesPerSecond.ToTeraBitsPerSecond(6.7e+8));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBitsPerSecond(3.3e+11), 2.70336, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.70336, KibibytesPerSecond.ToPetaBitsPerSecond(3.3e+11));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBitsPerSecond(1.5e+11), 1.2288, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2288, KibibytesPerSecond.ToPetaBitsPerSecond(1.5e+11));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBitsPerSecond(421950000000.0), 3.4566144, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.4566144, KibibytesPerSecond.ToPetaBitsPerSecond(421950000000.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBytesPerSecond(123.4), 126.3616, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 126.3616, KibibytesPerSecond.ToKiloBytesPerSecond(123.4));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBytesPerSecond(98.76), 101.13024, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101.13024, KibibytesPerSecond.ToKiloBytesPerSecond(98.76));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKiloBytesPerSecond(55.55), 56.8832, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 56.8832, KibibytesPerSecond.ToKiloBytesPerSecond(55.55));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBytesPerSecond(2500.0), 2.56, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.56, KibibytesPerSecond.ToMegaBytesPerSecond(2500.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBytesPerSecond(8125.0), 8.32, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.32, KibibytesPerSecond.ToMegaBytesPerSecond(8125.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMegaBytesPerSecond(4219.5), 4.320768, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.320768, KibibytesPerSecond.ToMegaBytesPerSecond(4219.5));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBytesPerSecond(5.555e+6), 5.68832, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.68832, KibibytesPerSecond.ToGigaBytesPerSecond(5.555e+6));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBytesPerSecond(6.7e+6), 6.8608, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8608, KibibytesPerSecond.ToGigaBytesPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGigaBytesPerSecond(1.7e+6), 1.7408, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.7408, KibibytesPerSecond.ToGigaBytesPerSecond(1.7e+6));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBytesPerSecond(7.13e+9), 7.30112, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.30112, KibibytesPerSecond.ToTeraBytesPerSecond(7.13e+9));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBytesPerSecond(1.5e+9), 1.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.536, KibibytesPerSecond.ToTeraBytesPerSecond(1.5e+9));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTeraBytesPerSecond(9.876e+8), 1.0113024, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.0113024, KibibytesPerSecond.ToTeraBytesPerSecond(9.876e+8));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBytesPerSecond(7.0e+12), 7.168, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.168, KibibytesPerSecond.ToPetaBytesPerSecond(7.0e+12));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBytesPerSecond(1.5e+12), 1.536, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.536, KibibytesPerSecond.ToPetaBytesPerSecond(1.5e+12));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPetaBytesPerSecond(5.08e+12), 5.20192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.20192, KibibytesPerSecond.ToPetaBytesPerSecond(5.08e+12));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToKibibitsPerSecond(25.0), 200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200.0, KibibytesPerSecond.ToKibibitsPerSecond(25.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKibibitsPerSecond(150.0), 1200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1200.0, KibibytesPerSecond.ToKibibitsPerSecond(150.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToKibibitsPerSecond(90.9), 727.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 727.2, KibibytesPerSecond.ToKibibitsPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToMebibitsPerSecond(330.0), 2.578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.578125, KibibytesPerSecond.ToMebibitsPerSecond(330.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMebibitsPerSecond(450.0), 3.515625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.515625, KibibytesPerSecond.ToMebibitsPerSecond(450.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMebibitsPerSecond(713.0), 5.5703125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.5703125, KibibytesPerSecond.ToMebibitsPerSecond(713.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToGibibitsPerSecond(670000.0), 5.111694335938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.111694335938, KibibytesPerSecond.ToGibibitsPerSecond(670000.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGibibitsPerSecond(450000.0), 3.433227539063, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.433227539063, KibibytesPerSecond.ToGibibitsPerSecond(450000.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGibibitsPerSecond(366000.0), 2.792358398438, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.792358398438, KibibytesPerSecond.ToGibibitsPerSecond(366000.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToTebibitsPerSecond(7.13e+8), 5.312263965607, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.312263965607, KibibytesPerSecond.ToTebibitsPerSecond(7.13e+8));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTebibitsPerSecond(3.33e+8), 2.481043338776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.481043338776, KibibytesPerSecond.ToTebibitsPerSecond(3.33e+8));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTebibitsPerSecond(1.2e+9), 8.940696716309, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.940696716309, KibibytesPerSecond.ToTebibitsPerSecond(1.2e+9));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToPebibitsPerSecond(3.33e+11), 2.422893885523, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.422893885523, KibibytesPerSecond.ToPebibitsPerSecond(3.33e+11));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPebibitsPerSecond(3.3e+11), 2.401066012681, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.401066012681, KibibytesPerSecond.ToPebibitsPerSecond(3.3e+11));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPebibitsPerSecond(7.0e+11), 5.093170329928, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.093170329928, KibibytesPerSecond.ToPebibitsPerSecond(7.0e+11));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToMebibytesPerSecond(3660.0), 3.57421875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.57421875, KibibytesPerSecond.ToMebibytesPerSecond(3660.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMebibytesPerSecond(7890.0), 7.705078125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.705078125, KibibytesPerSecond.ToMebibytesPerSecond(7890.0));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToMebibytesPerSecond(6700.0), 6.54296875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.54296875, KibibytesPerSecond.ToMebibytesPerSecond(6700.0));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToGibibytesPerSecond(8.1e+6), 7.724761962891, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.724761962891, KibibytesPerSecond.ToGibibytesPerSecond(8.1e+6));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGibibytesPerSecond(6.7e+6), 6.389617919922, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.389617919922, KibibytesPerSecond.ToGibibytesPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToGibibytesPerSecond(3.33e+6), 3.175735473633, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.175735473633, KibibytesPerSecond.ToGibibytesPerSecond(3.33e+6));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToTebibytesPerSecond(3.66e+9), 3.408640623093, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.408640623093, KibibytesPerSecond.ToTebibytesPerSecond(3.66e+9));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTebibytesPerSecond(1.7e+9), 1.583248376846, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.583248376846, KibibytesPerSecond.ToTebibytesPerSecond(1.7e+9));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToTebibytesPerSecond(1.234e+9), 1.149252057076, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.149252057076, KibibytesPerSecond.ToTebibytesPerSecond(1.234e+9));
+    }
+}
+
+func TestConvertKnownKibibytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KibibytesPerSecond.ToPebibytesPerSecond(3.66e+12), 3.328750608489, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.328750608489, KibibytesPerSecond.ToPebibytesPerSecond(3.66e+12));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPebibytesPerSecond(6.4e+12), 5.820766091347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.820766091347, KibibytesPerSecond.ToPebibytesPerSecond(6.4e+12));
+    }
+    if !cmp.Equal(KibibytesPerSecond.ToPebibytesPerSecond(4.5e+12), 4.092726157978, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.092726157978, KibibytesPerSecond.ToPebibytesPerSecond(4.5e+12));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToBitsPerSecond(9.0), 9000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000.0, KiloBitsPerSecond.ToBitsPerSecond(9.0));
     }
@@ -511,7 +1711,7 @@ func TestConvertKnownKiloBitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToMegaBitsPerSecond(900.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, KiloBitsPerSecond.ToMegaBitsPerSecond(900.0));
     }
@@ -523,7 +1723,7 @@ func TestConvertKnownKiloBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToGigaBitsPerSecond(123456.0), 0.123456, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.123456, KiloBitsPerSecond.ToGigaBitsPerSecond(123456.0));
     }
@@ -535,7 +1735,7 @@ func TestConvertKnownKiloBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToTeraBitsPerSecond(191987578.0), 0.191987578, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.191987578, KiloBitsPerSecond.ToTeraBitsPerSecond(191987578.0));
     }
@@ -547,7 +1747,19 @@ func TestConvertKnownKiloBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBitsPerSecond(1.2e+12), 1.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2, KiloBitsPerSecond.ToPetaBitsPerSecond(1.2e+12));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBitsPerSecond(6.7e+12), 6.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7, KiloBitsPerSecond.ToPetaBitsPerSecond(6.7e+12));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBitsPerSecond(8.125e+12), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, KiloBitsPerSecond.ToPetaBitsPerSecond(8.125e+12));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToKiloBytesPerSecond(80.0), 10.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10.0, KiloBitsPerSecond.ToKiloBytesPerSecond(80.0));
     }
@@ -559,7 +1771,7 @@ func TestConvertKnownKiloBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToMegaBytesPerSecond(123456.0), 15.432, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15.432, KiloBitsPerSecond.ToMegaBytesPerSecond(123456.0));
     }
@@ -571,7 +1783,7 @@ func TestConvertKnownKiloBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToGigaBytesPerSecond(1828972.0), 0.2286215, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2286215, KiloBitsPerSecond.ToGigaBytesPerSecond(1828972.0));
     }
@@ -583,7 +1795,7 @@ func TestConvertKnownKiloBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToTeraBytesPerSecond(1234567891.0), 0.154320986375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.154320986375, KiloBitsPerSecond.ToTeraBytesPerSecond(1234567891.0));
     }
@@ -595,7 +1807,19 @@ func TestConvertKnownKiloBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBytesPerSecond(3.33e+13), 4.1625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.1625, KiloBitsPerSecond.ToPetaBytesPerSecond(3.33e+13));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBytesPerSecond(6.7e+13), 8.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.375, KiloBitsPerSecond.ToPetaBytesPerSecond(6.7e+13));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPetaBytesPerSecond(6.4e+13), 8.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.0, KiloBitsPerSecond.ToPetaBytesPerSecond(6.4e+13));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToKibibitsPerSecond(89.1), 87.01172, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 87.01172, KiloBitsPerSecond.ToKibibitsPerSecond(89.1));
     }
@@ -607,7 +1831,7 @@ func TestConvertKnownKiloBitsPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBitsPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBitsPerSecond.ToMebibitsPerSecond(77790.0), 74.186325, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 74.186325, KiloBitsPerSecond.ToMebibitsPerSecond(77790.0));
     }
@@ -619,7 +1843,103 @@ func TestConvertKnownKiloBitsPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibitsPerSecond(4219500.0), 3.92971560359, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.92971560359, KiloBitsPerSecond.ToGibibitsPerSecond(4219500.0));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibitsPerSecond(6.7e+6), 6.239861249924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.239861249924, KiloBitsPerSecond.ToGibibitsPerSecond(6.7e+6));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibitsPerSecond(7.89e+6), 7.348135113716, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.348135113716, KiloBitsPerSecond.ToGibibitsPerSecond(7.89e+6));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibitsPerSecond(1.1e+9), 1.00044417195, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.00044417195, KiloBitsPerSecond.ToTebibitsPerSecond(1.1e+9));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibitsPerSecond(3.3e+9), 3.001332515851, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.001332515851, KiloBitsPerSecond.ToTebibitsPerSecond(3.3e+9));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibitsPerSecond(7.89e+9), 7.175913196988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.175913196988, KiloBitsPerSecond.ToTebibitsPerSecond(7.89e+9));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibitsPerSecond(2.5e+12), 2.22044604925, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.22044604925, KiloBitsPerSecond.ToPebibitsPerSecond(2.5e+12));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibitsPerSecond(1.7e+12), 1.50990331349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.50990331349, KiloBitsPerSecond.ToPebibitsPerSecond(1.7e+12));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibitsPerSecond(1.2e+12), 1.06581410364, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.06581410364, KiloBitsPerSecond.ToPebibitsPerSecond(1.2e+12));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToKibibytesPerSecond(12.0), 1.46484375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.46484375, KiloBitsPerSecond.ToKibibytesPerSecond(12.0));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToKibibytesPerSecond(55.55), 6.781005859375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.781005859375, KiloBitsPerSecond.ToKibibytesPerSecond(55.55));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToKibibytesPerSecond(33.0), 4.0283203125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.0283203125, KiloBitsPerSecond.ToKibibytesPerSecond(33.0));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToMebibytesPerSecond(25000.0), 2.98023223877, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.98023223877, KiloBitsPerSecond.ToMebibytesPerSecond(25000.0));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToMebibytesPerSecond(78900.0), 9.405612945557, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.405612945557, KiloBitsPerSecond.ToMebibytesPerSecond(78900.0));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToMebibytesPerSecond(42195.0), 5.030035972595, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.030035972595, KiloBitsPerSecond.ToMebibytesPerSecond(42195.0));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibytesPerSecond(6.4e+7), 7.450580596924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.450580596924, KiloBitsPerSecond.ToGibibytesPerSecond(6.4e+7));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibytesPerSecond(7.89e+7), 9.185168892145, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.185168892145, KiloBitsPerSecond.ToGibibytesPerSecond(7.89e+7));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToGibibytesPerSecond(8.1e+7), 9.429641067982, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.429641067982, KiloBitsPerSecond.ToGibibytesPerSecond(8.1e+7));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibytesPerSecond(8.1e+10), 9.208633855451, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.208633855451, KiloBitsPerSecond.ToTebibytesPerSecond(8.1e+10));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibytesPerSecond(9.09e+9), 1.033413354889, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.033413354889, KiloBitsPerSecond.ToTebibytesPerSecond(9.09e+9));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToTebibytesPerSecond(1.5e+10), 1.705302565824, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.705302565824, KiloBitsPerSecond.ToTebibytesPerSecond(1.5e+10));
+    }
+}
+
+func TestConvertKnownKiloBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibytesPerSecond(7.13e+13), 7.915890165577, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.915890165577, KiloBitsPerSecond.ToPebibytesPerSecond(7.13e+13));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibytesPerSecond(3.3e+13), 3.663735981263, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.663735981263, KiloBitsPerSecond.ToPebibytesPerSecond(3.3e+13));
+    }
+    if !cmp.Equal(KiloBitsPerSecond.ToPebibytesPerSecond(7.89e+13), 8.759659664292, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.759659664292, KiloBitsPerSecond.ToPebibytesPerSecond(7.89e+13));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToBitsPerSecond(123.456), 987648.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 987648.0, KiloBytesPerSecond.ToBitsPerSecond(123.456));
     }
@@ -631,7 +1951,7 @@ func TestConvertKnownKiloBytesPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToKiloBitsPerSecond(4.0), 32.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 32.0, KiloBytesPerSecond.ToKiloBitsPerSecond(4.0));
     }
@@ -643,7 +1963,7 @@ func TestConvertKnownKiloBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToMegaBitsPerSecond(88.1), 0.7048, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.7048, KiloBytesPerSecond.ToMegaBitsPerSecond(88.1));
     }
@@ -655,7 +1975,7 @@ func TestConvertKnownKiloBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToGigaBitsPerSecond(10080.0), 0.08064, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.08064, KiloBytesPerSecond.ToGigaBitsPerSecond(10080.0));
     }
@@ -667,7 +1987,7 @@ func TestConvertKnownKiloBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToTeraBitsPerSecond(9009000.0), 0.072072, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.072072, KiloBytesPerSecond.ToTeraBitsPerSecond(9009000.0));
     }
@@ -679,7 +1999,19 @@ func TestConvertKnownKiloBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBitsPerSecond(1.1e+12), 8.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.8, KiloBytesPerSecond.ToPetaBitsPerSecond(1.1e+12));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBitsPerSecond(9.876e+11), 7.9008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.9008, KiloBytesPerSecond.ToPetaBitsPerSecond(9.876e+11));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBitsPerSecond(5.08e+11), 4.064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.064, KiloBytesPerSecond.ToPetaBitsPerSecond(5.08e+11));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToMegaBytesPerSecond(1009.0), 1.009, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.009, KiloBytesPerSecond.ToMegaBytesPerSecond(1009.0));
     }
@@ -691,7 +2023,7 @@ func TestConvertKnownKiloBytesPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToGigaBytesPerSecond(900800.0), 0.9008, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9008, KiloBytesPerSecond.ToGigaBytesPerSecond(900800.0));
     }
@@ -703,31 +2035,43 @@ func TestConvertKnownKiloBytesPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToTeraBytesPerSecond(t * testing.T) {
-    if !cmp.Equal(KiloBytesPerSecond.ToTeraBytesPerSecond(0.9), 9e-10, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 9e-10, KiloBytesPerSecond.ToTeraBytesPerSecond(0.9));
+func TestConvertKnownKiloBytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToTeraBytesPerSecond(0.9), 9.0e-10, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.0e-10, KiloBytesPerSecond.ToTeraBytesPerSecond(0.9));
     }
     if !cmp.Equal(KiloBytesPerSecond.ToTeraBytesPerSecond(140000000.0), 0.14, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.14, KiloBytesPerSecond.ToTeraBytesPerSecond(140000000.0));
     }
-    if !cmp.Equal(KiloBytesPerSecond.ToTeraBytesPerSecond(7.0), 7e-9, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 7e-9, KiloBytesPerSecond.ToTeraBytesPerSecond(7.0));
+    if !cmp.Equal(KiloBytesPerSecond.ToTeraBytesPerSecond(7.0), 7.0e-9, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0e-9, KiloBytesPerSecond.ToTeraBytesPerSecond(7.0));
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBytesPerSecond(6.7e+12), 6.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7, KiloBytesPerSecond.ToPetaBytesPerSecond(6.7e+12));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBytesPerSecond(3.3e+12), 3.3, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.3, KiloBytesPerSecond.ToPetaBytesPerSecond(3.3e+12));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPetaBytesPerSecond(7.89e+12), 7.89, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.89, KiloBytesPerSecond.ToPetaBytesPerSecond(7.89e+12));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToKibibitsPerSecond(0.009), 0.0703125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0703125, KiloBytesPerSecond.ToKibibitsPerSecond(0.009));
     }
-    if !cmp.Equal(KiloBytesPerSecond.ToKibibitsPerSecond(6e+3), 46875.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 46875.0, KiloBytesPerSecond.ToKibibitsPerSecond(6e+3));
+    if !cmp.Equal(KiloBytesPerSecond.ToKibibitsPerSecond(6.0e+3), 46875.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 46875.0, KiloBytesPerSecond.ToKibibitsPerSecond(6.0e+3));
     }
     if !cmp.Equal(KiloBytesPerSecond.ToKibibitsPerSecond(1.23), 9.609375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9.609375, KiloBytesPerSecond.ToKibibitsPerSecond(1.23));
     }
 }
 
-func TestConvertKnownKiloBytesPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(KiloBytesPerSecond.ToMebibitsPerSecond(70.0), 0.534058, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.534058, KiloBytesPerSecond.ToMebibitsPerSecond(70.0));
     }
@@ -739,7 +2083,103 @@ func TestConvertKnownKiloBytesPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownKiloBytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibitsPerSecond(987600.0), 7.358193397522, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.358193397522, KiloBytesPerSecond.ToGibibitsPerSecond(987600.0));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibitsPerSecond(250000.0), 1.862645149231, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.862645149231, KiloBytesPerSecond.ToGibibitsPerSecond(250000.0));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibitsPerSecond(810000.0), 6.034970283508, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.034970283508, KiloBytesPerSecond.ToGibibitsPerSecond(810000.0));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibitsPerSecond(9.876e+8), 7.185735739768, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.185735739768, KiloBytesPerSecond.ToTebibitsPerSecond(9.876e+8));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibitsPerSecond(1.7e+8), 1.236912794411, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.236912794411, KiloBytesPerSecond.ToTebibitsPerSecond(1.7e+8));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibitsPerSecond(3.3e+8), 2.401066012681, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.401066012681, KiloBytesPerSecond.ToTebibitsPerSecond(3.3e+8));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibitsPerSecond(3.33e+11), 2.366107310081, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.366107310081, KiloBytesPerSecond.ToPebibitsPerSecond(3.33e+11));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibitsPerSecond(9.876e+11), 7.017320058367, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.017320058367, KiloBytesPerSecond.ToPebibitsPerSecond(9.876e+11));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibitsPerSecond(7.89e+11), 5.606182185147, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.606182185147, KiloBytesPerSecond.ToPebibitsPerSecond(7.89e+11));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToKibibytesPerSecond(7.89), 7.705078125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.705078125, KiloBytesPerSecond.ToKibibytesPerSecond(7.89));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToKibibytesPerSecond(17.0), 16.6015625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 16.6015625, KiloBytesPerSecond.ToKibibytesPerSecond(17.0));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToKibibytesPerSecond(98.76), 96.4453125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 96.4453125, KiloBytesPerSecond.ToKibibytesPerSecond(98.76));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToMebibytesPerSecond(9876.0), 9.418487548828, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.418487548828, KiloBytesPerSecond.ToMebibytesPerSecond(9876.0));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToMebibytesPerSecond(7000.0), 6.675720214844, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.675720214844, KiloBytesPerSecond.ToMebibytesPerSecond(7000.0));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToMebibytesPerSecond(9090.0), 8.668899536133, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.668899536133, KiloBytesPerSecond.ToMebibytesPerSecond(9090.0));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibytesPerSecond(8.125e+6), 7.566995918751, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.566995918751, KiloBytesPerSecond.ToGibibytesPerSecond(8.125e+6));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibytesPerSecond(5.555e+6), 5.173496901989, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.173496901989, KiloBytesPerSecond.ToGibibytesPerSecond(5.555e+6));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToGibibytesPerSecond(8.1e+6), 7.543712854385, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.543712854385, KiloBytesPerSecond.ToGibibytesPerSecond(8.1e+6));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibytesPerSecond(9.876e+9), 8.982169674709, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.982169674709, KiloBytesPerSecond.ToTebibytesPerSecond(9.876e+9));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibytesPerSecond(2.5e+9), 2.273736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.273736754432, KiloBytesPerSecond.ToTebibytesPerSecond(2.5e+9));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToTebibytesPerSecond(1.2e+9), 1.091393642128, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.091393642128, KiloBytesPerSecond.ToTebibytesPerSecond(1.2e+9));
+    }
+}
+
+func TestConvertKnownKiloBytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibytesPerSecond(5.555e+12), 4.933831121434, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.933831121434, KiloBytesPerSecond.ToPebibytesPerSecond(5.555e+12));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibytesPerSecond(1.7e+12), 1.50990331349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.50990331349, KiloBytesPerSecond.ToPebibytesPerSecond(1.7e+12));
+    }
+    if !cmp.Equal(KiloBytesPerSecond.ToPebibytesPerSecond(1.1e+13), 9.769962616701, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.769962616701, KiloBytesPerSecond.ToPebibytesPerSecond(1.1e+13));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToBitsPerSecond(0.9), 943718.4, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 943718.4, MebibitsPerSecond.ToBitsPerSecond(0.9));
     }
@@ -751,7 +2191,7 @@ func TestConvertKnownMebibitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToKiloBitsPerSecond(0.8), 838.861, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 838.861, MebibitsPerSecond.ToKiloBitsPerSecond(0.8));
     }
@@ -763,7 +2203,7 @@ func TestConvertKnownMebibitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToMegaBitsPerSecond(0.9), 0.943718, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.943718, MebibitsPerSecond.ToMegaBitsPerSecond(0.9));
     }
@@ -775,7 +2215,7 @@ func TestConvertKnownMebibitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToGigaBitsPerSecond(12345.0), 12.944671, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.944671, MebibitsPerSecond.ToGigaBitsPerSecond(12345.0));
     }
@@ -787,7 +2227,7 @@ func TestConvertKnownMebibitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToTeraBitsPerSecond(100009.0), 0.104867037, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.104867037, MebibitsPerSecond.ToTeraBitsPerSecond(100009.0));
     }
@@ -799,7 +2239,19 @@ func TestConvertKnownMebibitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBitsPerSecond(1.2e+9), 1.2582912, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2582912, MebibitsPerSecond.ToPetaBitsPerSecond(1.2e+9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBitsPerSecond(3.66e+9), 3.83778816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.83778816, MebibitsPerSecond.ToPetaBitsPerSecond(3.66e+9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBitsPerSecond(1.5e+9), 1.572864, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.572864, MebibitsPerSecond.ToPetaBitsPerSecond(1.5e+9));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToKiloBytesPerSecond(4.0), 524.288, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 524.288, MebibitsPerSecond.ToKiloBytesPerSecond(4.0));
     }
@@ -811,7 +2263,7 @@ func TestConvertKnownMebibitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToMegaBytesPerSecond(109.0), 14.2868, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14.2868, MebibitsPerSecond.ToMegaBytesPerSecond(109.0));
     }
@@ -823,7 +2275,7 @@ func TestConvertKnownMebibitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToGigaBytesPerSecond(4000.0), 0.524288311, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.524288311, MebibitsPerSecond.ToGigaBytesPerSecond(4000.0));
     }
@@ -835,7 +2287,7 @@ func TestConvertKnownMebibitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToTeraBytesPerSecond(1000009.0), 0.1310731796, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1310731796, MebibitsPerSecond.ToTeraBytesPerSecond(1000009.0));
     }
@@ -847,7 +2299,19 @@ func TestConvertKnownMebibitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMebibitsPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBytesPerSecond(2.5e+10), 3.2768, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.2768, MebibitsPerSecond.ToPetaBytesPerSecond(2.5e+10));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBytesPerSecond(9.09e+9), 1.19144448, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.19144448, MebibitsPerSecond.ToPetaBytesPerSecond(9.09e+9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPetaBytesPerSecond(9.876e+9), 1.294467072, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.294467072, MebibitsPerSecond.ToPetaBytesPerSecond(9.876e+9));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(MebibitsPerSecond.ToKibibitsPerSecond(5.0), 5120.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5120.0, MebibitsPerSecond.ToKibibitsPerSecond(5.0));
     }
@@ -859,7 +2323,343 @@ func TestConvertKnownMebibitsPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownMebibitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToGibibitsPerSecond(3300.0), 3.22265625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.22265625, MebibitsPerSecond.ToGibibitsPerSecond(3300.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToGibibitsPerSecond(7000.0), 6.8359375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8359375, MebibitsPerSecond.ToGibibitsPerSecond(7000.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToGibibitsPerSecond(1200.0), 1.171875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.171875, MebibitsPerSecond.ToGibibitsPerSecond(1200.0));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToTebibitsPerSecond(1.2e+6), 1.144409179688, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.144409179688, MebibitsPerSecond.ToTebibitsPerSecond(1.2e+6));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToTebibitsPerSecond(2.5e+6), 2.384185791016, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.384185791016, MebibitsPerSecond.ToTebibitsPerSecond(2.5e+6));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToTebibitsPerSecond(1.999e+6), 1.906394958496, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.906394958496, MebibitsPerSecond.ToTebibitsPerSecond(1.999e+6));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToPebibitsPerSecond(2.5e+9), 2.328306436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.328306436539, MebibitsPerSecond.ToPebibitsPerSecond(2.5e+9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPebibitsPerSecond(9.09e+9), 8.465722203255, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.465722203255, MebibitsPerSecond.ToPebibitsPerSecond(9.09e+9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPebibitsPerSecond(1.7e+9), 1.583248376846, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.583248376846, MebibitsPerSecond.ToPebibitsPerSecond(1.7e+9));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToKibibytesPerSecond(3.3), 422.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 422.4, MebibitsPerSecond.ToKibibytesPerSecond(3.3));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToKibibytesPerSecond(333.0), 42624.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 42624.0, MebibitsPerSecond.ToKibibytesPerSecond(333.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToKibibytesPerSecond(55.55), 7110.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7110.4, MebibitsPerSecond.ToKibibytesPerSecond(55.55));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToMebibytesPerSecond(90.9), 11.3625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.3625, MebibitsPerSecond.ToMebibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToMebibytesPerSecond(123.4), 15.425, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 15.425, MebibitsPerSecond.ToMebibytesPerSecond(123.4));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToMebibytesPerSecond(42.195), 5.274375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.274375, MebibitsPerSecond.ToMebibytesPerSecond(42.195));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToGibibytesPerSecond(25000.0), 3.0517578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.0517578125, MebibitsPerSecond.ToGibibytesPerSecond(25000.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToGibibytesPerSecond(42195.0), 5.150756835938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.150756835938, MebibitsPerSecond.ToGibibytesPerSecond(42195.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToGibibytesPerSecond(78900.0), 9.63134765625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.63134765625, MebibitsPerSecond.ToGibibytesPerSecond(78900.0));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToTebibytesPerSecond(42195000.0), 5.030035972595, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.030035972595, MebibitsPerSecond.ToTebibytesPerSecond(42195000.0));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToTebibytesPerSecond(6.7e+7), 7.987022399902, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.987022399902, MebibitsPerSecond.ToTebibytesPerSecond(6.7e+7));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToTebibytesPerSecond(5.08e+7), 6.05583190918, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.05583190918, MebibitsPerSecond.ToTebibytesPerSecond(5.08e+7));
+    }
+}
+
+func TestConvertKnownMebibitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibitsPerSecond.ToPebibytesPerSecond(1.5e+10), 1.746229827404, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.746229827404, MebibitsPerSecond.ToPebibytesPerSecond(1.5e+10));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPebibytesPerSecond(2.5e+10), 2.910383045673, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.910383045673, MebibitsPerSecond.ToPebibytesPerSecond(2.5e+10));
+    }
+    if !cmp.Equal(MebibitsPerSecond.ToPebibytesPerSecond(4.5e+10), 5.238689482212, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.238689482212, MebibitsPerSecond.ToPebibytesPerSecond(4.5e+10));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToBitsPerSecond(0.081), 679477.248, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 679477.248, MebibytesPerSecond.ToBitsPerSecond(0.081));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToBitsPerSecond(0.0713), 598107.7504, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 598107.7504, MebibytesPerSecond.ToBitsPerSecond(0.0713));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToBitsPerSecond(0.025), 209715.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 209715.2, MebibytesPerSecond.ToBitsPerSecond(0.025));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBitsPerSecond(12.34), 103515.42272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 103515.42272, MebibytesPerSecond.ToKiloBitsPerSecond(12.34));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBitsPerSecond(55.55), 465987.1744, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 465987.1744, MebibytesPerSecond.ToKiloBitsPerSecond(55.55));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBitsPerSecond(8.1), 67947.7248, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 67947.7248, MebibytesPerSecond.ToKiloBitsPerSecond(8.1));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBitsPerSecond(25.0), 209.7152, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 209.7152, MebibytesPerSecond.ToMegaBitsPerSecond(25.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBitsPerSecond(5.08), 42.61412864, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 42.61412864, MebibytesPerSecond.ToMegaBitsPerSecond(5.08));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBitsPerSecond(36.6), 307.0230528, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 307.0230528, MebibytesPerSecond.ToMegaBitsPerSecond(36.6));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBitsPerSecond(333.0), 2.793406464, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.793406464, MebibytesPerSecond.ToGigaBitsPerSecond(333.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBitsPerSecond(987.6), 8.2845892608, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.2845892608, MebibytesPerSecond.ToGigaBitsPerSecond(987.6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBitsPerSecond(150.0), 1.2582912, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.2582912, MebibytesPerSecond.ToGigaBitsPerSecond(150.0));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBitsPerSecond(713000.0), 5.981077504, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.981077504, MebibytesPerSecond.ToTeraBitsPerSecond(713000.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBitsPerSecond(199900.0), 1.6768827392, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.6768827392, MebibytesPerSecond.ToTeraBitsPerSecond(199900.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBitsPerSecond(450000.0), 3.7748736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.7748736, MebibytesPerSecond.ToTeraBitsPerSecond(450000.0));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBitsPerSecond(8.125e+8), 6.815744, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.815744, MebibytesPerSecond.ToPetaBitsPerSecond(8.125e+8));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBitsPerSecond(9.876e+8), 8.2845892608, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.2845892608, MebibytesPerSecond.ToPetaBitsPerSecond(9.876e+8));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBitsPerSecond(7.13e+8), 5.981077504, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.981077504, MebibytesPerSecond.ToPetaBitsPerSecond(7.13e+8));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBytesPerSecond(98.76), 103557.36576, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 103557.36576, MebibytesPerSecond.ToKiloBytesPerSecond(98.76));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBytesPerSecond(3.3), 3460.3008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3460.3008, MebibytesPerSecond.ToKiloBytesPerSecond(3.3));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKiloBytesPerSecond(42.195), 44244.66432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 44244.66432, MebibytesPerSecond.ToKiloBytesPerSecond(42.195));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBytesPerSecond(90.9), 95.3155584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 95.3155584, MebibytesPerSecond.ToMegaBytesPerSecond(90.9));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBytesPerSecond(36.6), 38.3778816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 38.3778816, MebibytesPerSecond.ToMegaBytesPerSecond(36.6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMegaBytesPerSecond(3.3), 3.4603008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.4603008, MebibytesPerSecond.ToMegaBytesPerSecond(3.3));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBytesPerSecond(3660.0), 3.83778816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.83778816, MebibytesPerSecond.ToGigaBytesPerSecond(3660.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBytesPerSecond(3330.0), 3.49175808, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.49175808, MebibytesPerSecond.ToGigaBytesPerSecond(3330.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGigaBytesPerSecond(1999.0), 2.096103424, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.096103424, MebibytesPerSecond.ToGigaBytesPerSecond(1999.0));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBytesPerSecond(6.4e+6), 6.7108864, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.7108864, MebibytesPerSecond.ToTeraBytesPerSecond(6.4e+6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBytesPerSecond(7.0e+6), 7.340032, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.340032, MebibytesPerSecond.ToTeraBytesPerSecond(7.0e+6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTeraBytesPerSecond(2.5e+6), 2.62144, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.62144, MebibytesPerSecond.ToTeraBytesPerSecond(2.5e+6));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBytesPerSecond(1.999e+9), 2.096103424, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.096103424, MebibytesPerSecond.ToPetaBytesPerSecond(1.999e+9));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBytesPerSecond(4219500000.0), 4.424466432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.424466432, MebibytesPerSecond.ToPetaBytesPerSecond(4219500000.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPetaBytesPerSecond(2.5e+9), 2.62144, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.62144, MebibytesPerSecond.ToPetaBytesPerSecond(2.5e+9));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToKibibitsPerSecond(7.89), 64634.88, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 64634.88, MebibytesPerSecond.ToKibibitsPerSecond(7.89));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKibibitsPerSecond(15.0), 122880.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 122880.0, MebibytesPerSecond.ToKibibitsPerSecond(15.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKibibitsPerSecond(4.5), 36864.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 36864.0, MebibytesPerSecond.ToKibibitsPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToMebibitsPerSecond(123.4), 987.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987.2, MebibytesPerSecond.ToMebibitsPerSecond(123.4));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMebibitsPerSecond(17.0), 136.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 136.0, MebibytesPerSecond.ToMebibitsPerSecond(17.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToMebibitsPerSecond(42.195), 337.56, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 337.56, MebibytesPerSecond.ToMebibitsPerSecond(42.195));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToGibibitsPerSecond(810.0), 6.328125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.328125, MebibytesPerSecond.ToGibibitsPerSecond(810.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGibibitsPerSecond(330.0), 2.578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.578125, MebibytesPerSecond.ToGibibitsPerSecond(330.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGibibitsPerSecond(789.0), 6.1640625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.1640625, MebibytesPerSecond.ToGibibitsPerSecond(789.0));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToTebibitsPerSecond(508000.0), 3.875732421875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.875732421875, MebibytesPerSecond.ToTebibitsPerSecond(508000.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTebibitsPerSecond(789000.0), 6.019592285156, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.019592285156, MebibytesPerSecond.ToTebibitsPerSecond(789000.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTebibitsPerSecond(1.234e+6), 9.414672851563, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.414672851563, MebibytesPerSecond.ToTebibitsPerSecond(1.234e+6));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToPebibitsPerSecond(1.2e+9), 8.940696716309, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.940696716309, MebibytesPerSecond.ToPebibitsPerSecond(1.2e+9));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPebibitsPerSecond(2.5e+8), 1.862645149231, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.862645149231, MebibytesPerSecond.ToPebibitsPerSecond(2.5e+8));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPebibitsPerSecond(4.5e+8), 3.352761268616, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.352761268616, MebibytesPerSecond.ToPebibitsPerSecond(4.5e+8));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToKibibytesPerSecond(5.08), 5201.92, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5201.92, MebibytesPerSecond.ToKibibytesPerSecond(5.08));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKibibytesPerSecond(98.76), 101130.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101130.24, MebibytesPerSecond.ToKibibytesPerSecond(98.76));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToKibibytesPerSecond(6.7), 6860.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6860.8, MebibytesPerSecond.ToKibibytesPerSecond(6.7));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToGibibytesPerSecond(1700.0), 1.66015625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.66015625, MebibytesPerSecond.ToGibibytesPerSecond(1700.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGibibytesPerSecond(4500.0), 4.39453125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.39453125, MebibytesPerSecond.ToGibibytesPerSecond(4500.0));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToGibibytesPerSecond(4219.5), 4.12060546875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.12060546875, MebibytesPerSecond.ToGibibytesPerSecond(4219.5));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToTebibytesPerSecond(1.999e+6), 1.906394958496, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.906394958496, MebibytesPerSecond.ToTebibytesPerSecond(1.999e+6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTebibytesPerSecond(7.13e+6), 6.799697875977, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.799697875977, MebibytesPerSecond.ToTebibytesPerSecond(7.13e+6));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToTebibytesPerSecond(6.7e+6), 6.389617919922, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.389617919922, MebibytesPerSecond.ToTebibytesPerSecond(6.7e+6));
+    }
+}
+
+func TestConvertKnownMebibytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MebibytesPerSecond.ToPebibytesPerSecond(1.234e+9), 1.149252057076, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.149252057076, MebibytesPerSecond.ToPebibytesPerSecond(1.234e+9));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPebibytesPerSecond(7.0e+9), 6.519258022308, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.519258022308, MebibytesPerSecond.ToPebibytesPerSecond(7.0e+9));
+    }
+    if !cmp.Equal(MebibytesPerSecond.ToPebibytesPerSecond(6.7e+9), 6.239861249924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.239861249924, MebibytesPerSecond.ToPebibytesPerSecond(6.7e+9));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToBitsPerSecond(0.34), 340000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 340000.0, MegaBitsPerSecond.ToBitsPerSecond(0.34));
     }
@@ -871,7 +2671,7 @@ func TestConvertKnownMegaBitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToKiloBitsPerSecond(0.77), 770.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 770.0, MegaBitsPerSecond.ToKiloBitsPerSecond(0.77));
     }
@@ -883,7 +2683,7 @@ func TestConvertKnownMegaBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToGigaBitsPerSecond(900.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, MegaBitsPerSecond.ToGigaBitsPerSecond(900.0));
     }
@@ -895,7 +2695,7 @@ func TestConvertKnownMegaBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToTeraBitsPerSecond(100200300.0), 100.2003, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 100.2003, MegaBitsPerSecond.ToTeraBitsPerSecond(100200300.0));
     }
@@ -907,7 +2707,19 @@ func TestConvertKnownMegaBitsPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBitsPerSecond(1.999e+9), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, MegaBitsPerSecond.ToPetaBitsPerSecond(1.999e+9));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBitsPerSecond(3.66e+9), 3.66, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.66, MegaBitsPerSecond.ToPetaBitsPerSecond(3.66e+9));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBitsPerSecond(8.125e+9), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, MegaBitsPerSecond.ToPetaBitsPerSecond(8.125e+9));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToKiloBytesPerSecond(9.0), 1125.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1125.0, MegaBitsPerSecond.ToKiloBytesPerSecond(9.0));
     }
@@ -919,7 +2731,7 @@ func TestConvertKnownMegaBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToMegaBytesPerSecond(98.1), 12.2625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 12.2625, MegaBitsPerSecond.ToMegaBytesPerSecond(98.1));
     }
@@ -931,7 +2743,7 @@ func TestConvertKnownMegaBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToGigaBytesPerSecond(900.0), 0.1125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1125, MegaBitsPerSecond.ToGigaBytesPerSecond(900.0));
     }
@@ -943,7 +2755,7 @@ func TestConvertKnownMegaBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToTeraBytesPerSecond(998877.0), 0.124859625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.124859625, MegaBitsPerSecond.ToTeraBytesPerSecond(998877.0));
     }
@@ -955,19 +2767,31 @@ func TestConvertKnownMegaBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBitsPerSecondToKibibitsPerSecond(t * testing.T) {
-    if !cmp.Equal(MegaBitsPerSecond.ToKibibitsPerSecond(12.0), 11718.756, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 11718.756, MegaBitsPerSecond.ToKibibitsPerSecond(12.0));
+func TestConvertKnownMegaBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBytesPerSecond(7.0e+10), 8.75, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.75, MegaBitsPerSecond.ToPetaBytesPerSecond(7.0e+10));
     }
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBytesPerSecond(1.1e+10), 1.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.375, MegaBitsPerSecond.ToPetaBytesPerSecond(1.1e+10));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPetaBytesPerSecond(9.09e+9), 1.13625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.13625, MegaBitsPerSecond.ToPetaBytesPerSecond(9.09e+9));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToKibibitsPerSecond(0.9), 878.906, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 878.906, MegaBitsPerSecond.ToKibibitsPerSecond(0.9));
     }
     if !cmp.Equal(MegaBitsPerSecond.ToKibibitsPerSecond(1.23), 1201.172, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1201.172, MegaBitsPerSecond.ToKibibitsPerSecond(1.23));
     }
+    if !cmp.Equal(MegaBitsPerSecond.ToKibibitsPerSecond(25.0), 24414.0625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24414.0625, MegaBitsPerSecond.ToKibibitsPerSecond(25.0));
+    }
 }
 
-func TestConvertKnownMegaBitsPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBitsPerSecond.ToMebibitsPerSecond(4.5), 4.29153, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.29153, MegaBitsPerSecond.ToMebibitsPerSecond(4.5));
     }
@@ -979,19 +2803,115 @@ func TestConvertKnownMegaBitsPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibitsPerSecond(7000.0), 6.519258022308, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.519258022308, MegaBitsPerSecond.ToGibibitsPerSecond(7000.0));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibitsPerSecond(1999.0), 1.861713826656, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.861713826656, MegaBitsPerSecond.ToGibibitsPerSecond(1999.0));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibitsPerSecond(2500.0), 2.328306436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.328306436539, MegaBitsPerSecond.ToGibibitsPerSecond(2500.0));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibitsPerSecond(3.3e+6), 3.001332515851, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.001332515851, MegaBitsPerSecond.ToTebibitsPerSecond(3.3e+6));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibitsPerSecond(9.876e+6), 8.982169674709, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.982169674709, MegaBitsPerSecond.ToTebibitsPerSecond(9.876e+6));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibitsPerSecond(2.5e+6), 2.273736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.273736754432, MegaBitsPerSecond.ToTebibitsPerSecond(2.5e+6));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibitsPerSecond(2.5e+9), 2.22044604925, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.22044604925, MegaBitsPerSecond.ToPebibitsPerSecond(2.5e+9));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibitsPerSecond(5.555e+9), 4.933831121434, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.933831121434, MegaBitsPerSecond.ToPebibitsPerSecond(5.555e+9));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibitsPerSecond(1.7e+9), 1.50990331349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.50990331349, MegaBitsPerSecond.ToPebibitsPerSecond(1.7e+9));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToKibibytesPerSecond(812.5), 99182.12890625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 99182.12890625, MegaBitsPerSecond.ToKibibytesPerSecond(812.5));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToKibibytesPerSecond(5.08), 620.1171875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 620.1171875, MegaBitsPerSecond.ToKibibytesPerSecond(5.08));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToKibibytesPerSecond(7.89), 963.134765625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 963.134765625, MegaBitsPerSecond.ToKibibytesPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToMebibytesPerSecond(64.0), 7.62939453125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.62939453125, MegaBitsPerSecond.ToMebibytesPerSecond(64.0));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToMebibytesPerSecond(42.195), 5.030035972595, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.030035972595, MegaBitsPerSecond.ToMebibytesPerSecond(42.195));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToMebibytesPerSecond(25.0), 2.98023223877, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.98023223877, MegaBitsPerSecond.ToMebibytesPerSecond(25.0));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibytesPerSecond(67000.0), 7.799826562405, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.799826562405, MegaBitsPerSecond.ToGibibytesPerSecond(67000.0));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibytesPerSecond(9090.0), 1.058215275407, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.058215275407, MegaBitsPerSecond.ToGibibytesPerSecond(9090.0));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToGibibytesPerSecond(81250.0), 9.458744898438, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.458744898438, MegaBitsPerSecond.ToGibibytesPerSecond(81250.0));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibytesPerSecond(6.7e+7), 7.617018127348, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.617018127348, MegaBitsPerSecond.ToTebibytesPerSecond(6.7e+7));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibytesPerSecond(9.09e+6), 1.033413354889, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.033413354889, MegaBitsPerSecond.ToTebibytesPerSecond(9.09e+6));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToTebibytesPerSecond(3.66e+7), 4.160938260611, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.160938260611, MegaBitsPerSecond.ToTebibytesPerSecond(3.66e+7));
+    }
+}
+
+func TestConvertKnownMegaBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibytesPerSecond(1.1e+10), 1.221245327088, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.221245327088, MegaBitsPerSecond.ToPebibytesPerSecond(1.1e+10));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibytesPerSecond(4.5e+10), 4.996003610813, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.996003610813, MegaBitsPerSecond.ToPebibytesPerSecond(4.5e+10));
+    }
+    if !cmp.Equal(MegaBitsPerSecond.ToPebibytesPerSecond(2.5e+10), 2.775557561563, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.775557561563, MegaBitsPerSecond.ToPebibytesPerSecond(2.5e+10));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToBitsPerSecond(0.04), 320000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 320000.0, MegaBytesPerSecond.ToBitsPerSecond(0.04));
     }
     if !cmp.Equal(MegaBytesPerSecond.ToBitsPerSecond(0.0091), 72800.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 72800.0, MegaBytesPerSecond.ToBitsPerSecond(0.0091));
     }
-    if !cmp.Equal(MegaBytesPerSecond.ToBitsPerSecond(3e-5), 240.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 240.0, MegaBytesPerSecond.ToBitsPerSecond(3e-5));
+    if !cmp.Equal(MegaBytesPerSecond.ToBitsPerSecond(3.0e-5), 240.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 240.0, MegaBytesPerSecond.ToBitsPerSecond(3.0e-5));
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToKiloBitsPerSecond(6.0), 48000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 48000.0, MegaBytesPerSecond.ToKiloBitsPerSecond(6.0));
     }
@@ -1003,7 +2923,7 @@ func TestConvertKnownMegaBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToMegaBitsPerSecond(3.0), 24.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 24.0, MegaBytesPerSecond.ToMegaBitsPerSecond(3.0));
     }
@@ -1015,7 +2935,7 @@ func TestConvertKnownMegaBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToGigaBitsPerSecond(13.0), 0.104, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.104, MegaBytesPerSecond.ToGigaBitsPerSecond(13.0));
     }
@@ -1027,19 +2947,31 @@ func TestConvertKnownMegaBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToTeraBitsPerSecond(18000.0), 0.144, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.144, MegaBytesPerSecond.ToTeraBitsPerSecond(18000.0));
     }
     if !cmp.Equal(MegaBytesPerSecond.ToTeraBitsPerSecond(9718290.0), 77.74632, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 77.74632, MegaBytesPerSecond.ToTeraBitsPerSecond(9718290.0));
     }
-    if !cmp.Equal(MegaBytesPerSecond.ToTeraBitsPerSecond(9e12), 72000000.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 72000000.0, MegaBytesPerSecond.ToTeraBitsPerSecond(9e12));
+    if !cmp.Equal(MegaBytesPerSecond.ToTeraBitsPerSecond(9.0e12), 72000000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 72000000.0, MegaBytesPerSecond.ToTeraBitsPerSecond(9.0e12));
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBitsPerSecond(6.7e+8), 5.36, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.36, MegaBytesPerSecond.ToPetaBitsPerSecond(6.7e+8));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBitsPerSecond(1.1e+9), 8.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.8, MegaBytesPerSecond.ToPetaBitsPerSecond(1.1e+9));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBitsPerSecond(3.3e+8), 2.64, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.64, MegaBytesPerSecond.ToPetaBitsPerSecond(3.3e+8));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToKiloBytesPerSecond(6.0), 6000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6000.0, MegaBytesPerSecond.ToKiloBytesPerSecond(6.0));
     }
@@ -1051,19 +2983,19 @@ func TestConvertKnownMegaBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToGigaBytesPerSecond(123.4), 0.1234, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1234, MegaBytesPerSecond.ToGigaBytesPerSecond(123.4));
     }
     if !cmp.Equal(MegaBytesPerSecond.ToGigaBytesPerSecond(900.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, MegaBytesPerSecond.ToGigaBytesPerSecond(900.0));
     }
-    if !cmp.Equal(MegaBytesPerSecond.ToGigaBytesPerSecond(8e6), 8000.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 8000.0, MegaBytesPerSecond.ToGigaBytesPerSecond(8e6));
+    if !cmp.Equal(MegaBytesPerSecond.ToGigaBytesPerSecond(8.0e6), 8000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8000.0, MegaBytesPerSecond.ToGigaBytesPerSecond(8.0e6));
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToTeraBytesPerSecond(80000.0), 0.08, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.08, MegaBytesPerSecond.ToTeraBytesPerSecond(80000.0));
     }
@@ -1075,7 +3007,19 @@ func TestConvertKnownMegaBytesPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBytesPerSecond(3.3e+9), 3.3, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.3, MegaBytesPerSecond.ToPetaBytesPerSecond(3.3e+9));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBytesPerSecond(7.0e+9), 7.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.0, MegaBytesPerSecond.ToPetaBytesPerSecond(7.0e+9));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPetaBytesPerSecond(1.1e+9), 1.1, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.1, MegaBytesPerSecond.ToPetaBytesPerSecond(1.1e+9));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToKibibitsPerSecond(6.0), 46875.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 46875.0, MegaBytesPerSecond.ToKibibitsPerSecond(6.0));
     }
@@ -1087,7 +3031,7 @@ func TestConvertKnownMegaBytesPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownMegaBytesPerSecondToMebibitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(MegaBytesPerSecond.ToMebibitsPerSecond(0.03), 0.2288818, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2288818, MegaBytesPerSecond.ToMebibitsPerSecond(0.03));
     }
@@ -1099,7 +3043,1543 @@ func TestConvertKnownMegaBytesPerSecondToMebibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownMegaBytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibitsPerSecond(508.0), 3.784894943237, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.784894943237, MegaBytesPerSecond.ToGibibitsPerSecond(508.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibitsPerSecond(150.0), 1.117587089539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.117587089539, MegaBytesPerSecond.ToGibibitsPerSecond(150.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibitsPerSecond(713.0), 5.312263965607, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.312263965607, MegaBytesPerSecond.ToGibibitsPerSecond(713.0));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibitsPerSecond(508000.0), 3.696186468005, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.696186468005, MegaBytesPerSecond.ToTebibitsPerSecond(508000.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibitsPerSecond(1.1e+6), 8.003553375602, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.003553375602, MegaBytesPerSecond.ToTebibitsPerSecond(1.1e+6));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibitsPerSecond(713000.0), 5.187757778913, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.187757778913, MegaBytesPerSecond.ToTebibitsPerSecond(713000.0));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibitsPerSecond(4.5e+8), 3.19744231092, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.19744231092, MegaBytesPerSecond.ToPebibitsPerSecond(4.5e+8));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibitsPerSecond(6.4e+8), 4.547473508865, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.547473508865, MegaBytesPerSecond.ToPebibitsPerSecond(6.4e+8));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibitsPerSecond(2.5e+8), 1.7763568394, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.7763568394, MegaBytesPerSecond.ToPebibitsPerSecond(2.5e+8));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToKibibytesPerSecond(5.08), 4960.9375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4960.9375, MegaBytesPerSecond.ToKibibytesPerSecond(5.08));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToKibibytesPerSecond(150.0), 146484.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 146484.375, MegaBytesPerSecond.ToKibibytesPerSecond(150.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToKibibytesPerSecond(36.6), 35742.1875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 35742.1875, MegaBytesPerSecond.ToKibibytesPerSecond(36.6));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToMebibytesPerSecond(1.1), 1.049041748047, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.049041748047, MegaBytesPerSecond.ToMebibytesPerSecond(1.1));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToMebibytesPerSecond(7.0), 6.675720214844, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.675720214844, MegaBytesPerSecond.ToMebibytesPerSecond(7.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToMebibytesPerSecond(98.76), 94.18487548828, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 94.18487548828, MegaBytesPerSecond.ToMebibytesPerSecond(98.76));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibytesPerSecond(1999.0), 1.861713826656, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.861713826656, MegaBytesPerSecond.ToGibibytesPerSecond(1999.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibytesPerSecond(3330.0), 3.10130417347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.10130417347, MegaBytesPerSecond.ToGibibytesPerSecond(3330.0));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToGibibytesPerSecond(3300.0), 3.073364496231, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.073364496231, MegaBytesPerSecond.ToGibibytesPerSecond(3300.0));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibytesPerSecond(7.13e+6), 6.484697223641, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.484697223641, MegaBytesPerSecond.ToTebibytesPerSecond(7.13e+6));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibytesPerSecond(5.555e+6), 5.052243068349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.052243068349, MegaBytesPerSecond.ToTebibytesPerSecond(5.555e+6));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToTebibytesPerSecond(5.08e+6), 4.620233085006, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.620233085006, MegaBytesPerSecond.ToTebibytesPerSecond(5.08e+6));
+    }
+}
+
+func TestConvertKnownMegaBytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibytesPerSecond(1.2e+9), 1.06581410364, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.06581410364, MegaBytesPerSecond.ToPebibytesPerSecond(1.2e+9));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibytesPerSecond(1.999e+9), 1.775468660981, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.775468660981, MegaBytesPerSecond.ToPebibytesPerSecond(1.999e+9));
+    }
+    if !cmp.Equal(MegaBytesPerSecond.ToPebibytesPerSecond(8.1e+9), 7.194245199571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.194245199571, MegaBytesPerSecond.ToPebibytesPerSecond(8.1e+9));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToBitsPerSecond(8.125e-10), 914793.6743096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 914793.6743096, PebibitsPerSecond.ToBitsPerSecond(8.125e-10));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToBitsPerSecond(2.5e-10), 281474.9767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 281474.9767107, PebibitsPerSecond.ToBitsPerSecond(2.5e-10));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToBitsPerSecond(1.1e-10), 123848.9897527, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 123848.9897527, PebibitsPerSecond.ToBitsPerSecond(1.1e-10));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBitsPerSecond(8.1e-7), 911978.9245425, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 911978.9245425, PebibitsPerSecond.ToKiloBitsPerSecond(8.1e-7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBitsPerSecond(1.1e-7), 123848.9897527, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 123848.9897527, PebibitsPerSecond.ToKiloBitsPerSecond(1.1e-7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBitsPerSecond(7.0e-7), 788129.9347898, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 788129.9347898, PebibitsPerSecond.ToKiloBitsPerSecond(7.0e-7));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBitsPerSecond(0.00042195), 475073.4656922, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 475073.4656922, PebibitsPerSecond.ToMegaBitsPerSecond(0.00042195));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBitsPerSecond(0.000366), 412079.3659044, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 412079.3659044, PebibitsPerSecond.ToMegaBitsPerSecond(0.000366));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBitsPerSecond(0.00025), 281474.9767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 281474.9767107, PebibitsPerSecond.ToMegaBitsPerSecond(0.00025));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBitsPerSecond(0.25), 281474.9767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 281474.9767107, PebibitsPerSecond.ToGigaBitsPerSecond(0.25));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBitsPerSecond(0.42195), 475073.4656922, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 475073.4656922, PebibitsPerSecond.ToGigaBitsPerSecond(0.42195));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBitsPerSecond(0.5555), 625437.3982511, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 625437.3982511, PebibitsPerSecond.ToGigaBitsPerSecond(0.5555));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBitsPerSecond(333.0), 374924.6689786, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 374924.6689786, PebibitsPerSecond.ToTeraBitsPerSecond(333.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBitsPerSecond(64.0), 72057.59403793, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 72057.59403793, PebibitsPerSecond.ToTeraBitsPerSecond(64.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBitsPerSecond(812.5), 914793.6743096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 914793.6743096, PebibitsPerSecond.ToTeraBitsPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBitsPerSecond(3.3), 3.715469692581, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.715469692581, PebibitsPerSecond.ToPetaBitsPerSecond(3.3));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBitsPerSecond(6.7), 7.543529375846, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.543529375846, PebibitsPerSecond.ToPetaBitsPerSecond(6.7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBitsPerSecond(36.6), 41.20793659044, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 41.20793659044, PebibitsPerSecond.ToPetaBitsPerSecond(36.6));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBytesPerSecond(0.0000064), 900719.9254741, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 900719.9254741, PebibitsPerSecond.ToKiloBytesPerSecond(0.0000064));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBytesPerSecond(0.0000017), 239253.7302041, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 239253.7302041, PebibitsPerSecond.ToKiloBytesPerSecond(0.0000017));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKiloBytesPerSecond(8.125e-7), 114349.2092887, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 114349.2092887, PebibitsPerSecond.ToKiloBytesPerSecond(8.125e-7));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBytesPerSecond(0.00366), 515099.2073805, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 515099.2073805, PebibitsPerSecond.ToMegaBytesPerSecond(0.00366));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBytesPerSecond(0.001234), 173670.0606305, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 173670.0606305, PebibitsPerSecond.ToMegaBytesPerSecond(0.001234));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMegaBytesPerSecond(0.007), 985162.4184873, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 985162.4184873, PebibitsPerSecond.ToMegaBytesPerSecond(0.007));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBytesPerSecond(0.9876), 138992.3434997, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 138992.3434997, PebibitsPerSecond.ToGigaBytesPerSecond(0.9876));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBytesPerSecond(6.4), 900719.9254741, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 900719.9254741, PebibitsPerSecond.ToGigaBytesPerSecond(6.4));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGigaBytesPerSecond(4.5), 633318.697599, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 633318.697599, PebibitsPerSecond.ToGigaBytesPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBytesPerSecond(3.3), 464.4337115726, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 464.4337115726, PebibitsPerSecond.ToTeraBytesPerSecond(3.3));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBytesPerSecond(333.0), 46865.58362232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 46865.58362232, PebibitsPerSecond.ToTeraBytesPerSecond(333.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTeraBytesPerSecond(812.5), 114349.2092887, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 114349.2092887, PebibitsPerSecond.ToTeraBytesPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBytesPerSecond(333.0), 46.86558362232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 46.86558362232, PebibitsPerSecond.ToPetaBytesPerSecond(333.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBytesPerSecond(17.0), 2.392537302041, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.392537302041, PebibitsPerSecond.ToPetaBytesPerSecond(17.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPetaBytesPerSecond(11.0), 1.548112371909, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.548112371909, PebibitsPerSecond.ToPetaBytesPerSecond(11.0));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToKibibitsPerSecond(8.1e-7), 890604.4184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 890604.4184986, PebibitsPerSecond.ToKibibitsPerSecond(8.1e-7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKibibitsPerSecond(7.0e-7), 769658.1394432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 769658.1394432, PebibitsPerSecond.ToKibibitsPerSecond(7.0e-7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKibibitsPerSecond(3.66e-7), 402421.255766, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 402421.255766, PebibitsPerSecond.ToKibibitsPerSecond(3.66e-7));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToMebibitsPerSecond(0.00012), 128849.01888, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 128849.01888, PebibitsPerSecond.ToMebibitsPerSecond(0.00012));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMebibitsPerSecond(0.00009876), 106042.7425382, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 106042.7425382, PebibitsPerSecond.ToMebibitsPerSecond(0.00009876));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMebibitsPerSecond(0.000333), 357556.027392, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 357556.027392, PebibitsPerSecond.ToMebibitsPerSecond(0.000333));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToGibibitsPerSecond(0.366), 383778.816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 383778.816, PebibitsPerSecond.ToGibibitsPerSecond(0.366));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGibibitsPerSecond(0.508), 532676.608, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 532676.608, PebibitsPerSecond.ToGibibitsPerSecond(0.508));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGibibitsPerSecond(0.64), 671088.64, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 671088.64, PebibitsPerSecond.ToGibibitsPerSecond(0.64));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToTebibitsPerSecond(6.7), 6860.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6860.8, PebibitsPerSecond.ToTebibitsPerSecond(6.7));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTebibitsPerSecond(8.1), 8294.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8294.4, PebibitsPerSecond.ToTebibitsPerSecond(8.1));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTebibitsPerSecond(98.76), 101130.24, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101130.24, PebibitsPerSecond.ToTebibitsPerSecond(98.76));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToKibibytesPerSecond(0.0000015), 206158.430208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 206158.430208, PebibitsPerSecond.ToKibibytesPerSecond(0.0000015));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKibibytesPerSecond(0.000005555), 763473.386537, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 763473.386537, PebibitsPerSecond.ToKibibytesPerSecond(0.000005555));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToKibibytesPerSecond(0.00000508), 698189.8836378, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 698189.8836378, PebibitsPerSecond.ToKibibytesPerSecond(0.00000508));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToMebibytesPerSecond(0.0045), 603979.776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 603979.776, PebibitsPerSecond.ToMebibytesPerSecond(0.0045));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMebibytesPerSecond(0.0067), 899258.7776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 899258.7776, PebibitsPerSecond.ToMebibytesPerSecond(0.0067));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToMebibytesPerSecond(0.0015), 201326.592, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 201326.592, PebibitsPerSecond.ToMebibytesPerSecond(0.0015));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToGibibytesPerSecond(3.66), 479723.52, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 479723.52, PebibitsPerSecond.ToGibibytesPerSecond(3.66));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGibibytesPerSecond(2.5), 327680.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 327680.0, PebibitsPerSecond.ToGibibytesPerSecond(2.5));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToGibibytesPerSecond(6.4), 838860.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 838860.8, PebibitsPerSecond.ToGibibytesPerSecond(6.4));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToTebibytesPerSecond(25.0), 3200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3200.0, PebibitsPerSecond.ToTebibytesPerSecond(25.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTebibytesPerSecond(1.1), 140.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 140.8, PebibitsPerSecond.ToTebibytesPerSecond(1.1));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToTebibytesPerSecond(42.195), 5400.96, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5400.96, PebibitsPerSecond.ToTebibytesPerSecond(42.195));
+    }
+}
+
+func TestConvertKnownPebibitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibitsPerSecond.ToPebibytesPerSecond(42.195), 5.274375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.274375, PebibitsPerSecond.ToPebibytesPerSecond(42.195));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPebibytesPerSecond(67.0), 8.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.375, PebibitsPerSecond.ToPebibytesPerSecond(67.0));
+    }
+    if !cmp.Equal(PebibitsPerSecond.ToPebibytesPerSecond(812.5), 101.5625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101.5625, PebibitsPerSecond.ToPebibytesPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToBitsPerSecond(1.5e-11), 135107.9888211, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135107.9888211, PebibytesPerSecond.ToBitsPerSecond(1.5e-11));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToBitsPerSecond(1.1e-10), 990791.9180215, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 990791.9180215, PebibytesPerSecond.ToBitsPerSecond(1.1e-10));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToBitsPerSecond(1.999e-11), 180053.9131023, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 180053.9131023, PebibytesPerSecond.ToBitsPerSecond(1.999e-11));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBitsPerSecond(6.7e-8), 603482.3500676, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 603482.3500676, PebibytesPerSecond.ToKiloBitsPerSecond(6.7e-8));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBitsPerSecond(1.1e-7), 990791.9180215, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 990791.9180215, PebibytesPerSecond.ToKiloBitsPerSecond(1.1e-7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBitsPerSecond(5.555e-8), 500349.9186009, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 500349.9186009, PebibytesPerSecond.ToKiloBitsPerSecond(5.555e-8));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBitsPerSecond(0.00001999), 180053.9131023, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 180053.9131023, PebibytesPerSecond.ToMegaBitsPerSecond(0.00001999));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBitsPerSecond(0.0000333), 299939.7351829, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 299939.7351829, PebibytesPerSecond.ToMegaBitsPerSecond(0.0000333));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBitsPerSecond(0.000067), 603482.3500676, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 603482.3500676, PebibytesPerSecond.ToMegaBitsPerSecond(0.000067));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBitsPerSecond(0.015), 135107.9888211, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135107.9888211, PebibytesPerSecond.ToGigaBitsPerSecond(0.015));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBitsPerSecond(0.025), 225179.9813685, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 225179.9813685, PebibytesPerSecond.ToGigaBitsPerSecond(0.025));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBitsPerSecond(0.08125), 731834.9394477, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 731834.9394477, PebibytesPerSecond.ToGigaBitsPerSecond(0.08125));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBitsPerSecond(12.0), 108086.3910569, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 108086.3910569, PebibytesPerSecond.ToTeraBitsPerSecond(12.0));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBitsPerSecond(36.6), 329663.4927235, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 329663.4927235, PebibytesPerSecond.ToTeraBitsPerSecond(36.6));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBitsPerSecond(15.0), 135107.9888211, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135107.9888211, PebibytesPerSecond.ToTeraBitsPerSecond(15.0));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBitsPerSecond(123.4), 1111.488388035, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1111.488388035, PebibytesPerSecond.ToPetaBitsPerSecond(123.4));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBitsPerSecond(0.7), 6.305039478319, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.305039478319, PebibytesPerSecond.ToPetaBitsPerSecond(0.7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBitsPerSecond(90.9), 818.754412256, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 818.754412256, PebibytesPerSecond.ToPetaBitsPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBytesPerSecond(4.2195e-7), 475073.4656922, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 475073.4656922, PebibytesPerSecond.ToKiloBytesPerSecond(4.2195e-7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBytesPerSecond(8.1e-7), 911978.9245425, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 911978.9245425, PebibytesPerSecond.ToKiloBytesPerSecond(8.1e-7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKiloBytesPerSecond(2.5e-7), 281474.9767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 281474.9767107, PebibytesPerSecond.ToKiloBytesPerSecond(2.5e-7));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBytesPerSecond(0.00045), 506654.9580792, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 506654.9580792, PebibytesPerSecond.ToMegaBytesPerSecond(0.00045));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBytesPerSecond(0.000789), 888335.0264988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 888335.0264988, PebibytesPerSecond.ToMegaBytesPerSecond(0.000789));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMegaBytesPerSecond(0.00025), 281474.9767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 281474.9767107, PebibytesPerSecond.ToMegaBytesPerSecond(0.00025));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBytesPerSecond(0.5555), 625437.3982511, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 625437.3982511, PebibytesPerSecond.ToGigaBytesPerSecond(0.5555));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBytesPerSecond(0.12), 135107.9888211, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135107.9888211, PebibytesPerSecond.ToGigaBytesPerSecond(0.12));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGigaBytesPerSecond(0.81), 911978.9245425, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 911978.9245425, PebibytesPerSecond.ToGigaBytesPerSecond(0.81));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBytesPerSecond(25.0), 28147.49767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 28147.49767107, PebibytesPerSecond.ToTeraBytesPerSecond(25.0));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBytesPerSecond(2.5), 2814.749767107, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2814.749767107, PebibytesPerSecond.ToTeraBytesPerSecond(2.5));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTeraBytesPerSecond(150.0), 168884.9860264, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 168884.9860264, PebibytesPerSecond.ToTeraBytesPerSecond(150.0));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBytesPerSecond(7.0), 7.881299347898, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.881299347898, PebibytesPerSecond.ToPetaBytesPerSecond(7.0));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBytesPerSecond(5.08), 5.719571526761, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.719571526761, PebibytesPerSecond.ToPetaBytesPerSecond(5.08));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPetaBytesPerSecond(7.89), 8.883350264988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.883350264988, PebibytesPerSecond.ToPetaBytesPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToKibibitsPerSecond(8.1e-8), 712483.5347988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 712483.5347988, PebibytesPerSecond.ToKibibitsPerSecond(8.1e-8));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKibibitsPerSecond(1.999e-8), 175833.8995139, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 175833.8995139, PebibytesPerSecond.ToKibibitsPerSecond(1.999e-8));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKibibitsPerSecond(1.7e-8), 149533.5813775, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 149533.5813775, PebibytesPerSecond.ToKibibitsPerSecond(1.7e-8));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToMebibitsPerSecond(0.000025), 214748.3648, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 214748.3648, PebibytesPerSecond.ToMebibitsPerSecond(0.000025));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMebibitsPerSecond(0.00011), 944892.80512, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 944892.80512, PebibytesPerSecond.ToMebibitsPerSecond(0.00011));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMebibitsPerSecond(0.000081), 695784.701952, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 695784.701952, PebibytesPerSecond.ToMebibitsPerSecond(0.000081));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToGibibitsPerSecond(0.11), 922746.88, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 922746.88, PebibytesPerSecond.ToGibibitsPerSecond(0.11));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGibibitsPerSecond(0.08125), 681574.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 681574.4, PebibytesPerSecond.ToGibibitsPerSecond(0.08125));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGibibitsPerSecond(0.07), 587202.56, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 587202.56, PebibytesPerSecond.ToGibibitsPerSecond(0.07));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToTebibitsPerSecond(3.3), 27033.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 27033.6, PebibytesPerSecond.ToTebibitsPerSecond(3.3));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTebibitsPerSecond(2.5), 20480.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 20480.0, PebibytesPerSecond.ToTebibitsPerSecond(2.5));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTebibitsPerSecond(25.0), 204800.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 204800.0, PebibytesPerSecond.ToTebibitsPerSecond(25.0));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToPebibitsPerSecond(55.55), 444.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 444.4, PebibytesPerSecond.ToPebibitsPerSecond(55.55));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPebibitsPerSecond(90.9), 727.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 727.2, PebibytesPerSecond.ToPebibitsPerSecond(90.9));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToPebibitsPerSecond(7.89), 63.12, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 63.12, PebibytesPerSecond.ToPebibitsPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToKibibytesPerSecond(1.2e-7), 131941.3953331, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 131941.3953331, PebibytesPerSecond.ToKibibytesPerSecond(1.2e-7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKibibytesPerSecond(5.08e-7), 558551.9069102, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 558551.9069102, PebibytesPerSecond.ToKibibytesPerSecond(5.08e-7));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToKibibytesPerSecond(1.999e-7), 219792.3743924, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 219792.3743924, PebibytesPerSecond.ToKibibytesPerSecond(1.999e-7));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToMebibytesPerSecond(0.00067), 719407.02208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 719407.02208, PebibytesPerSecond.ToMebibytesPerSecond(0.00067));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMebibytesPerSecond(0.00009876), 106042.7425382, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 106042.7425382, PebibytesPerSecond.ToMebibytesPerSecond(0.00009876));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToMebibytesPerSecond(0.0001999), 214640.9906176, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 214640.9906176, PebibytesPerSecond.ToMebibytesPerSecond(0.0001999));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToGibibytesPerSecond(0.909), 953155.584, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 953155.584, PebibytesPerSecond.ToGibibytesPerSecond(0.909));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGibibytesPerSecond(0.67), 702545.92, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 702545.92, PebibytesPerSecond.ToGibibytesPerSecond(0.67));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToGibibytesPerSecond(0.11), 115343.36, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115343.36, PebibytesPerSecond.ToGibibytesPerSecond(0.11));
+    }
+}
+
+func TestConvertKnownPebibytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PebibytesPerSecond.ToTebibytesPerSecond(2.5), 2560.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2560.0, PebibytesPerSecond.ToTebibytesPerSecond(2.5));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTebibytesPerSecond(150.0), 153600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 153600.0, PebibytesPerSecond.ToTebibytesPerSecond(150.0));
+    }
+    if !cmp.Equal(PebibytesPerSecond.ToTebibytesPerSecond(6.7), 6860.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6860.8, PebibytesPerSecond.ToTebibytesPerSecond(6.7));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToBitsPerSecond(7.89e-10), 789000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 789000.0, PetaBitsPerSecond.ToBitsPerSecond(7.89e-10));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToBitsPerSecond(4.2195e-10), 421950.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 421950.0, PetaBitsPerSecond.ToBitsPerSecond(4.2195e-10));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToBitsPerSecond(3.66e-10), 366000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 366000.0, PetaBitsPerSecond.ToBitsPerSecond(3.66e-10));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBitsPerSecond(1.234e-7), 123400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 123400.0, PetaBitsPerSecond.ToKiloBitsPerSecond(1.234e-7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBitsPerSecond(2.5e-7), 250000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 250000.0, PetaBitsPerSecond.ToKiloBitsPerSecond(2.5e-7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBitsPerSecond(8.1e-7), 810000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 810000.0, PetaBitsPerSecond.ToKiloBitsPerSecond(8.1e-7));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBitsPerSecond(0.00045), 450000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 450000.0, PetaBitsPerSecond.ToMegaBitsPerSecond(0.00045));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBitsPerSecond(0.000713), 713000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 713000.0, PetaBitsPerSecond.ToMegaBitsPerSecond(0.000713));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBitsPerSecond(0.0009876), 987600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987600.0, PetaBitsPerSecond.ToMegaBitsPerSecond(0.0009876));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBitsPerSecond(0.12), 120000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120000.0, PetaBitsPerSecond.ToGigaBitsPerSecond(0.12));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBitsPerSecond(0.25), 250000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 250000.0, PetaBitsPerSecond.ToGigaBitsPerSecond(0.25));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBitsPerSecond(0.8125), 812500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 812500.0, PetaBitsPerSecond.ToGigaBitsPerSecond(0.8125));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBitsPerSecond(4.5), 4500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4500.0, PetaBitsPerSecond.ToTeraBitsPerSecond(4.5));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBitsPerSecond(98.76), 98760.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 98760.0, PetaBitsPerSecond.ToTeraBitsPerSecond(98.76));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBitsPerSecond(25.0), 25000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25000.0, PetaBitsPerSecond.ToTeraBitsPerSecond(25.0));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000017), 212500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 212500.0, PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000017));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000067), 837500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 837500.0, PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000067));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000012), 150000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 150000.0, PetaBitsPerSecond.ToKiloBytesPerSecond(0.0000012));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBytesPerSecond(0.0017), 212500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 212500.0, PetaBitsPerSecond.ToMegaBytesPerSecond(0.0017));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBytesPerSecond(0.00081), 101250.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101250.0, PetaBitsPerSecond.ToMegaBytesPerSecond(0.00081));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMegaBytesPerSecond(0.001234), 154250.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 154250.0, PetaBitsPerSecond.ToMegaBytesPerSecond(0.001234));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBytesPerSecond(7.89), 986250.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 986250.0, PetaBitsPerSecond.ToGigaBytesPerSecond(7.89));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBytesPerSecond(0.909), 113625.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 113625.0, PetaBitsPerSecond.ToGigaBytesPerSecond(0.909));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGigaBytesPerSecond(0.7), 87500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 87500.0, PetaBitsPerSecond.ToGigaBytesPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBytesPerSecond(6.7), 837.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 837.5, PetaBitsPerSecond.ToTeraBytesPerSecond(6.7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBytesPerSecond(812.5), 101562.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101562.5, PetaBitsPerSecond.ToTeraBytesPerSecond(812.5));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTeraBytesPerSecond(150.0), 18750.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 18750.0, PetaBitsPerSecond.ToTeraBytesPerSecond(150.0));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToPetaBytesPerSecond(36.6), 4.575, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.575, PetaBitsPerSecond.ToPetaBytesPerSecond(36.6));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPetaBytesPerSecond(45.0), 5.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.625, PetaBitsPerSecond.ToPetaBytesPerSecond(45.0));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPetaBytesPerSecond(70.0), 8.75, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.75, PetaBitsPerSecond.ToPetaBytesPerSecond(70.0));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibitsPerSecond(1.999e-7), 195214.84375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 195214.84375, PetaBitsPerSecond.ToKibibitsPerSecond(1.999e-7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibitsPerSecond(3.3e-7), 322265.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 322265.625, PetaBitsPerSecond.ToKibibitsPerSecond(3.3e-7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibitsPerSecond(5.555e-7), 542480.46875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 542480.46875, PetaBitsPerSecond.ToKibibitsPerSecond(5.555e-7));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibitsPerSecond(0.00025), 238418.5791016, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 238418.5791016, PetaBitsPerSecond.ToMebibitsPerSecond(0.00025));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibitsPerSecond(0.000789), 752449.0356445, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 752449.0356445, PetaBitsPerSecond.ToMebibitsPerSecond(0.000789));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibitsPerSecond(0.0008125), 774860.3820801, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 774860.3820801, PetaBitsPerSecond.ToMebibitsPerSecond(0.0008125));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibitsPerSecond(0.1999), 186171.3826656, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 186171.3826656, PetaBitsPerSecond.ToGibibitsPerSecond(0.1999));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibitsPerSecond(0.333), 310130.417347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 310130.417347, PetaBitsPerSecond.ToGibibitsPerSecond(0.333));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibitsPerSecond(0.713), 664032.9957008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 664032.9957008, PetaBitsPerSecond.ToGibibitsPerSecond(0.713));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibitsPerSecond(8.1), 7366.907084361, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7366.907084361, PetaBitsPerSecond.ToTebibitsPerSecond(8.1));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibitsPerSecond(5.08), 4620.233085006, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4620.233085006, PetaBitsPerSecond.ToTebibitsPerSecond(5.08));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibitsPerSecond(0.7), 636.646291241, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 636.646291241, PetaBitsPerSecond.ToTebibitsPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibitsPerSecond(5.08), 4.511946372077, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.511946372077, PetaBitsPerSecond.ToPebibitsPerSecond(5.08));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibitsPerSecond(150.0), 133.226762955, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 133.226762955, PetaBitsPerSecond.ToPebibitsPerSecond(150.0));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibitsPerSecond(7.89), 7.007727731434, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.007727731434, PetaBitsPerSecond.ToPebibitsPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibytesPerSecond(9.876e-7), 120556.640625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120556.640625, PetaBitsPerSecond.ToKibibytesPerSecond(9.876e-7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibytesPerSecond(0.000008125), 991821.2890625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 991821.2890625, PetaBitsPerSecond.ToKibibytesPerSecond(0.000008125));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToKibibytesPerSecond(0.0000015), 183105.46875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 183105.46875, PetaBitsPerSecond.ToKibibytesPerSecond(0.0000015));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibytesPerSecond(0.0009876), 117731.0943604, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 117731.0943604, PetaBitsPerSecond.ToMebibytesPerSecond(0.0009876));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibytesPerSecond(0.0045), 536441.8029785, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 536441.8029785, PetaBitsPerSecond.ToMebibytesPerSecond(0.0045));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToMebibytesPerSecond(0.0042195), 503003.5972595, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 503003.5972595, PetaBitsPerSecond.ToMebibytesPerSecond(0.0042195));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibytesPerSecond(6.7), 779982.6562405, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 779982.6562405, PetaBitsPerSecond.ToGibibytesPerSecond(6.7));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibytesPerSecond(4.2195), 491214.4504488, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 491214.4504488, PetaBitsPerSecond.ToGibibytesPerSecond(4.2195));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToGibibytesPerSecond(3.33), 387663.0216837, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 387663.0216837, PetaBitsPerSecond.ToGibibytesPerSecond(3.33));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibytesPerSecond(5.08), 577.5291356258, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 577.5291356258, PetaBitsPerSecond.ToTebibytesPerSecond(5.08));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibytesPerSecond(1.1), 125.0555214938, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 125.0555214938, PetaBitsPerSecond.ToTebibytesPerSecond(1.1));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToTebibytesPerSecond(812.5), 92370.55564881, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 92370.55564881, PetaBitsPerSecond.ToTebibytesPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownPetaBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibytesPerSecond(90.9), 10.09192729384, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10.09192729384, PetaBitsPerSecond.ToPebibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibytesPerSecond(81.0), 8.992806499464, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.992806499464, PetaBitsPerSecond.ToPebibytesPerSecond(81.0));
+    }
+    if !cmp.Equal(PetaBitsPerSecond.ToPebibytesPerSecond(11.0), 1.221245327088, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.221245327088, PetaBitsPerSecond.ToPebibytesPerSecond(11.0));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToBitsPerSecond(3.33e-11), 266400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 266400.0, PetaBytesPerSecond.ToBitsPerSecond(3.33e-11));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToBitsPerSecond(4.2195e-11), 337560.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 337560.0, PetaBytesPerSecond.ToBitsPerSecond(4.2195e-11));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToBitsPerSecond(2.5e-11), 200000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200000.0, PetaBytesPerSecond.ToBitsPerSecond(2.5e-11));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBitsPerSecond(3.33e-8), 266400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 266400.0, PetaBytesPerSecond.ToKiloBitsPerSecond(3.33e-8));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBitsPerSecond(7.0e-8), 560000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 560000.0, PetaBytesPerSecond.ToKiloBitsPerSecond(7.0e-8));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBitsPerSecond(1.234e-7), 987200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987200.0, PetaBytesPerSecond.ToKiloBitsPerSecond(1.234e-7));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBitsPerSecond(0.0000333), 266400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 266400.0, PetaBytesPerSecond.ToMegaBitsPerSecond(0.0000333));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBitsPerSecond(0.00008125), 650000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 650000.0, PetaBytesPerSecond.ToMegaBitsPerSecond(0.00008125));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBitsPerSecond(0.000025), 200000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200000.0, PetaBytesPerSecond.ToMegaBitsPerSecond(0.000025));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBitsPerSecond(0.067), 536000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 536000.0, PetaBytesPerSecond.ToGigaBitsPerSecond(0.067));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBitsPerSecond(0.01999), 159920.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 159920.0, PetaBytesPerSecond.ToGigaBitsPerSecond(0.01999));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBitsPerSecond(0.025), 200000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200000.0, PetaBytesPerSecond.ToGigaBitsPerSecond(0.025));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBitsPerSecond(64.0), 512000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 512000.0, PetaBytesPerSecond.ToTeraBitsPerSecond(64.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBitsPerSecond(5.08), 40640.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 40640.0, PetaBytesPerSecond.ToTeraBitsPerSecond(5.08));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBitsPerSecond(6.7), 53600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 53600.0, PetaBytesPerSecond.ToTeraBitsPerSecond(6.7));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToPetaBitsPerSecond(150.0), 1200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1200.0, PetaBytesPerSecond.ToPetaBitsPerSecond(150.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPetaBitsPerSecond(333.0), 2664.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2664.0, PetaBytesPerSecond.ToPetaBitsPerSecond(333.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPetaBitsPerSecond(0.7), 5.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.6, PetaBytesPerSecond.ToPetaBitsPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBytesPerSecond(7.13e-7), 713000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 713000.0, PetaBytesPerSecond.ToKiloBytesPerSecond(7.13e-7));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBytesPerSecond(5.08e-7), 508000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 508000.0, PetaBytesPerSecond.ToKiloBytesPerSecond(5.08e-7));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKiloBytesPerSecond(7.89e-7), 789000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 789000.0, PetaBytesPerSecond.ToKiloBytesPerSecond(7.89e-7));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBytesPerSecond(0.00064), 640000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 640000.0, PetaBytesPerSecond.ToMegaBytesPerSecond(0.00064));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBytesPerSecond(0.00067), 670000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 670000.0, PetaBytesPerSecond.ToMegaBytesPerSecond(0.00067));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMegaBytesPerSecond(0.000713), 713000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 713000.0, PetaBytesPerSecond.ToMegaBytesPerSecond(0.000713));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBytesPerSecond(0.333), 333000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 333000.0, PetaBytesPerSecond.ToGigaBytesPerSecond(0.333));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBytesPerSecond(0.9876), 987600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 987600.0, PetaBytesPerSecond.ToGigaBytesPerSecond(0.9876));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGigaBytesPerSecond(0.45), 450000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 450000.0, PetaBytesPerSecond.ToGigaBytesPerSecond(0.45));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBytesPerSecond(2.5), 2500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2500.0, PetaBytesPerSecond.ToTeraBytesPerSecond(2.5));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBytesPerSecond(25.0), 25000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25000.0, PetaBytesPerSecond.ToTeraBytesPerSecond(25.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTeraBytesPerSecond(4.5), 4500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4500.0, PetaBytesPerSecond.ToTeraBytesPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibitsPerSecond(6.4e-8), 500000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 500000.0, PetaBytesPerSecond.ToKibibitsPerSecond(6.4e-8));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibitsPerSecond(8.1e-8), 632812.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 632812.5, PetaBytesPerSecond.ToKibibitsPerSecond(8.1e-8));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibitsPerSecond(2.5e-8), 195312.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 195312.5, PetaBytesPerSecond.ToKibibitsPerSecond(2.5e-8));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibitsPerSecond(0.0001234), 941467.2851563, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 941467.2851563, PetaBytesPerSecond.ToMebibitsPerSecond(0.0001234));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibitsPerSecond(0.000017), 129699.7070313, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 129699.7070313, PetaBytesPerSecond.ToMebibitsPerSecond(0.000017));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibitsPerSecond(0.000015), 114440.9179688, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 114440.9179688, PetaBytesPerSecond.ToMebibitsPerSecond(0.000015));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibitsPerSecond(0.064), 476837.1582031, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 476837.1582031, PetaBytesPerSecond.ToGibibitsPerSecond(0.064));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibitsPerSecond(0.01999), 148937.1061325, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 148937.1061325, PetaBytesPerSecond.ToGibibitsPerSecond(0.01999));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibitsPerSecond(0.1234), 919401.6456604, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 919401.6456604, PetaBytesPerSecond.ToGibibitsPerSecond(0.1234));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibitsPerSecond(4.5), 32741.80926383, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 32741.80926383, PetaBytesPerSecond.ToTebibitsPerSecond(4.5));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibitsPerSecond(25.0), 181898.9403546, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 181898.9403546, PetaBytesPerSecond.ToTebibitsPerSecond(25.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibitsPerSecond(1.1), 8003.553375602, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8003.553375602, PetaBytesPerSecond.ToTebibitsPerSecond(1.1));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibitsPerSecond(812.5), 5773.159728051, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5773.159728051, PetaBytesPerSecond.ToPebibitsPerSecond(812.5));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibitsPerSecond(2.5), 17.763568394, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 17.763568394, PetaBytesPerSecond.ToPebibitsPerSecond(2.5));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibitsPerSecond(150.0), 1065.81410364, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1065.81410364, PetaBytesPerSecond.ToPebibitsPerSecond(150.0));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibytesPerSecond(1.5e-7), 146484.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 146484.375, PetaBytesPerSecond.ToKibibytesPerSecond(1.5e-7));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibytesPerSecond(6.7e-7), 654296.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 654296.875, PetaBytesPerSecond.ToKibibytesPerSecond(6.7e-7));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToKibibytesPerSecond(2.5e-7), 244140.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 244140.625, PetaBytesPerSecond.ToKibibytesPerSecond(2.5e-7));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibytesPerSecond(0.00064), 610351.5625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 610351.5625, PetaBytesPerSecond.ToMebibytesPerSecond(0.00064));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibytesPerSecond(0.000909), 866889.9536133, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 866889.9536133, PetaBytesPerSecond.ToMebibytesPerSecond(0.000909));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToMebibytesPerSecond(0.00011), 104904.1748047, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 104904.1748047, PetaBytesPerSecond.ToMebibytesPerSecond(0.00011));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibytesPerSecond(0.81), 754371.2854385, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 754371.2854385, PetaBytesPerSecond.ToGibibytesPerSecond(0.81));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibytesPerSecond(0.5555), 517349.6901989, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 517349.6901989, PetaBytesPerSecond.ToGibibytesPerSecond(0.5555));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToGibibytesPerSecond(0.17), 158324.8376846, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 158324.8376846, PetaBytesPerSecond.ToGibibytesPerSecond(0.17));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibytesPerSecond(6.7), 6093.614501879, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6093.614501879, PetaBytesPerSecond.ToTebibytesPerSecond(6.7));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibytesPerSecond(8.1), 7366.907084361, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7366.907084361, PetaBytesPerSecond.ToTebibytesPerSecond(8.1));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToTebibytesPerSecond(2.5), 2273.736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2273.736754432, PetaBytesPerSecond.ToTebibytesPerSecond(2.5));
+    }
+}
+
+func TestConvertKnownPetaBytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibytesPerSecond(12.0), 10.6581410364, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10.6581410364, PetaBytesPerSecond.ToPebibytesPerSecond(12.0));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibytesPerSecond(90.9), 80.73541835074, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 80.73541835074, PetaBytesPerSecond.ToPebibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(PetaBytesPerSecond.ToPebibytesPerSecond(8.1), 7.194245199571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.194245199571, PetaBytesPerSecond.ToPebibytesPerSecond(8.1));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToBitsPerSecond(5.555e-7), 610778.7092296, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 610778.7092296, TebibitsPerSecond.ToBitsPerSecond(5.555e-7));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToBitsPerSecond(2.5e-7), 274877.906944, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 274877.906944, TebibitsPerSecond.ToBitsPerSecond(2.5e-7));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToBitsPerSecond(3.66e-7), 402421.255766, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 402421.255766, TebibitsPerSecond.ToBitsPerSecond(3.66e-7));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBitsPerSecond(0.0008125), 893353.197568, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 893353.197568, TebibitsPerSecond.ToKiloBitsPerSecond(0.0008125));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBitsPerSecond(0.00067), 736672.7906099, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 736672.7906099, TebibitsPerSecond.ToKiloBitsPerSecond(0.00067));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBitsPerSecond(0.0007), 769658.1394432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 769658.1394432, TebibitsPerSecond.ToKiloBitsPerSecond(0.0007));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBitsPerSecond(0.909), 999456.0696484, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 999456.0696484, TebibitsPerSecond.ToMegaBitsPerSecond(0.909));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBitsPerSecond(0.42195), 463938.9313401, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 463938.9313401, TebibitsPerSecond.ToMegaBitsPerSecond(0.42195));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBitsPerSecond(0.1234), 135679.7348676, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135679.7348676, TebibitsPerSecond.ToMegaBitsPerSecond(0.1234));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBitsPerSecond(8.1), 8906.044184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8906.044184986, TebibitsPerSecond.ToGigaBitsPerSecond(8.1));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBitsPerSecond(55.55), 61077.87092296, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 61077.87092296, TebibitsPerSecond.ToGigaBitsPerSecond(55.55));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBitsPerSecond(64.0), 70368.74417766, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 70368.74417766, TebibitsPerSecond.ToGigaBitsPerSecond(64.0));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBitsPerSecond(4.5), 4.947802324992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.947802324992, TebibitsPerSecond.ToTeraBitsPerSecond(4.5));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBitsPerSecond(3.3), 3.628388371661, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.628388371661, TebibitsPerSecond.ToTeraBitsPerSecond(3.3));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBitsPerSecond(123.4), 135.6797348676, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135.6797348676, TebibitsPerSecond.ToTeraBitsPerSecond(123.4));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBitsPerSecond(8100.0), 8.906044184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.906044184986, TebibitsPerSecond.ToPetaBitsPerSecond(8100.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBitsPerSecond(9090.0), 9.994560696484, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.994560696484, TebibitsPerSecond.ToPetaBitsPerSecond(9090.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBitsPerSecond(5555.0), 6.107787092296, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.107787092296, TebibitsPerSecond.ToPetaBitsPerSecond(5555.0));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBytesPerSecond(0.0064), 879609.3022208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 879609.3022208, TebibitsPerSecond.ToKiloBytesPerSecond(0.0064));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBytesPerSecond(0.0011), 151182.8488192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 151182.8488192, TebibitsPerSecond.ToKiloBytesPerSecond(0.0011));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKiloBytesPerSecond(0.0025), 343597.38368, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 343597.38368, TebibitsPerSecond.ToKiloBytesPerSecond(0.0025));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBytesPerSecond(3.33), 457671.7150618, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 457671.7150618, TebibitsPerSecond.ToMegaBytesPerSecond(3.33));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBytesPerSecond(0.9876), 135734.7104489, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 135734.7104489, TebibitsPerSecond.ToMegaBytesPerSecond(0.9876));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMegaBytesPerSecond(1.5), 206158.430208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 206158.430208, TebibitsPerSecond.ToMegaBytesPerSecond(1.5));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBytesPerSecond(19.99), 2747.404679905, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2747.404679905, TebibitsPerSecond.ToGigaBytesPerSecond(19.99));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBytesPerSecond(42.195), 5799.236641751, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5799.236641751, TebibitsPerSecond.ToGigaBytesPerSecond(42.195));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGigaBytesPerSecond(2.5), 343.59738368, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 343.59738368, TebibitsPerSecond.ToGigaBytesPerSecond(2.5));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBytesPerSecond(8.1), 1.113255523123, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.113255523123, TebibitsPerSecond.ToTeraBytesPerSecond(8.1));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBytesPerSecond(12.0), 1.649267441664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.649267441664, TebibitsPerSecond.ToTeraBytesPerSecond(12.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTeraBytesPerSecond(812.5), 111.669149696, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 111.669149696, TebibitsPerSecond.ToTeraBytesPerSecond(812.5));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBytesPerSecond(55550.0), 7.63473386537, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.63473386537, TebibitsPerSecond.ToPetaBytesPerSecond(55550.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBytesPerSecond(33000.0), 4.535485464576, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.535485464576, TebibitsPerSecond.ToPetaBytesPerSecond(33000.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPetaBytesPerSecond(42195.0), 5.799236641751, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.799236641751, TebibitsPerSecond.ToPetaBytesPerSecond(42195.0));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToKibibitsPerSecond(0.0001234), 132499.7410816, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 132499.7410816, TebibitsPerSecond.ToKibibitsPerSecond(0.0001234));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKibibitsPerSecond(0.00015), 161061.2736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 161061.2736, TebibitsPerSecond.ToKibibitsPerSecond(0.00015));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKibibitsPerSecond(0.00025), 268435.456, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 268435.456, TebibitsPerSecond.ToKibibitsPerSecond(0.00025));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToMebibitsPerSecond(0.11), 115343.36, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115343.36, TebibitsPerSecond.ToMebibitsPerSecond(0.11));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMebibitsPerSecond(0.45), 471859.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 471859.2, TebibitsPerSecond.ToMebibitsPerSecond(0.45));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMebibitsPerSecond(0.67), 702545.92, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 702545.92, TebibitsPerSecond.ToMebibitsPerSecond(0.67));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToGibibitsPerSecond(6.7), 6860.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6860.8, TebibitsPerSecond.ToGibibitsPerSecond(6.7));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGibibitsPerSecond(333.0), 340992.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 340992.0, TebibitsPerSecond.ToGibibitsPerSecond(333.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGibibitsPerSecond(0.7), 716.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 716.8, TebibitsPerSecond.ToGibibitsPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToPebibitsPerSecond(2500.0), 2.44140625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.44140625, TebibitsPerSecond.ToPebibitsPerSecond(2500.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPebibitsPerSecond(8125.0), 7.9345703125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.9345703125, TebibitsPerSecond.ToPebibitsPerSecond(8125.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPebibitsPerSecond(7000.0), 6.8359375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.8359375, TebibitsPerSecond.ToPebibitsPerSecond(7000.0));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToKibibytesPerSecond(0.0033), 442918.5024, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 442918.5024, TebibitsPerSecond.ToKibibytesPerSecond(0.0033));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKibibytesPerSecond(0.007), 939524.096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 939524.096, TebibitsPerSecond.ToKibibytesPerSecond(0.007));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToKibibytesPerSecond(0.0067), 899258.7776, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 899258.7776, TebibitsPerSecond.ToKibibytesPerSecond(0.0067));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToMebibytesPerSecond(1.234), 161742.848, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 161742.848, TebibitsPerSecond.ToMebibytesPerSecond(1.234));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMebibytesPerSecond(1.999), 262012.928, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 262012.928, TebibitsPerSecond.ToMebibytesPerSecond(1.999));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToMebibytesPerSecond(1.2), 157286.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 157286.4, TebibitsPerSecond.ToMebibytesPerSecond(1.2));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToGibibytesPerSecond(1.1), 140.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 140.8, TebibitsPerSecond.ToGibibytesPerSecond(1.1));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGibibytesPerSecond(90.9), 11635.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11635.2, TebibitsPerSecond.ToGibibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToGibibytesPerSecond(71.3), 9126.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9126.4, TebibitsPerSecond.ToGibibytesPerSecond(71.3));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToTebibytesPerSecond(17.0), 2.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.125, TebibitsPerSecond.ToTebibytesPerSecond(17.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTebibytesPerSecond(36.6), 4.575, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.575, TebibitsPerSecond.ToTebibytesPerSecond(36.6));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToTebibytesPerSecond(90.9), 11.3625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.3625, TebibitsPerSecond.ToTebibytesPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownTebibitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibitsPerSecond.ToPebibytesPerSecond(55550.0), 6.781005859375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.781005859375, TebibitsPerSecond.ToPebibytesPerSecond(55550.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPebibytesPerSecond(67000.0), 8.1787109375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.1787109375, TebibitsPerSecond.ToPebibytesPerSecond(67000.0));
+    }
+    if !cmp.Equal(TebibitsPerSecond.ToPebibytesPerSecond(81000.0), 9.8876953125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.8876953125, TebibitsPerSecond.ToPebibytesPerSecond(81000.0));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToBitsPerSecond(6.7e-8), 589338.2324879, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 589338.2324879, TebibytesPerSecond.ToBitsPerSecond(6.7e-8));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToBitsPerSecond(1.7e-8), 149533.5813775, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 149533.5813775, TebibytesPerSecond.ToBitsPerSecond(1.7e-8));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToBitsPerSecond(5.555e-8), 488622.9673837, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 488622.9673837, TebibytesPerSecond.ToBitsPerSecond(5.555e-8));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToKiloBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBitsPerSecond(0.000033), 290271.0697329, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 290271.0697329, TebibytesPerSecond.ToKiloBitsPerSecond(0.000033));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBitsPerSecond(0.000081), 712483.5347988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 712483.5347988, TebibytesPerSecond.ToKiloBitsPerSecond(0.000081));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBitsPerSecond(0.000012), 105553.1162665, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 105553.1162665, TebibytesPerSecond.ToKiloBitsPerSecond(0.000012));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToMegaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBitsPerSecond(0.025), 219902.3255552, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 219902.3255552, TebibytesPerSecond.ToMegaBitsPerSecond(0.025));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBitsPerSecond(0.067), 589338.2324879, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 589338.2324879, TebibytesPerSecond.ToMegaBitsPerSecond(0.067));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBitsPerSecond(0.09876), 868702.1468733, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 868702.1468733, TebibytesPerSecond.ToMegaBitsPerSecond(0.09876));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToGigaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBitsPerSecond(15.0), 131941.3953331, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 131941.3953331, TebibytesPerSecond.ToGigaBitsPerSecond(15.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBitsPerSecond(19.99), 175833.8995139, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 175833.8995139, TebibytesPerSecond.ToGigaBitsPerSecond(19.99));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBitsPerSecond(4.5), 39582.41859994, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 39582.41859994, TebibytesPerSecond.ToGigaBitsPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToTeraBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBitsPerSecond(5.08), 44.68415255282, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 44.68415255282, TebibytesPerSecond.ToTeraBitsPerSecond(5.08));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBitsPerSecond(25.0), 219.9023255552, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 219.9023255552, TebibytesPerSecond.ToTeraBitsPerSecond(25.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBitsPerSecond(7.89), 69.40117394522, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 69.40117394522, TebibytesPerSecond.ToTeraBitsPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBitsPerSecond(987.6), 8.687021468733, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.687021468733, TebibytesPerSecond.ToPetaBitsPerSecond(987.6));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBitsPerSecond(670.0), 5.893382324879, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.893382324879, TebibytesPerSecond.ToPetaBitsPerSecond(670.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBitsPerSecond(120.0), 1.055531162665, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.055531162665, TebibytesPerSecond.ToPetaBitsPerSecond(120.0));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToKiloBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBytesPerSecond(0.00045), 494780.2324992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 494780.2324992, TebibytesPerSecond.ToKiloBytesPerSecond(0.00045));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBytesPerSecond(0.00011), 120946.2790554, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120946.2790554, TebibytesPerSecond.ToKiloBytesPerSecond(0.00011));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKiloBytesPerSecond(0.00081), 890604.4184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 890604.4184986, TebibytesPerSecond.ToKiloBytesPerSecond(0.00081));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToMegaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBytesPerSecond(0.366), 402421.255766, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 402421.255766, TebibytesPerSecond.ToMegaBytesPerSecond(0.366));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBytesPerSecond(0.81), 890604.4184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 890604.4184986, TebibytesPerSecond.ToMegaBytesPerSecond(0.81));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMegaBytesPerSecond(0.45), 494780.2324992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 494780.2324992, TebibytesPerSecond.ToMegaBytesPerSecond(0.45));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToGigaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBytesPerSecond(90.9), 99945.60696484, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 99945.60696484, TebibytesPerSecond.ToGigaBytesPerSecond(90.9));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBytesPerSecond(8.1), 8906.044184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8906.044184986, TebibytesPerSecond.ToGigaBytesPerSecond(8.1));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGigaBytesPerSecond(150.0), 164926.7441664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 164926.7441664, TebibytesPerSecond.ToGigaBytesPerSecond(150.0));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToTeraBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBytesPerSecond(2.5), 2.74877906944, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.74877906944, TebibytesPerSecond.ToTeraBytesPerSecond(2.5));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBytesPerSecond(71.3), 78.39517906043, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 78.39517906043, TebibytesPerSecond.ToTeraBytesPerSecond(71.3));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTeraBytesPerSecond(7.0), 7.696581394432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.696581394432, TebibytesPerSecond.ToTeraBytesPerSecond(7.0));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBytesPerSecond(1500.0), 1.649267441664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.649267441664, TebibytesPerSecond.ToPetaBytesPerSecond(1500.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBytesPerSecond(8100.0), 8.906044184986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.906044184986, TebibytesPerSecond.ToPetaBytesPerSecond(8100.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPetaBytesPerSecond(2500.0), 2.74877906944, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.74877906944, TebibytesPerSecond.ToPetaBytesPerSecond(2500.0));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToKibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToKibibitsPerSecond(0.0000713), 612462.3364096, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 612462.3364096, TebibytesPerSecond.ToKibibitsPerSecond(0.0000713));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKibibitsPerSecond(0.000045), 386547.05664, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 386547.05664, TebibytesPerSecond.ToKibibitsPerSecond(0.000045));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKibibitsPerSecond(0.000025), 214748.3648, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 214748.3648, TebibytesPerSecond.ToKibibitsPerSecond(0.000025));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToMebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToMebibitsPerSecond(0.0333), 279340.6464, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 279340.6464, TebibytesPerSecond.ToMebibitsPerSecond(0.0333));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMebibitsPerSecond(0.042195), 353957.31456, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 353957.31456, TebibytesPerSecond.ToMebibitsPerSecond(0.042195));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMebibitsPerSecond(0.05555), 465987.1744, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 465987.1744, TebibytesPerSecond.ToMebibitsPerSecond(0.05555));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToGibibitsPerSecond(71.3), 584089.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 584089.6, TebibytesPerSecond.ToGibibitsPerSecond(71.3));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGibibitsPerSecond(12.34), 101089.28, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 101089.28, TebibytesPerSecond.ToGibibitsPerSecond(12.34));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGibibitsPerSecond(6.7), 54886.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 54886.4, TebibytesPerSecond.ToGibibitsPerSecond(6.7));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToTebibitsPerSecond(333.0), 2664.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2664.0, TebibytesPerSecond.ToTebibitsPerSecond(333.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTebibitsPerSecond(7.89), 63.12, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 63.12, TebibytesPerSecond.ToTebibitsPerSecond(7.89));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToTebibitsPerSecond(0.7), 5.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.6, TebibytesPerSecond.ToTebibitsPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToPebibitsPerSecond(250.0), 1.953125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.953125, TebibytesPerSecond.ToPebibitsPerSecond(250.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPebibitsPerSecond(330.0), 2.578125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.578125, TebibytesPerSecond.ToPebibitsPerSecond(330.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPebibitsPerSecond(199.9), 1.56171875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.56171875, TebibytesPerSecond.ToPebibitsPerSecond(199.9));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToKibibytesPerSecond(0.00067), 719407.02208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 719407.02208, TebibytesPerSecond.ToKibibytesPerSecond(0.00067));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKibibytesPerSecond(0.00015), 161061.2736, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 161061.2736, TebibytesPerSecond.ToKibibytesPerSecond(0.00015));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToKibibytesPerSecond(0.0007), 751619.2768, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 751619.2768, TebibytesPerSecond.ToKibibytesPerSecond(0.0007));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToMebibytesPerSecond(0.45), 471859.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 471859.2, TebibytesPerSecond.ToMebibytesPerSecond(0.45));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMebibytesPerSecond(0.1999), 209610.3424, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 209610.3424, TebibytesPerSecond.ToMebibytesPerSecond(0.1999));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToMebibytesPerSecond(0.42195), 442446.6432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 442446.6432, TebibytesPerSecond.ToMebibytesPerSecond(0.42195));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToGibibytesPerSecond(17.0), 17408.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 17408.0, TebibytesPerSecond.ToGibibytesPerSecond(17.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGibibytesPerSecond(64.0), 65536.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 65536.0, TebibytesPerSecond.ToGibibytesPerSecond(64.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToGibibytesPerSecond(2.5), 2560.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2560.0, TebibytesPerSecond.ToGibibytesPerSecond(2.5));
+    }
+}
+
+func TestConvertKnownTebibytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TebibytesPerSecond.ToPebibytesPerSecond(1999.0), 1.9521484375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.9521484375, TebibytesPerSecond.ToPebibytesPerSecond(1999.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPebibytesPerSecond(1100.0), 1.07421875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.07421875, TebibytesPerSecond.ToPebibytesPerSecond(1100.0));
+    }
+    if !cmp.Equal(TebibytesPerSecond.ToPebibytesPerSecond(3660.0), 3.57421875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.57421875, TebibytesPerSecond.ToPebibytesPerSecond(3660.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToBitsPerSecond(0.0007), 700000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 700000000.0, TeraBitsPerSecond.ToBitsPerSecond(0.0007));
     }
@@ -1111,7 +4591,7 @@ func TestConvertKnownTeraBitsPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToKiloBitsPerSecond(0.001), 1000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1000000.0, TeraBitsPerSecond.ToKiloBitsPerSecond(0.001));
     }
@@ -1123,7 +4603,7 @@ func TestConvertKnownTeraBitsPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToMegaBitsPerSecond(0.09), 90000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 90000.0, TeraBitsPerSecond.ToMegaBitsPerSecond(0.09));
     }
@@ -1135,7 +4615,7 @@ func TestConvertKnownTeraBitsPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToGigaBitsPerSecond(0.9), 900.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900.0, TeraBitsPerSecond.ToGigaBitsPerSecond(0.9));
     }
@@ -1147,7 +4627,19 @@ func TestConvertKnownTeraBitsPerSecondToGigaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBitsPerSecond(1999.0), 1.999, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.999, TeraBitsPerSecond.ToPetaBitsPerSecond(1999.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBitsPerSecond(7890.0), 7.89, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.89, TeraBitsPerSecond.ToPetaBitsPerSecond(7890.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBitsPerSecond(9876.0), 9.876, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.876, TeraBitsPerSecond.ToPetaBitsPerSecond(9876.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToKiloBytesPerSecond(0.0009), 112500.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 112500.0, TeraBitsPerSecond.ToKiloBytesPerSecond(0.0009));
     }
@@ -1159,7 +4651,7 @@ func TestConvertKnownTeraBitsPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToMegaBytesPerSecond(0.4), 50000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 50000.0, TeraBitsPerSecond.ToMegaBytesPerSecond(0.4));
     }
@@ -1171,7 +4663,7 @@ func TestConvertKnownTeraBitsPerSecondToMegaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToGigaBytesPerSecond(0.009), 1.125, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.125, TeraBitsPerSecond.ToGigaBytesPerSecond(0.009));
     }
@@ -1183,7 +4675,7 @@ func TestConvertKnownTeraBitsPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToTeraBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToTeraBytesPerSecond(0.3), 0.0375, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0375, TeraBitsPerSecond.ToTeraBytesPerSecond(0.3));
     }
@@ -1195,31 +4687,139 @@ func TestConvertKnownTeraBitsPerSecondToTeraBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBytesPerSecond(15000.0), 1.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.875, TeraBitsPerSecond.ToPetaBytesPerSecond(15000.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBytesPerSecond(17000.0), 2.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.125, TeraBitsPerSecond.ToPetaBytesPerSecond(17000.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPetaBytesPerSecond(64000.0), 8.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.0, TeraBitsPerSecond.ToPetaBytesPerSecond(64000.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToKibibitsPerSecond(0.0009), 878906.25, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 878906.25, TeraBitsPerSecond.ToKibibitsPerSecond(0.0009));
     }
     if !cmp.Equal(TeraBitsPerSecond.ToKibibitsPerSecond(6.1e-6), 5957.031, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5957.031, TeraBitsPerSecond.ToKibibitsPerSecond(6.1e-6));
     }
-    if !cmp.Equal(TeraBitsPerSecond.ToKibibitsPerSecond(12e-9), 11.71875, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 11.71875, TeraBitsPerSecond.ToKibibitsPerSecond(12e-9));
+    if !cmp.Equal(TeraBitsPerSecond.ToKibibitsPerSecond(12.0e-9), 11.71875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.71875, TeraBitsPerSecond.ToKibibitsPerSecond(12.0e-9));
     }
 }
 
-func TestConvertKnownTeraBitsPerSecondToMebibitsPerSecond(t * testing.T) {
-    if !cmp.Equal(TeraBitsPerSecond.ToMebibitsPerSecond(0.9), 858306.59999, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 858306.59999, TeraBitsPerSecond.ToMebibitsPerSecond(0.9));
-    }
+func TestConvertKnownTeraBitsPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBitsPerSecond.ToMebibitsPerSecond(4.6e-3), 4386.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4386.9, TeraBitsPerSecond.ToMebibitsPerSecond(4.6e-3));
     }
     if !cmp.Equal(TeraBitsPerSecond.ToMebibitsPerSecond(0.00123), 1173.0194092, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1173.0194092, TeraBitsPerSecond.ToMebibitsPerSecond(0.00123));
     }
+    if !cmp.Equal(TeraBitsPerSecond.ToMebibitsPerSecond(0.7), 667572.0214844, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 667572.0214844, TeraBitsPerSecond.ToMebibitsPerSecond(0.7));
+    }
 }
 
-func TestConvertKnownTeraBytesPerSecondToBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBitsPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibitsPerSecond(71.3), 66403.29957008, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 66403.29957008, TeraBitsPerSecond.ToGibibitsPerSecond(71.3));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibitsPerSecond(55.55), 51734.96901989, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 51734.96901989, TeraBitsPerSecond.ToGibibitsPerSecond(55.55));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibitsPerSecond(333.0), 310130.417347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 310130.417347, TeraBitsPerSecond.ToGibibitsPerSecond(333.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibitsPerSecond(7.89), 7.175913196988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.175913196988, TeraBitsPerSecond.ToTebibitsPerSecond(7.89));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibitsPerSecond(25.0), 22.73736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22.73736754432, TeraBitsPerSecond.ToTebibitsPerSecond(25.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibitsPerSecond(333.0), 302.8617356904, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 302.8617356904, TeraBitsPerSecond.ToTebibitsPerSecond(333.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibitsPerSecond(5080.0), 4.511946372077, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.511946372077, TeraBitsPerSecond.ToPebibitsPerSecond(5080.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibitsPerSecond(9876.0), 8.771650072958, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.771650072958, TeraBitsPerSecond.ToPebibitsPerSecond(9876.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibitsPerSecond(1200.0), 1.06581410364, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.06581410364, TeraBitsPerSecond.ToPebibitsPerSecond(1200.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToKibibytesPerSecond(0.0081), 988769.53125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 988769.53125, TeraBitsPerSecond.ToKibibytesPerSecond(0.0081));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToKibibytesPerSecond(0.007), 854492.1875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 854492.1875, TeraBitsPerSecond.ToKibibytesPerSecond(0.007));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToKibibytesPerSecond(0.0017), 207519.53125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 207519.53125, TeraBitsPerSecond.ToKibibytesPerSecond(0.0017));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToMebibytesPerSecond(0.9876), 117731.0943604, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 117731.0943604, TeraBitsPerSecond.ToMebibytesPerSecond(0.9876));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToMebibytesPerSecond(1.999), 238299.369812, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 238299.369812, TeraBitsPerSecond.ToMebibytesPerSecond(1.999));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToMebibytesPerSecond(0.7), 83446.50268555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 83446.50268555, TeraBitsPerSecond.ToMebibytesPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibytesPerSecond(90.9), 10582.15275407, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 10582.15275407, TeraBitsPerSecond.ToGibibytesPerSecond(90.9));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibytesPerSecond(150.0), 17462.29827404, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 17462.29827404, TeraBitsPerSecond.ToGibibytesPerSecond(150.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToGibibytesPerSecond(7.89), 918.5168892145, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 918.5168892145, TeraBitsPerSecond.ToGibibytesPerSecond(7.89));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibytesPerSecond(33.0), 3.751665644813, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.751665644813, TeraBitsPerSecond.ToTebibytesPerSecond(33.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibytesPerSecond(98.76), 11.22771209339, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.22771209339, TeraBitsPerSecond.ToTebibytesPerSecond(98.76));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToTebibytesPerSecond(17.0), 1.932676241267, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.932676241267, TeraBitsPerSecond.ToTebibytesPerSecond(17.0));
+    }
+}
+
+func TestConvertKnownTeraBitsPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibytesPerSecond(81250.0), 9.020562075079, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.020562075079, TeraBitsPerSecond.ToPebibytesPerSecond(81250.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibytesPerSecond(33000.0), 3.663735981263, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.663735981263, TeraBitsPerSecond.ToPebibytesPerSecond(33000.0));
+    }
+    if !cmp.Equal(TeraBitsPerSecond.ToPebibytesPerSecond(17000.0), 1.887379141863, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.887379141863, TeraBitsPerSecond.ToPebibytesPerSecond(17000.0));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToBitsPerSecond(0.00008), 640000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 640000000.0, TeraBytesPerSecond.ToBitsPerSecond(0.00008));
     }
@@ -1231,7 +4831,7 @@ func TestConvertKnownTeraBytesPerSecondToBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToKiloBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToKiloBitsPerSecond(0.009), 72000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 72000000.0, TeraBytesPerSecond.ToKiloBitsPerSecond(0.009));
     }
@@ -1243,7 +4843,7 @@ func TestConvertKnownTeraBytesPerSecondToKiloBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToMegaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToMegaBitsPerSecond(0.005), 40000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 40000.0, TeraBytesPerSecond.ToMegaBitsPerSecond(0.005));
     }
@@ -1255,19 +4855,19 @@ func TestConvertKnownTeraBytesPerSecondToMegaBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToGigaBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToGigaBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToGigaBitsPerSecond(0.008), 64.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 64.0, TeraBytesPerSecond.ToGigaBitsPerSecond(0.008));
     }
-    if !cmp.Equal(TeraBytesPerSecond.ToGigaBitsPerSecond(3e-7), 0.0024, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.0024, TeraBytesPerSecond.ToGigaBitsPerSecond(3e-7));
+    if !cmp.Equal(TeraBytesPerSecond.ToGigaBitsPerSecond(3.0e-7), 0.0024, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 0.0024, TeraBytesPerSecond.ToGigaBitsPerSecond(3.0e-7));
     }
     if !cmp.Equal(TeraBytesPerSecond.ToGigaBitsPerSecond(0.00023), 1.84, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.84, TeraBytesPerSecond.ToGigaBitsPerSecond(0.00023));
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToTeraBitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToTeraBitsPerSecond(5.0), 40.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 40.0, TeraBytesPerSecond.ToTeraBitsPerSecond(5.0));
     }
@@ -1279,7 +4879,19 @@ func TestConvertKnownTeraBytesPerSecondToTeraBitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToPetaBitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBitsPerSecond(700.0), 5.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.6, TeraBytesPerSecond.ToPetaBitsPerSecond(700.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBitsPerSecond(1234.0), 9.872, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.872, TeraBytesPerSecond.ToPetaBitsPerSecond(1234.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBitsPerSecond(199.9), 1.5992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.5992, TeraBytesPerSecond.ToPetaBitsPerSecond(199.9));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToKiloBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToKiloBytesPerSecond(0.0009), 900000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900000.0, TeraBytesPerSecond.ToKiloBytesPerSecond(0.0009));
     }
@@ -1291,19 +4903,19 @@ func TestConvertKnownTeraBytesPerSecondToKiloBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToMegaBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToMegaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToMegaBytesPerSecond(0.009), 9000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000.0, TeraBytesPerSecond.ToMegaBytesPerSecond(0.009));
     }
     if !cmp.Equal(TeraBytesPerSecond.ToMegaBytesPerSecond(0.234), 234000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 234000.0, TeraBytesPerSecond.ToMegaBytesPerSecond(0.234));
     }
-    if !cmp.Equal(TeraBytesPerSecond.ToMegaBytesPerSecond(2.0), 2e+6, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 2e+6, TeraBytesPerSecond.ToMegaBytesPerSecond(2.0));
+    if !cmp.Equal(TeraBytesPerSecond.ToMegaBytesPerSecond(2.0), 2.0e+6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.0e+6, TeraBytesPerSecond.ToMegaBytesPerSecond(2.0));
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToGigaBytesPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToGigaBytesPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToGigaBytesPerSecond(2.7), 2700.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2700.0, TeraBytesPerSecond.ToGigaBytesPerSecond(2.7));
     }
@@ -1315,7 +4927,19 @@ func TestConvertKnownTeraBytesPerSecondToGigaBytesPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToKibibitsPerSecond(t * testing.T) {
+func TestConvertKnownTeraBytesPerSecondToPetaBytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBytesPerSecond(4500.0), 4.5, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.5, TeraBytesPerSecond.ToPetaBytesPerSecond(4500.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBytesPerSecond(1700.0), 1.7, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.7, TeraBytesPerSecond.ToPetaBytesPerSecond(1700.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPetaBytesPerSecond(8125.0), 8.125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.125, TeraBytesPerSecond.ToPetaBytesPerSecond(8125.0));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToKibibitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToKibibitsPerSecond(0.0009), 7031250.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7031250.0, TeraBytesPerSecond.ToKibibitsPerSecond(0.0009));
     }
@@ -1327,15 +4951,111 @@ func TestConvertKnownTeraBytesPerSecondToKibibitsPerSecond(t * testing.T) {
     }
 }
 
-func TestConvertKnownTeraBytesPerSecondToMebibitsPerSecond(t * testing.T) {
-    if !cmp.Equal(TeraBytesPerSecond.ToMebibitsPerSecond(0.01), 76293.95, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 76293.95, TeraBytesPerSecond.ToMebibitsPerSecond(0.01));
-    }
+func TestConvertKnownTeraBytesPerSecondToMebibitsPerSecond(t *testing.T) {
     if !cmp.Equal(TeraBytesPerSecond.ToMebibitsPerSecond(0.008), 61035.156, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 61035.156, TeraBytesPerSecond.ToMebibitsPerSecond(0.008));
     }
     if !cmp.Equal(TeraBytesPerSecond.ToMebibitsPerSecond(2.0), 15258789.0625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15258789.0625, TeraBytesPerSecond.ToMebibitsPerSecond(2.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToMebibitsPerSecond(0.0508), 387573.2421875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 387573.2421875, TeraBytesPerSecond.ToMebibitsPerSecond(0.0508));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToGibibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibitsPerSecond(19.99), 148937.1061325, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 148937.1061325, TeraBytesPerSecond.ToGibibitsPerSecond(19.99));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibitsPerSecond(3.3), 24586.91596985, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24586.91596985, TeraBytesPerSecond.ToGibibitsPerSecond(3.3));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibitsPerSecond(90.9), 677257.7762604, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 677257.7762604, TeraBytesPerSecond.ToGibibitsPerSecond(90.9));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToTebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibitsPerSecond(812.5), 5911.715561524, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5911.715561524, TeraBytesPerSecond.ToTebibitsPerSecond(812.5));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibitsPerSecond(3.3), 24.01066012681, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 24.01066012681, TeraBytesPerSecond.ToTebibitsPerSecond(3.3));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibitsPerSecond(4.5), 32.74180926383, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 32.74180926383, TeraBytesPerSecond.ToTebibitsPerSecond(4.5));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToPebibitsPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibitsPerSecond(508.0), 3.609557097661, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.609557097661, TeraBytesPerSecond.ToPebibitsPerSecond(508.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibitsPerSecond(199.9), 1.420374928784, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.420374928784, TeraBytesPerSecond.ToPebibitsPerSecond(199.9));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibitsPerSecond(250.0), 1.7763568394, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.7763568394, TeraBytesPerSecond.ToPebibitsPerSecond(250.0));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToKibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToKibibytesPerSecond(0.00064), 625000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 625000.0, TeraBytesPerSecond.ToKibibytesPerSecond(0.00064));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToKibibytesPerSecond(0.000366), 357421.875, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 357421.875, TeraBytesPerSecond.ToKibibytesPerSecond(0.000366));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToKibibytesPerSecond(0.00025), 244140.625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 244140.625, TeraBytesPerSecond.ToKibibytesPerSecond(0.00025));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToMebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToMebibytesPerSecond(0.15), 143051.1474609, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 143051.1474609, TeraBytesPerSecond.ToMebibytesPerSecond(0.15));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToMebibytesPerSecond(0.8125), 774860.3820801, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 774860.3820801, TeraBytesPerSecond.ToMebibytesPerSecond(0.8125));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToMebibytesPerSecond(0.25), 238418.5791016, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 238418.5791016, TeraBytesPerSecond.ToMebibytesPerSecond(0.25));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToGibibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibytesPerSecond(7.89), 7348.135113716, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7348.135113716, TeraBytesPerSecond.ToGibibytesPerSecond(7.89));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibytesPerSecond(25.0), 23283.06436539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 23283.06436539, TeraBytesPerSecond.ToGibibytesPerSecond(25.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToGibibytesPerSecond(0.7), 651.9258022308, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 651.9258022308, TeraBytesPerSecond.ToGibibytesPerSecond(0.7));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToTebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibytesPerSecond(19.99), 18.18079908844, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 18.18079908844, TeraBytesPerSecond.ToTebibytesPerSecond(19.99));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibytesPerSecond(55.55), 50.52243068349, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 50.52243068349, TeraBytesPerSecond.ToTebibytesPerSecond(55.55));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToTebibytesPerSecond(25.0), 22.73736754432, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22.73736754432, TeraBytesPerSecond.ToTebibytesPerSecond(25.0));
+    }
+}
+
+func TestConvertKnownTeraBytesPerSecondToPebibytesPerSecond(t *testing.T) {
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibytesPerSecond(3300.0), 2.93098878501, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.93098878501, TeraBytesPerSecond.ToPebibytesPerSecond(3300.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibytesPerSecond(5555.0), 4.933831121434, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.933831121434, TeraBytesPerSecond.ToPebibytesPerSecond(5555.0));
+    }
+    if !cmp.Equal(TeraBytesPerSecond.ToPebibytesPerSecond(8125.0), 7.216449660064, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.216449660064, TeraBytesPerSecond.ToPebibytesPerSecond(8125.0));
     }
 }
 

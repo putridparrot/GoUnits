@@ -21,6 +21,14 @@ func (value Dynes) ToPoundals() float64 {
 func (value Dynes) ToKilogramforce() float64 { 
 	return float64(value / 980665.0)
 }
+// ToPoundsForce converts the supplied Dynes value to Pounds Force
+func (value Dynes) ToPoundsForce() float64 { 
+	return float64(value / 444822.16152605)
+}
+// ToKilonewtons converts the supplied Dynes value to Kilonewtons
+func (value Dynes) ToKilonewtons() float64 { 
+	return float64(value / 1.0e+8)
+}
 
 // Kilogramforce (Kilogram-force) conversion functions
 type Kilogramforce float64
@@ -36,6 +44,38 @@ func (value Kilogramforce) ToDynes() float64 {
 // ToPoundals converts the supplied Kilogram-force value to Poundals
 func (value Kilogramforce) ToPoundals() float64 { 
 	return float64(value * 70.93163528397)
+}
+// ToPoundsForce converts the supplied Kilogram-force value to Pounds Force
+func (value Kilogramforce) ToPoundsForce() float64 { 
+	return float64(value / 0.45359237)
+}
+// ToKilonewtons converts the supplied Kilogram-force value to Kilonewtons
+func (value Kilogramforce) ToKilonewtons() float64 { 
+	return float64(value * 0.00980665)
+}
+
+// Kilonewtons (Kilonewtons) conversion functions
+type Kilonewtons float64
+
+// ToNewtons converts the supplied Kilonewtons value to Newtons
+func (value Kilonewtons) ToNewtons() float64 { 
+	return float64(value * 1000.0)
+}
+// ToDynes converts the supplied Kilonewtons value to Dynes
+func (value Kilonewtons) ToDynes() float64 { 
+	return float64(value * 1.0e+8)
+}
+// ToPoundals converts the supplied Kilonewtons value to Poundals
+func (value Kilonewtons) ToPoundals() float64 { 
+	return float64(value / 0.000138254954376)
+}
+// ToKilogramforce converts the supplied Kilonewtons value to Kilogram-force
+func (value Kilonewtons) ToKilogramforce() float64 { 
+	return float64(value / 0.00980665)
+}
+// ToPoundsForce converts the supplied Kilonewtons value to Pounds Force
+func (value Kilonewtons) ToPoundsForce() float64 { 
+	return float64(value / 0.0044482216152605)
 }
 
 // Newtons (Newtons) conversion functions
@@ -53,6 +93,14 @@ func (value Newtons) ToPoundals() float64 {
 func (value Newtons) ToKilogramforce() float64 { 
 	return float64(value / 9.80665)
 }
+// ToPoundsForce converts the supplied Newtons value to Pounds Force
+func (value Newtons) ToPoundsForce() float64 { 
+	return float64(value / 4.4482216152605)
+}
+// ToKilonewtons converts the supplied Newtons value to Kilonewtons
+func (value Newtons) ToKilonewtons() float64 { 
+	return float64(value / 1000.0)
+}
 
 // Poundals (Poundals) conversion functions
 type Poundals float64
@@ -68,4 +116,36 @@ func (value Poundals) ToDynes() float64 {
 // ToKilogramforce converts the supplied Poundals value to Kilogram-force
 func (value Poundals) ToKilogramforce() float64 { 
 	return float64(value / 70.93163528397)
+}
+// ToPoundsForce converts the supplied Poundals value to Pounds Force
+func (value Poundals) ToPoundsForce() float64 { 
+	return float64(value / 32.174048556430446)
+}
+// ToKilonewtons converts the supplied Poundals value to Kilonewtons
+func (value Poundals) ToKilonewtons() float64 { 
+	return float64(value * 0.000138254954376)
+}
+
+// PoundsForce (Pounds Force) conversion functions
+type PoundsForce float64
+
+// ToNewtons converts the supplied Pounds Force value to Newtons
+func (value PoundsForce) ToNewtons() float64 { 
+	return float64(value * 4.4482216152605)
+}
+// ToDynes converts the supplied Pounds Force value to Dynes
+func (value PoundsForce) ToDynes() float64 { 
+	return float64(value * 444822.16152605)
+}
+// ToPoundals converts the supplied Pounds Force value to Poundals
+func (value PoundsForce) ToPoundals() float64 { 
+	return float64(value * 32.174048556430446)
+}
+// ToKilogramforce converts the supplied Pounds Force value to Kilogram-force
+func (value PoundsForce) ToKilogramforce() float64 { 
+	return float64(value * 0.45359237)
+}
+// ToKilonewtons converts the supplied Pounds Force value to Kilonewtons
+func (value PoundsForce) ToKilonewtons() float64 { 
+	return float64(value * 0.0044482216152605)
 }

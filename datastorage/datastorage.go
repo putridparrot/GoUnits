@@ -13,40 +13,348 @@ type Bits float64
 func (value Bits) ToKilobits() float64 { 
 	return float64(value / 1000.0)
 }
+// ToKibibits converts the supplied Bits value to Kibibits
+func (value Bits) ToKibibits() float64 { 
+	return float64(value / 1024.0)
+}
 // ToMegabits converts the supplied Bits value to Megabits
 func (value Bits) ToMegabits() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToMebibits converts the supplied Bits value to Mebibits
+func (value Bits) ToMebibits() float64 { 
+	return float64(value / 1048576.0)
 }
 // ToGigabits converts the supplied Bits value to Gigabits
 func (value Bits) ToGigabits() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
+}
+// ToGibibits converts the supplied Bits value to Gibibits
+func (value Bits) ToGibibits() float64 { 
+	return float64(value / 1073741824.0)
 }
 // ToTerabits converts the supplied Bits value to Terabits
 func (value Bits) ToTerabits() float64 { 
-	return float64(value / 1e+12)
+	return float64(value / 1.0e+12)
+}
+// ToTebibits converts the supplied Bits value to Tebibits
+func (value Bits) ToTebibits() float64 { 
+	return float64(value / 1099511627776.0)
+}
+// ToPetabits converts the supplied Bits value to Petabits
+func (value Bits) ToPetabits() float64 { 
+	return float64(value / 1.0e+15)
+}
+// ToPebibits converts the supplied Bits value to Pebibits
+func (value Bits) ToPebibits() float64 { 
+	return float64(value / 1125899906842624.0)
+}
+// ToBytes converts the supplied Bits value to Bytes
+func (value Bits) ToBytes() float64 { 
+	return float64(value / 8.0)
 }
 // ToKilobytes converts the supplied Bits value to Kilobytes
 func (value Bits) ToKilobytes() float64 { 
 	return float64(value / 8000.0)
 }
+// ToKibibytes converts the supplied Bits value to Kibibytes
+func (value Bits) ToKibibytes() float64 { 
+	return float64(value / 8192.0)
+}
 // ToMegabytes converts the supplied Bits value to Megabytes
 func (value Bits) ToMegabytes() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
+}
+// ToMebibytes converts the supplied Bits value to Mebibytes
+func (value Bits) ToMebibytes() float64 { 
+	return float64(value / 8388608.0)
 }
 // ToGigabytes converts the supplied Bits value to Gigabytes
 func (value Bits) ToGigabytes() float64 { 
-	return float64(value / 8e+9)
+	return float64(value / 8.0e+9)
+}
+// ToGibibytes converts the supplied Bits value to Gibibytes
+func (value Bits) ToGibibytes() float64 { 
+	return float64(value / 8589934592.0)
 }
 // ToTerabytes converts the supplied Bits value to Terabytes
 func (value Bits) ToTerabytes() float64 { 
-	return float64(value / 8e+12)
+	return float64(value / 8.0e+12)
 }
-// ToKibibits converts the supplied Bits value to Kibibits
-func (value Bits) ToKibibits() float64 { 
+// ToTebibytes converts the supplied Bits value to Tebibytes
+func (value Bits) ToTebibytes() float64 { 
+	return float64(value / 8796093022208.0)
+}
+// ToPetabytes converts the supplied Bits value to Petabytes
+func (value Bits) ToPetabytes() float64 { 
+	return float64(value / 8.0e+15)
+}
+// ToPebibytes converts the supplied Bits value to Pebibytes
+func (value Bits) ToPebibytes() float64 { 
+	return float64(value / 9007199254740992.0)
+}
+
+// Bytes (Bytes) conversion functions
+type Bytes float64
+
+// ToBits converts the supplied Bytes value to Bits
+func (value Bytes) ToBits() float64 { 
+	return float64(value * 8.0)
+}
+// ToKilobits converts the supplied Bytes value to Kilobits
+func (value Bytes) ToKilobits() float64 { 
+	return float64(value / 125.0)
+}
+// ToKibibits converts the supplied Bytes value to Kibibits
+func (value Bytes) ToKibibits() float64 { 
+	return float64(value / 128.0)
+}
+// ToMegabits converts the supplied Bytes value to Megabits
+func (value Bytes) ToMegabits() float64 { 
+	return float64(value / 125000.0)
+}
+// ToMebibits converts the supplied Bytes value to Mebibits
+func (value Bytes) ToMebibits() float64 { 
+	return float64(value / 131072.0)
+}
+// ToGigabits converts the supplied Bytes value to Gigabits
+func (value Bytes) ToGigabits() float64 { 
+	return float64(value / 1.25e+8)
+}
+// ToGibibits converts the supplied Bytes value to Gibibits
+func (value Bytes) ToGibibits() float64 { 
+	return float64(value / 134217728.0)
+}
+// ToTerabits converts the supplied Bytes value to Terabits
+func (value Bytes) ToTerabits() float64 { 
+	return float64(value / 1.25e+11)
+}
+// ToTebibits converts the supplied Bytes value to Tebibits
+func (value Bytes) ToTebibits() float64 { 
+	return float64(value / 137438953472.0)
+}
+// ToPetabits converts the supplied Bytes value to Petabits
+func (value Bytes) ToPetabits() float64 { 
+	return float64(value / 1.25e+14)
+}
+// ToPebibits converts the supplied Bytes value to Pebibits
+func (value Bytes) ToPebibits() float64 { 
+	return float64(value / 140737488355328.0)
+}
+// ToKilobytes converts the supplied Bytes value to Kilobytes
+func (value Bytes) ToKilobytes() float64 { 
+	return float64(value / 1000.0)
+}
+// ToKibibytes converts the supplied Bytes value to Kibibytes
+func (value Bytes) ToKibibytes() float64 { 
 	return float64(value / 1024.0)
 }
-// ToMebibits converts the supplied Bits value to Mebibits
-func (value Bits) ToMebibits() float64 { 
+// ToMegabytes converts the supplied Bytes value to Megabytes
+func (value Bytes) ToMegabytes() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToMebibytes converts the supplied Bytes value to Mebibytes
+func (value Bytes) ToMebibytes() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToGigabytes converts the supplied Bytes value to Gigabytes
+func (value Bytes) ToGigabytes() float64 { 
+	return float64(value / 1.0e+9)
+}
+// ToGibibytes converts the supplied Bytes value to Gibibytes
+func (value Bytes) ToGibibytes() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToTerabytes converts the supplied Bytes value to Terabytes
+func (value Bytes) ToTerabytes() float64 { 
+	return float64(value / 1.0e+12)
+}
+// ToTebibytes converts the supplied Bytes value to Tebibytes
+func (value Bytes) ToTebibytes() float64 { 
+	return float64(value / 1099511627776.0)
+}
+// ToPetabytes converts the supplied Bytes value to Petabytes
+func (value Bytes) ToPetabytes() float64 { 
+	return float64(value / 1.0e+15)
+}
+// ToPebibytes converts the supplied Bytes value to Pebibytes
+func (value Bytes) ToPebibytes() float64 { 
+	return float64(value / 1125899906842624.0)
+}
+
+// Gibibits (Gibibits) conversion functions
+type Gibibits float64
+
+// ToBits converts the supplied Gibibits value to Bits
+func (value Gibibits) ToBits() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToKilobits converts the supplied Gibibits value to Kilobits
+func (value Gibibits) ToKilobits() float64 { 
+	return float64(value * 1073741.824)
+}
+// ToKibibits converts the supplied Gibibits value to Kibibits
+func (value Gibibits) ToKibibits() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToMegabits converts the supplied Gibibits value to Megabits
+func (value Gibibits) ToMegabits() float64 { 
+	return float64(value * 1073.741824)
+}
+// ToMebibits converts the supplied Gibibits value to Mebibits
+func (value Gibibits) ToMebibits() float64 { 
+	return float64(value * 1024.0)
+}
+// ToGigabits converts the supplied Gibibits value to Gigabits
+func (value Gibibits) ToGigabits() float64 { 
+	return float64(value * 1.073741824)
+}
+// ToTerabits converts the supplied Gibibits value to Terabits
+func (value Gibibits) ToTerabits() float64 { 
+	return float64(value * 0.001073741824)
+}
+// ToTebibits converts the supplied Gibibits value to Tebibits
+func (value Gibibits) ToTebibits() float64 { 
+	return float64(value / 1024.0)
+}
+// ToPetabits converts the supplied Gibibits value to Petabits
+func (value Gibibits) ToPetabits() float64 { 
+	return float64(value * 0.000001073741824)
+}
+// ToPebibits converts the supplied Gibibits value to Pebibits
+func (value Gibibits) ToPebibits() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToBytes converts the supplied Gibibits value to Bytes
+func (value Gibibits) ToBytes() float64 { 
+	return float64(value * 134217728.0)
+}
+// ToKilobytes converts the supplied Gibibits value to Kilobytes
+func (value Gibibits) ToKilobytes() float64 { 
+	return float64(value * 134217.728)
+}
+// ToKibibytes converts the supplied Gibibits value to Kibibytes
+func (value Gibibits) ToKibibytes() float64 { 
+	return float64(value * 131072.0)
+}
+// ToMegabytes converts the supplied Gibibits value to Megabytes
+func (value Gibibits) ToMegabytes() float64 { 
+	return float64(value * 134.217728)
+}
+// ToMebibytes converts the supplied Gibibits value to Mebibytes
+func (value Gibibits) ToMebibytes() float64 { 
+	return float64(value * 128.0)
+}
+// ToGigabytes converts the supplied Gibibits value to Gigabytes
+func (value Gibibits) ToGigabytes() float64 { 
+	return float64(value * 0.134217728)
+}
+// ToGibibytes converts the supplied Gibibits value to Gibibytes
+func (value Gibibits) ToGibibytes() float64 { 
+	return float64(value / 8.0)
+}
+// ToTerabytes converts the supplied Gibibits value to Terabytes
+func (value Gibibits) ToTerabytes() float64 { 
+	return float64(value * 0.000134217728)
+}
+// ToTebibytes converts the supplied Gibibits value to Tebibytes
+func (value Gibibits) ToTebibytes() float64 { 
+	return float64(value / 8192.0)
+}
+// ToPetabytes converts the supplied Gibibits value to Petabytes
+func (value Gibibits) ToPetabytes() float64 { 
+	return float64(value * 1.34217728e-7)
+}
+// ToPebibytes converts the supplied Gibibits value to Pebibytes
+func (value Gibibits) ToPebibytes() float64 { 
+	return float64(value / 8388608.0)
+}
+
+// Gibibytes (Gibibytes) conversion functions
+type Gibibytes float64
+
+// ToBits converts the supplied Gibibytes value to Bits
+func (value Gibibytes) ToBits() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToKilobits converts the supplied Gibibytes value to Kilobits
+func (value Gibibytes) ToKilobits() float64 { 
+	return float64(value * 8589934.592)
+}
+// ToKibibits converts the supplied Gibibytes value to Kibibits
+func (value Gibibytes) ToKibibits() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToMegabits converts the supplied Gibibytes value to Megabits
+func (value Gibibytes) ToMegabits() float64 { 
+	return float64(value * 8589.934592)
+}
+// ToMebibits converts the supplied Gibibytes value to Mebibits
+func (value Gibibytes) ToMebibits() float64 { 
+	return float64(value * 8192.0)
+}
+// ToGigabits converts the supplied Gibibytes value to Gigabits
+func (value Gibibytes) ToGigabits() float64 { 
+	return float64(value * 8.589934592)
+}
+// ToGibibits converts the supplied Gibibytes value to Gibibits
+func (value Gibibytes) ToGibibits() float64 { 
+	return float64(value * 8.0)
+}
+// ToTerabits converts the supplied Gibibytes value to Terabits
+func (value Gibibytes) ToTerabits() float64 { 
+	return float64(value * 0.008589934592)
+}
+// ToTebibits converts the supplied Gibibytes value to Tebibits
+func (value Gibibytes) ToTebibits() float64 { 
+	return float64(value / 128.0)
+}
+// ToPetabits converts the supplied Gibibytes value to Petabits
+func (value Gibibytes) ToPetabits() float64 { 
+	return float64(value * 0.000008589934592)
+}
+// ToPebibits converts the supplied Gibibytes value to Pebibits
+func (value Gibibytes) ToPebibits() float64 { 
+	return float64(value / 131072.0)
+}
+// ToBytes converts the supplied Gibibytes value to Bytes
+func (value Gibibytes) ToBytes() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToKilobytes converts the supplied Gibibytes value to Kilobytes
+func (value Gibibytes) ToKilobytes() float64 { 
+	return float64(value * 1073741.824)
+}
+// ToKibibytes converts the supplied Gibibytes value to Kibibytes
+func (value Gibibytes) ToKibibytes() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToMegabytes converts the supplied Gibibytes value to Megabytes
+func (value Gibibytes) ToMegabytes() float64 { 
+	return float64(value * 1073.741824)
+}
+// ToMebibytes converts the supplied Gibibytes value to Mebibytes
+func (value Gibibytes) ToMebibytes() float64 { 
+	return float64(value * 1024.0)
+}
+// ToGigabytes converts the supplied Gibibytes value to Gigabytes
+func (value Gibibytes) ToGigabytes() float64 { 
+	return float64(value * 1.073741824)
+}
+// ToTerabytes converts the supplied Gibibytes value to Terabytes
+func (value Gibibytes) ToTerabytes() float64 { 
+	return float64(value * 0.001073741824)
+}
+// ToTebibytes converts the supplied Gibibytes value to Tebibytes
+func (value Gibibytes) ToTebibytes() float64 { 
+	return float64(value / 1024.0)
+}
+// ToPetabytes converts the supplied Gibibytes value to Petabytes
+func (value Gibibytes) ToPetabytes() float64 { 
+	return float64(value * 0.000001073741824)
+}
+// ToPebibytes converts the supplied Gibibytes value to Pebibytes
+func (value Gibibytes) ToPebibytes() float64 { 
 	return float64(value / 1048576.0)
 }
 
@@ -55,43 +363,87 @@ type Gigabits float64
 
 // ToBits converts the supplied Gigabits value to Bits
 func (value Gigabits) ToBits() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToKilobits converts the supplied Gigabits value to Kilobits
 func (value Gigabits) ToKilobits() float64 { 
-	return float64(value * 1e+6)
-}
-// ToMegabits converts the supplied Gigabits value to Megabits
-func (value Gigabits) ToMegabits() float64 { 
-	return float64(value * 1000.0)
-}
-// ToTerabits converts the supplied Gigabits value to Terabits
-func (value Gigabits) ToTerabits() float64 { 
-	return float64(value / 1000.0)
-}
-// ToKilobytes converts the supplied Gigabits value to Kilobytes
-func (value Gigabits) ToKilobytes() float64 { 
-	return float64(value * 125000.0)
-}
-// ToMegabytes converts the supplied Gigabits value to Megabytes
-func (value Gigabits) ToMegabytes() float64 { 
-	return float64(value * 125.0)
-}
-// ToGigabytes converts the supplied Gigabits value to Gigabytes
-func (value Gigabits) ToGigabytes() float64 { 
-	return float64(value / 8.0)
-}
-// ToTerabytes converts the supplied Gigabits value to Terabytes
-func (value Gigabits) ToTerabytes() float64 { 
-	return float64(value / 8000.0)
+	return float64(value * 1.0e+6)
 }
 // ToKibibits converts the supplied Gigabits value to Kibibits
 func (value Gigabits) ToKibibits() float64 { 
 	return float64(value * 976562.5)
 }
+// ToMegabits converts the supplied Gigabits value to Megabits
+func (value Gigabits) ToMegabits() float64 { 
+	return float64(value * 1000.0)
+}
 // ToMebibits converts the supplied Gigabits value to Mebibits
 func (value Gigabits) ToMebibits() float64 { 
 	return float64(value * 953.67431640625)
+}
+// ToGibibits converts the supplied Gigabits value to Gibibits
+func (value Gigabits) ToGibibits() float64 { 
+	return float64(value / 1.073741824)
+}
+// ToTerabits converts the supplied Gigabits value to Terabits
+func (value Gigabits) ToTerabits() float64 { 
+	return float64(value / 1000.0)
+}
+// ToTebibits converts the supplied Gigabits value to Tebibits
+func (value Gigabits) ToTebibits() float64 { 
+	return float64(value / 1099.511627776)
+}
+// ToPetabits converts the supplied Gigabits value to Petabits
+func (value Gigabits) ToPetabits() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToPebibits converts the supplied Gigabits value to Pebibits
+func (value Gigabits) ToPebibits() float64 { 
+	return float64(value / 1125899.906842624)
+}
+// ToBytes converts the supplied Gigabits value to Bytes
+func (value Gigabits) ToBytes() float64 { 
+	return float64(value * 1.25e+8)
+}
+// ToKilobytes converts the supplied Gigabits value to Kilobytes
+func (value Gigabits) ToKilobytes() float64 { 
+	return float64(value * 125000.0)
+}
+// ToKibibytes converts the supplied Gigabits value to Kibibytes
+func (value Gigabits) ToKibibytes() float64 { 
+	return float64(value / 0.000008192)
+}
+// ToMegabytes converts the supplied Gigabits value to Megabytes
+func (value Gigabits) ToMegabytes() float64 { 
+	return float64(value * 125.0)
+}
+// ToMebibytes converts the supplied Gigabits value to Mebibytes
+func (value Gigabits) ToMebibytes() float64 { 
+	return float64(value / 0.008388608)
+}
+// ToGigabytes converts the supplied Gigabits value to Gigabytes
+func (value Gigabits) ToGigabytes() float64 { 
+	return float64(value / 8.0)
+}
+// ToGibibytes converts the supplied Gigabits value to Gibibytes
+func (value Gigabits) ToGibibytes() float64 { 
+	return float64(value / 8.589934592)
+}
+// ToTerabytes converts the supplied Gigabits value to Terabytes
+func (value Gigabits) ToTerabytes() float64 { 
+	return float64(value / 8000.0)
+}
+// ToTebibytes converts the supplied Gigabits value to Tebibytes
+func (value Gigabits) ToTebibytes() float64 { 
+	return float64(value / 8796.093022208)
+}
+// ToPetabytes converts the supplied Gigabits value to Petabytes
+func (value Gigabits) ToPetabytes() float64 { 
+	return float64(value / 8.0e+6)
+}
+// ToPebibytes converts the supplied Gigabits value to Pebibytes
+func (value Gigabits) ToPebibytes() float64 { 
+	return float64(value / 9007199.254740992)
 }
 
 // Gigabytes (Gigabytes) conversion functions
@@ -99,43 +451,87 @@ type Gigabytes float64
 
 // ToBits converts the supplied Gigabytes value to Bits
 func (value Gigabytes) ToBits() float64 { 
-	return float64(value * 8e+9)
+	return float64(value * 8.0e+9)
 }
 // ToKilobits converts the supplied Gigabytes value to Kilobits
 func (value Gigabytes) ToKilobits() float64 { 
-	return float64(value * 8e+6)
-}
-// ToMegabits converts the supplied Gigabytes value to Megabits
-func (value Gigabytes) ToMegabits() float64 { 
-	return float64(value * 8000.0)
-}
-// ToGigabits converts the supplied Gigabytes value to Gigabits
-func (value Gigabytes) ToGigabits() float64 { 
-	return float64(value * 8.0)
-}
-// ToTerabits converts the supplied Gigabytes value to Terabits
-func (value Gigabytes) ToTerabits() float64 { 
-	return float64(value / 125.0)
-}
-// ToKilobytes converts the supplied Gigabytes value to Kilobytes
-func (value Gigabytes) ToKilobytes() float64 { 
-	return float64(value * 1e+6)
-}
-// ToMegabytes converts the supplied Gigabytes value to Megabytes
-func (value Gigabytes) ToMegabytes() float64 { 
-	return float64(value * 1000.0)
-}
-// ToTerabytes converts the supplied Gigabytes value to Terabytes
-func (value Gigabytes) ToTerabytes() float64 { 
-	return float64(value / 1000.0)
+	return float64(value * 8.0e+6)
 }
 // ToKibibits converts the supplied Gigabytes value to Kibibits
 func (value Gigabytes) ToKibibits() float64 { 
 	return float64(value * 7812500.0)
 }
+// ToMegabits converts the supplied Gigabytes value to Megabits
+func (value Gigabytes) ToMegabits() float64 { 
+	return float64(value * 8000.0)
+}
 // ToMebibits converts the supplied Gigabytes value to Mebibits
 func (value Gigabytes) ToMebibits() float64 { 
-	return float64(value * 7629.39)
+	return float64(value / 0.000131072)
+}
+// ToGigabits converts the supplied Gigabytes value to Gigabits
+func (value Gigabytes) ToGigabits() float64 { 
+	return float64(value * 8.0)
+}
+// ToGibibits converts the supplied Gigabytes value to Gibibits
+func (value Gigabytes) ToGibibits() float64 { 
+	return float64(value / 0.134217728)
+}
+// ToTerabits converts the supplied Gigabytes value to Terabits
+func (value Gigabytes) ToTerabits() float64 { 
+	return float64(value / 125.0)
+}
+// ToTebibits converts the supplied Gigabytes value to Tebibits
+func (value Gigabytes) ToTebibits() float64 { 
+	return float64(value / 137.438953472)
+}
+// ToPetabits converts the supplied Gigabytes value to Petabits
+func (value Gigabytes) ToPetabits() float64 { 
+	return float64(value / 125000.0)
+}
+// ToPebibits converts the supplied Gigabytes value to Pebibits
+func (value Gigabytes) ToPebibits() float64 { 
+	return float64(value / 140737.488355328)
+}
+// ToBytes converts the supplied Gigabytes value to Bytes
+func (value Gigabytes) ToBytes() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToKilobytes converts the supplied Gigabytes value to Kilobytes
+func (value Gigabytes) ToKilobytes() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToKibibytes converts the supplied Gigabytes value to Kibibytes
+func (value Gigabytes) ToKibibytes() float64 { 
+	return float64(value / 0.000001024)
+}
+// ToMegabytes converts the supplied Gigabytes value to Megabytes
+func (value Gigabytes) ToMegabytes() float64 { 
+	return float64(value * 1000.0)
+}
+// ToMebibytes converts the supplied Gigabytes value to Mebibytes
+func (value Gigabytes) ToMebibytes() float64 { 
+	return float64(value / 0.001048576)
+}
+// ToGibibytes converts the supplied Gigabytes value to Gibibytes
+func (value Gigabytes) ToGibibytes() float64 { 
+	return float64(value / 1.073741824)
+}
+// ToTerabytes converts the supplied Gigabytes value to Terabytes
+func (value Gigabytes) ToTerabytes() float64 { 
+	return float64(value / 1000.0)
+}
+// ToTebibytes converts the supplied Gigabytes value to Tebibytes
+func (value Gigabytes) ToTebibytes() float64 { 
+	return float64(value / 1099.511627776)
+}
+// ToPetabytes converts the supplied Gigabytes value to Petabytes
+func (value Gigabytes) ToPetabytes() float64 { 
+	return float64(value / 1.0e+6)
+}
+// ToPebibytes converts the supplied Gigabytes value to Pebibytes
+func (value Gigabytes) ToPebibytes() float64 { 
+	return float64(value / 1125899.906842624)
 }
 
 // Kibibits (Kibibits) conversion functions
@@ -151,35 +547,167 @@ func (value Kibibits) ToKilobits() float64 {
 }
 // ToMegabits converts the supplied Kibibits value to Megabits
 func (value Kibibits) ToMegabits() float64 { 
-	return float64(value / 976.563)
+	return float64(value * 0.001024)
+}
+// ToMebibits converts the supplied Kibibits value to Mebibits
+func (value Kibibits) ToMebibits() float64 { 
+	return float64(value / 1024.0)
 }
 // ToGigabits converts the supplied Kibibits value to Gigabits
 func (value Kibibits) ToGigabits() float64 { 
 	return float64(value / 976562.5)
 }
+// ToGibibits converts the supplied Kibibits value to Gibibits
+func (value Kibibits) ToGibibits() float64 { 
+	return float64(value / 1048576.0)
+}
 // ToTerabits converts the supplied Kibibits value to Terabits
 func (value Kibibits) ToTerabits() float64 { 
 	return float64(value / 976562500.0)
+}
+// ToTebibits converts the supplied Kibibits value to Tebibits
+func (value Kibibits) ToTebibits() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToPetabits converts the supplied Kibibits value to Petabits
+func (value Kibibits) ToPetabits() float64 { 
+	return float64(value / 976562500000.0)
+}
+// ToPebibits converts the supplied Kibibits value to Pebibits
+func (value Kibibits) ToPebibits() float64 { 
+	return float64(value / 1099511627776.0)
+}
+// ToBytes converts the supplied Kibibits value to Bytes
+func (value Kibibits) ToBytes() float64 { 
+	return float64(value * 128.0)
 }
 // ToKilobytes converts the supplied Kibibits value to Kilobytes
 func (value Kibibits) ToKilobytes() float64 { 
 	return float64(value / 7.8125)
 }
+// ToKibibytes converts the supplied Kibibits value to Kibibytes
+func (value Kibibits) ToKibibytes() float64 { 
+	return float64(value / 8.0)
+}
 // ToMegabytes converts the supplied Kibibits value to Megabytes
 func (value Kibibits) ToMegabytes() float64 { 
 	return float64(value / 7812.5)
+}
+// ToMebibytes converts the supplied Kibibits value to Mebibytes
+func (value Kibibits) ToMebibytes() float64 { 
+	return float64(value / 8192.0)
 }
 // ToGigabytes converts the supplied Kibibits value to Gigabytes
 func (value Kibibits) ToGigabytes() float64 { 
 	return float64(value / 7812500.0)
 }
+// ToGibibytes converts the supplied Kibibits value to Gibibytes
+func (value Kibibits) ToGibibytes() float64 { 
+	return float64(value / 8388608.0)
+}
 // ToTerabytes converts the supplied Kibibits value to Terabytes
 func (value Kibibits) ToTerabytes() float64 { 
 	return float64(value / 7812500000.0)
 }
-// ToMebibits converts the supplied Kibibits value to Mebibits
-func (value Kibibits) ToMebibits() float64 { 
+// ToTebibytes converts the supplied Kibibits value to Tebibytes
+func (value Kibibits) ToTebibytes() float64 { 
+	return float64(value / 8589934592.0)
+}
+// ToPetabytes converts the supplied Kibibits value to Petabytes
+func (value Kibibits) ToPetabytes() float64 { 
+	return float64(value / 7812500000000.0)
+}
+// ToPebibytes converts the supplied Kibibits value to Pebibytes
+func (value Kibibits) ToPebibytes() float64 { 
+	return float64(value / 8796093022208.0)
+}
+
+// Kibibytes (Kibibytes) conversion functions
+type Kibibytes float64
+
+// ToBits converts the supplied Kibibytes value to Bits
+func (value Kibibytes) ToBits() float64 { 
+	return float64(value * 8192.0)
+}
+// ToKilobits converts the supplied Kibibytes value to Kilobits
+func (value Kibibytes) ToKilobits() float64 { 
+	return float64(value * 8.192)
+}
+// ToKibibits converts the supplied Kibibytes value to Kibibits
+func (value Kibibytes) ToKibibits() float64 { 
+	return float64(value * 8.0)
+}
+// ToMegabits converts the supplied Kibibytes value to Megabits
+func (value Kibibytes) ToMegabits() float64 { 
+	return float64(value * 0.008192)
+}
+// ToMebibits converts the supplied Kibibytes value to Mebibits
+func (value Kibibytes) ToMebibits() float64 { 
+	return float64(value / 128.0)
+}
+// ToGigabits converts the supplied Kibibytes value to Gigabits
+func (value Kibibytes) ToGigabits() float64 { 
+	return float64(value * 0.000008192)
+}
+// ToGibibits converts the supplied Kibibytes value to Gibibits
+func (value Kibibytes) ToGibibits() float64 { 
+	return float64(value / 131072.0)
+}
+// ToTerabits converts the supplied Kibibytes value to Terabits
+func (value Kibibytes) ToTerabits() float64 { 
+	return float64(value * 8.192e-9)
+}
+// ToTebibits converts the supplied Kibibytes value to Tebibits
+func (value Kibibytes) ToTebibits() float64 { 
+	return float64(value / 134217728.0)
+}
+// ToPetabits converts the supplied Kibibytes value to Petabits
+func (value Kibibytes) ToPetabits() float64 { 
+	return float64(value / 122070312500.0)
+}
+// ToPebibits converts the supplied Kibibytes value to Pebibits
+func (value Kibibytes) ToPebibits() float64 { 
+	return float64(value / 137438953472.0)
+}
+// ToBytes converts the supplied Kibibytes value to Bytes
+func (value Kibibytes) ToBytes() float64 { 
+	return float64(value * 1024.0)
+}
+// ToKilobytes converts the supplied Kibibytes value to Kilobytes
+func (value Kibibytes) ToKilobytes() float64 { 
+	return float64(value * 1.024)
+}
+// ToMegabytes converts the supplied Kibibytes value to Megabytes
+func (value Kibibytes) ToMegabytes() float64 { 
+	return float64(value * 0.001024)
+}
+// ToMebibytes converts the supplied Kibibytes value to Mebibytes
+func (value Kibibytes) ToMebibytes() float64 { 
 	return float64(value / 1024.0)
+}
+// ToGigabytes converts the supplied Kibibytes value to Gigabytes
+func (value Kibibytes) ToGigabytes() float64 { 
+	return float64(value * 0.000001024)
+}
+// ToGibibytes converts the supplied Kibibytes value to Gibibytes
+func (value Kibibytes) ToGibibytes() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToTerabytes converts the supplied Kibibytes value to Terabytes
+func (value Kibibytes) ToTerabytes() float64 { 
+	return float64(value / 976562500.0)
+}
+// ToTebibytes converts the supplied Kibibytes value to Tebibytes
+func (value Kibibytes) ToTebibytes() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToPetabytes converts the supplied Kibibytes value to Petabytes
+func (value Kibibytes) ToPetabytes() float64 { 
+	return float64(value / 976562500000.0)
+}
+// ToPebibytes converts the supplied Kibibytes value to Pebibytes
+func (value Kibibytes) ToPebibytes() float64 { 
+	return float64(value / 1099511627776.0)
 }
 
 // Kilobits (Kilobits) conversion functions
@@ -189,41 +717,85 @@ type Kilobits float64
 func (value Kilobits) ToBits() float64 { 
 	return float64(value * 1000.0)
 }
+// ToKibibits converts the supplied Kilobits value to Kibibits
+func (value Kilobits) ToKibibits() float64 { 
+	return float64(value / 1.024)
+}
 // ToMegabits converts the supplied Kilobits value to Megabits
 func (value Kilobits) ToMegabits() float64 { 
 	return float64(value / 1000.0)
 }
+// ToMebibits converts the supplied Kilobits value to Mebibits
+func (value Kilobits) ToMebibits() float64 { 
+	return float64(value / 1048.576)
+}
 // ToGigabits converts the supplied Kilobits value to Gigabits
 func (value Kilobits) ToGigabits() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToGibibits converts the supplied Kilobits value to Gibibits
+func (value Kilobits) ToGibibits() float64 { 
+	return float64(value / 1073741.824)
 }
 // ToTerabits converts the supplied Kilobits value to Terabits
 func (value Kilobits) ToTerabits() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
+}
+// ToTebibits converts the supplied Kilobits value to Tebibits
+func (value Kilobits) ToTebibits() float64 { 
+	return float64(value / 1099511627.776)
+}
+// ToPetabits converts the supplied Kilobits value to Petabits
+func (value Kilobits) ToPetabits() float64 { 
+	return float64(value / 1.0e+12)
+}
+// ToPebibits converts the supplied Kilobits value to Pebibits
+func (value Kilobits) ToPebibits() float64 { 
+	return float64(value / 1125899906842.624)
+}
+// ToBytes converts the supplied Kilobits value to Bytes
+func (value Kilobits) ToBytes() float64 { 
+	return float64(value * 125.0)
 }
 // ToKilobytes converts the supplied Kilobits value to Kilobytes
 func (value Kilobits) ToKilobytes() float64 { 
 	return float64(value / 8.0)
 }
+// ToKibibytes converts the supplied Kilobits value to Kibibytes
+func (value Kilobits) ToKibibytes() float64 { 
+	return float64(value / 8.192)
+}
 // ToMegabytes converts the supplied Kilobits value to Megabytes
 func (value Kilobits) ToMegabytes() float64 { 
 	return float64(value / 8000.0)
 }
+// ToMebibytes converts the supplied Kilobits value to Mebibytes
+func (value Kilobits) ToMebibytes() float64 { 
+	return float64(value / 8388.608)
+}
 // ToGigabytes converts the supplied Kilobits value to Gigabytes
 func (value Kilobits) ToGigabytes() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
+}
+// ToGibibytes converts the supplied Kilobits value to Gibibytes
+func (value Kilobits) ToGibibytes() float64 { 
+	return float64(value / 8589934.592)
 }
 // ToTerabytes converts the supplied Kilobits value to Terabytes
 func (value Kilobits) ToTerabytes() float64 { 
-	return float64(value / 8e+9)
+	return float64(value / 8.0e+9)
 }
-// ToKibibits converts the supplied Kilobits value to Kibibits
-func (value Kilobits) ToKibibits() float64 { 
-	return float64(value / 1.024)
+// ToTebibytes converts the supplied Kilobits value to Tebibytes
+func (value Kilobits) ToTebibytes() float64 { 
+	return float64(value / 8796093022.208)
 }
-// ToMebibits converts the supplied Kilobits value to Mebibits
-func (value Kilobits) ToMebibits() float64 { 
-	return float64(value / 1048.58)
+// ToPetabytes converts the supplied Kilobits value to Petabytes
+func (value Kilobits) ToPetabytes() float64 { 
+	return float64(value / 8.0e+12)
+}
+// ToPebibytes converts the supplied Kilobits value to Pebibytes
+func (value Kilobits) ToPebibytes() float64 { 
+	return float64(value / 9007199254740.992)
 }
 
 // Kilobytes (Kilobytes) conversion functions
@@ -237,37 +809,81 @@ func (value Kilobytes) ToBits() float64 {
 func (value Kilobytes) ToKilobits() float64 { 
 	return float64(value * 8.0)
 }
+// ToKibibits converts the supplied Kilobytes value to Kibibits
+func (value Kilobytes) ToKibibits() float64 { 
+	return float64(value * 7.8125)
+}
 // ToMegabits converts the supplied Kilobytes value to Megabits
 func (value Kilobytes) ToMegabits() float64 { 
 	return float64(value / 125.0)
+}
+// ToMebibits converts the supplied Kilobytes value to Mebibits
+func (value Kilobytes) ToMebibits() float64 { 
+	return float64(value / 131.072)
 }
 // ToGigabits converts the supplied Kilobytes value to Gigabits
 func (value Kilobytes) ToGigabits() float64 { 
 	return float64(value / 125000.0)
 }
+// ToGibibits converts the supplied Kilobytes value to Gibibits
+func (value Kilobytes) ToGibibits() float64 { 
+	return float64(value / 134217.728)
+}
 // ToTerabits converts the supplied Kilobytes value to Terabits
 func (value Kilobytes) ToTerabits() float64 { 
 	return float64(value / 1.25e+8)
+}
+// ToTebibits converts the supplied Kilobytes value to Tebibits
+func (value Kilobytes) ToTebibits() float64 { 
+	return float64(value / 137438953.472)
+}
+// ToPetabits converts the supplied Kilobytes value to Petabits
+func (value Kilobytes) ToPetabits() float64 { 
+	return float64(value / 1.25e+11)
+}
+// ToPebibits converts the supplied Kilobytes value to Pebibits
+func (value Kilobytes) ToPebibits() float64 { 
+	return float64(value / 140737488355.328)
+}
+// ToBytes converts the supplied Kilobytes value to Bytes
+func (value Kilobytes) ToBytes() float64 { 
+	return float64(value * 1000.0)
+}
+// ToKibibytes converts the supplied Kilobytes value to Kibibytes
+func (value Kilobytes) ToKibibytes() float64 { 
+	return float64(value / 1.024)
 }
 // ToMegabytes converts the supplied Kilobytes value to Megabytes
 func (value Kilobytes) ToMegabytes() float64 { 
 	return float64(value / 1000.0)
 }
+// ToMebibytes converts the supplied Kilobytes value to Mebibytes
+func (value Kilobytes) ToMebibytes() float64 { 
+	return float64(value / 1048.576)
+}
 // ToGigabytes converts the supplied Kilobytes value to Gigabytes
 func (value Kilobytes) ToGigabytes() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToGibibytes converts the supplied Kilobytes value to Gibibytes
+func (value Kilobytes) ToGibibytes() float64 { 
+	return float64(value / 1073741.824)
 }
 // ToTerabytes converts the supplied Kilobytes value to Terabytes
 func (value Kilobytes) ToTerabytes() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
 }
-// ToKibibits converts the supplied Kilobytes value to Kibibits
-func (value Kilobytes) ToKibibits() float64 { 
-	return float64(value * 7.8125)
+// ToTebibytes converts the supplied Kilobytes value to Tebibytes
+func (value Kilobytes) ToTebibytes() float64 { 
+	return float64(value / 1099511627.776)
 }
-// ToMebibits converts the supplied Kilobytes value to Mebibits
-func (value Kilobytes) ToMebibits() float64 { 
-	return float64(value * 0.00762939)
+// ToPetabytes converts the supplied Kilobytes value to Petabytes
+func (value Kilobytes) ToPetabytes() float64 { 
+	return float64(value / 1.0e+12)
+}
+// ToPebibytes converts the supplied Kilobytes value to Pebibytes
+func (value Kilobytes) ToPebibytes() float64 { 
+	return float64(value / 1125899906842.624)
 }
 
 // Mebibits (Mebibits) conversion functions
@@ -279,39 +895,171 @@ func (value Mebibits) ToBits() float64 {
 }
 // ToKilobits converts the supplied Mebibits value to Kilobits
 func (value Mebibits) ToKilobits() float64 { 
-	return float64(value * 1048.58)
+	return float64(value * 1048.576)
+}
+// ToKibibits converts the supplied Mebibits value to Kibibits
+func (value Mebibits) ToKibibits() float64 { 
+	return float64(value * 1024.0)
 }
 // ToMegabits converts the supplied Mebibits value to Megabits
 func (value Mebibits) ToMegabits() float64 { 
-	return float64(value * 1.04858)
+	return float64(value * 1.048576)
 }
 // ToGigabits converts the supplied Mebibits value to Gigabits
 func (value Mebibits) ToGigabits() float64 { 
 	return float64(value / 953.67431640625)
 }
+// ToGibibits converts the supplied Mebibits value to Gibibits
+func (value Mebibits) ToGibibits() float64 { 
+	return float64(value / 1024.0)
+}
 // ToTerabits converts the supplied Mebibits value to Terabits
 func (value Mebibits) ToTerabits() float64 { 
-	return float64(value / 953674.0)
+	return float64(value * 0.000001048576)
+}
+// ToTebibits converts the supplied Mebibits value to Tebibits
+func (value Mebibits) ToTebibits() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToPetabits converts the supplied Mebibits value to Petabits
+func (value Mebibits) ToPetabits() float64 { 
+	return float64(value * 1.048576e-9)
+}
+// ToPebibits converts the supplied Mebibits value to Pebibits
+func (value Mebibits) ToPebibits() float64 { 
+	return float64(value / 1073741824.0)
+}
+// ToBytes converts the supplied Mebibits value to Bytes
+func (value Mebibits) ToBytes() float64 { 
+	return float64(value * 131072.0)
 }
 // ToKilobytes converts the supplied Mebibits value to Kilobytes
 func (value Mebibits) ToKilobytes() float64 { 
-	return float64(value / 0.00762939)
+	return float64(value * 131.072)
+}
+// ToKibibytes converts the supplied Mebibits value to Kibibytes
+func (value Mebibits) ToKibibytes() float64 { 
+	return float64(value * 128.0)
 }
 // ToMegabytes converts the supplied Mebibits value to Megabytes
 func (value Mebibits) ToMegabytes() float64 { 
-	return float64(value / 7.62939)
+	return float64(value * 0.131072)
+}
+// ToMebibytes converts the supplied Mebibits value to Mebibytes
+func (value Mebibits) ToMebibytes() float64 { 
+	return float64(value / 8.0)
 }
 // ToGigabytes converts the supplied Mebibits value to Gigabytes
 func (value Mebibits) ToGigabytes() float64 { 
-	return float64(value / 7629.39)
+	return float64(value * 0.000131072)
+}
+// ToGibibytes converts the supplied Mebibits value to Gibibytes
+func (value Mebibits) ToGibibytes() float64 { 
+	return float64(value / 8192.0)
 }
 // ToTerabytes converts the supplied Mebibits value to Terabytes
 func (value Mebibits) ToTerabytes() float64 { 
 	return float64(value * 0.000000131072)
 }
-// ToKibibits converts the supplied Mebibits value to Kibibits
-func (value Mebibits) ToKibibits() float64 { 
+// ToTebibytes converts the supplied Mebibits value to Tebibytes
+func (value Mebibits) ToTebibytes() float64 { 
+	return float64(value / 8388608.0)
+}
+// ToPetabytes converts the supplied Mebibits value to Petabytes
+func (value Mebibits) ToPetabytes() float64 { 
+	return float64(value * 1.31072e-10)
+}
+// ToPebibytes converts the supplied Mebibits value to Pebibytes
+func (value Mebibits) ToPebibytes() float64 { 
+	return float64(value / 8589934592.0)
+}
+
+// Mebibytes (Mebibytes) conversion functions
+type Mebibytes float64
+
+// ToBits converts the supplied Mebibytes value to Bits
+func (value Mebibytes) ToBits() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToKilobits converts the supplied Mebibytes value to Kilobits
+func (value Mebibytes) ToKilobits() float64 { 
+	return float64(value * 8388.608)
+}
+// ToKibibits converts the supplied Mebibytes value to Kibibits
+func (value Mebibytes) ToKibibits() float64 { 
+	return float64(value * 8192.0)
+}
+// ToMegabits converts the supplied Mebibytes value to Megabits
+func (value Mebibytes) ToMegabits() float64 { 
+	return float64(value * 8.388608)
+}
+// ToMebibits converts the supplied Mebibytes value to Mebibits
+func (value Mebibytes) ToMebibits() float64 { 
+	return float64(value * 8.0)
+}
+// ToGigabits converts the supplied Mebibytes value to Gigabits
+func (value Mebibytes) ToGigabits() float64 { 
+	return float64(value * 0.008388608)
+}
+// ToGibibits converts the supplied Mebibytes value to Gibibits
+func (value Mebibytes) ToGibibits() float64 { 
+	return float64(value / 128.0)
+}
+// ToTerabits converts the supplied Mebibytes value to Terabits
+func (value Mebibytes) ToTerabits() float64 { 
+	return float64(value * 0.000008388608)
+}
+// ToTebibits converts the supplied Mebibytes value to Tebibits
+func (value Mebibytes) ToTebibits() float64 { 
+	return float64(value / 131072.0)
+}
+// ToPetabits converts the supplied Mebibytes value to Petabits
+func (value Mebibytes) ToPetabits() float64 { 
+	return float64(value * 8.388608e-9)
+}
+// ToPebibits converts the supplied Mebibytes value to Pebibits
+func (value Mebibytes) ToPebibits() float64 { 
+	return float64(value / 134217728.0)
+}
+// ToBytes converts the supplied Mebibytes value to Bytes
+func (value Mebibytes) ToBytes() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToKilobytes converts the supplied Mebibytes value to Kilobytes
+func (value Mebibytes) ToKilobytes() float64 { 
+	return float64(value * 1048.576)
+}
+// ToKibibytes converts the supplied Mebibytes value to Kibibytes
+func (value Mebibytes) ToKibibytes() float64 { 
 	return float64(value * 1024.0)
+}
+// ToMegabytes converts the supplied Mebibytes value to Megabytes
+func (value Mebibytes) ToMegabytes() float64 { 
+	return float64(value * 1.048576)
+}
+// ToGigabytes converts the supplied Mebibytes value to Gigabytes
+func (value Mebibytes) ToGigabytes() float64 { 
+	return float64(value * 0.001048576)
+}
+// ToGibibytes converts the supplied Mebibytes value to Gibibytes
+func (value Mebibytes) ToGibibytes() float64 { 
+	return float64(value / 1024.0)
+}
+// ToTerabytes converts the supplied Mebibytes value to Terabytes
+func (value Mebibytes) ToTerabytes() float64 { 
+	return float64(value * 0.000001048576)
+}
+// ToTebibytes converts the supplied Mebibytes value to Tebibytes
+func (value Mebibytes) ToTebibytes() float64 { 
+	return float64(value / 1048576.0)
+}
+// ToPetabytes converts the supplied Mebibytes value to Petabytes
+func (value Mebibytes) ToPetabytes() float64 { 
+	return float64(value * 1.048576e-9)
+}
+// ToPebibytes converts the supplied Mebibytes value to Pebibytes
+func (value Mebibytes) ToPebibytes() float64 { 
+	return float64(value / 1073741824.0)
 }
 
 // Megabits (Megabits) conversion functions
@@ -319,43 +1067,87 @@ type Megabits float64
 
 // ToBits converts the supplied Megabits value to Bits
 func (value Megabits) ToBits() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToKilobits converts the supplied Megabits value to Kilobits
 func (value Megabits) ToKilobits() float64 { 
 	return float64(value * 1000.0)
 }
+// ToKibibits converts the supplied Megabits value to Kibibits
+func (value Megabits) ToKibibits() float64 { 
+	return float64(value / 0.001024)
+}
+// ToMebibits converts the supplied Megabits value to Mebibits
+func (value Megabits) ToMebibits() float64 { 
+	return float64(value / 1.048576)
+}
 // ToGigabits converts the supplied Megabits value to Gigabits
 func (value Megabits) ToGigabits() float64 { 
 	return float64(value / 1000.0)
 }
+// ToGibibits converts the supplied Megabits value to Gibibits
+func (value Megabits) ToGibibits() float64 { 
+	return float64(value / 1073.741824)
+}
 // ToTerabits converts the supplied Megabits value to Terabits
 func (value Megabits) ToTerabits() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
+}
+// ToTebibits converts the supplied Megabits value to Tebibits
+func (value Megabits) ToTebibits() float64 { 
+	return float64(value / 1099511.627776)
+}
+// ToPetabits converts the supplied Megabits value to Petabits
+func (value Megabits) ToPetabits() float64 { 
+	return float64(value / 1.0e+9)
+}
+// ToPebibits converts the supplied Megabits value to Pebibits
+func (value Megabits) ToPebibits() float64 { 
+	return float64(value / 1125899906.842624)
+}
+// ToBytes converts the supplied Megabits value to Bytes
+func (value Megabits) ToBytes() float64 { 
+	return float64(value * 125000.0)
 }
 // ToKilobytes converts the supplied Megabits value to Kilobytes
 func (value Megabits) ToKilobytes() float64 { 
 	return float64(value * 125.0)
 }
+// ToKibibytes converts the supplied Megabits value to Kibibytes
+func (value Megabits) ToKibibytes() float64 { 
+	return float64(value / 0.008192)
+}
 // ToMegabytes converts the supplied Megabits value to Megabytes
 func (value Megabits) ToMegabytes() float64 { 
 	return float64(value / 8.0)
+}
+// ToMebibytes converts the supplied Megabits value to Mebibytes
+func (value Megabits) ToMebibytes() float64 { 
+	return float64(value / 8.388608)
 }
 // ToGigabytes converts the supplied Megabits value to Gigabytes
 func (value Megabits) ToGigabytes() float64 { 
 	return float64(value / 8000.0)
 }
+// ToGibibytes converts the supplied Megabits value to Gibibytes
+func (value Megabits) ToGibibytes() float64 { 
+	return float64(value / 8589.934592)
+}
 // ToTerabytes converts the supplied Megabits value to Terabytes
 func (value Megabits) ToTerabytes() float64 { 
-	return float64(value / 8e+6)
+	return float64(value / 8.0e+6)
 }
-// ToKibibits converts the supplied Megabits value to Kibibits
-func (value Megabits) ToKibibits() float64 { 
-	return float64(value * 976.563)
+// ToTebibytes converts the supplied Megabits value to Tebibytes
+func (value Megabits) ToTebibytes() float64 { 
+	return float64(value / 8796093.022208)
 }
-// ToMebibits converts the supplied Megabits value to Mebibits
-func (value Megabits) ToMebibits() float64 { 
-	return float64(value / 1.04858)
+// ToPetabytes converts the supplied Megabits value to Petabytes
+func (value Megabits) ToPetabytes() float64 { 
+	return float64(value / 8.0e+9)
+}
+// ToPebibytes converts the supplied Megabits value to Pebibytes
+func (value Megabits) ToPebibytes() float64 { 
+	return float64(value / 9007199254.740992)
 }
 
 // Megabytes (Megabytes) conversion functions
@@ -363,43 +1155,615 @@ type Megabytes float64
 
 // ToBits converts the supplied Megabytes value to Bits
 func (value Megabytes) ToBits() float64 { 
-	return float64(value * 8e+6)
+	return float64(value * 8.0e+6)
 }
 // ToKilobits converts the supplied Megabytes value to Kilobits
 func (value Megabytes) ToKilobits() float64 { 
 	return float64(value * 8000.0)
 }
+// ToKibibits converts the supplied Megabytes value to Kibibits
+func (value Megabytes) ToKibibits() float64 { 
+	return float64(value * 7812.5)
+}
 // ToMegabits converts the supplied Megabytes value to Megabits
 func (value Megabytes) ToMegabits() float64 { 
 	return float64(value * 8.0)
+}
+// ToMebibits converts the supplied Megabytes value to Mebibits
+func (value Megabytes) ToMebibits() float64 { 
+	return float64(value / 0.131072)
 }
 // ToGigabits converts the supplied Megabytes value to Gigabits
 func (value Megabytes) ToGigabits() float64 { 
 	return float64(value / 125.0)
 }
+// ToGibibits converts the supplied Megabytes value to Gibibits
+func (value Megabytes) ToGibibits() float64 { 
+	return float64(value / 134.217728)
+}
 // ToTerabits converts the supplied Megabytes value to Terabits
 func (value Megabytes) ToTerabits() float64 { 
 	return float64(value / 125000.0)
+}
+// ToTebibits converts the supplied Megabytes value to Tebibits
+func (value Megabytes) ToTebibits() float64 { 
+	return float64(value / 137438.953472)
+}
+// ToPetabits converts the supplied Megabytes value to Petabits
+func (value Megabytes) ToPetabits() float64 { 
+	return float64(value / 1.25e+8)
+}
+// ToPebibits converts the supplied Megabytes value to Pebibits
+func (value Megabytes) ToPebibits() float64 { 
+	return float64(value / 140737488.355328)
+}
+// ToBytes converts the supplied Megabytes value to Bytes
+func (value Megabytes) ToBytes() float64 { 
+	return float64(value * 1.0e+6)
 }
 // ToKilobytes converts the supplied Megabytes value to Kilobytes
 func (value Megabytes) ToKilobytes() float64 { 
 	return float64(value * 1000.0)
 }
+// ToKibibytes converts the supplied Megabytes value to Kibibytes
+func (value Megabytes) ToKibibytes() float64 { 
+	return float64(value / 0.001024)
+}
+// ToMebibytes converts the supplied Megabytes value to Mebibytes
+func (value Megabytes) ToMebibytes() float64 { 
+	return float64(value / 1.048576)
+}
 // ToGigabytes converts the supplied Megabytes value to Gigabytes
 func (value Megabytes) ToGigabytes() float64 { 
 	return float64(value / 1000.0)
 }
+// ToGibibytes converts the supplied Megabytes value to Gibibytes
+func (value Megabytes) ToGibibytes() float64 { 
+	return float64(value / 1073.741824)
+}
 // ToTerabytes converts the supplied Megabytes value to Terabytes
 func (value Megabytes) ToTerabytes() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
-// ToKibibits converts the supplied Megabytes value to Kibibits
-func (value Megabytes) ToKibibits() float64 { 
-	return float64(value * 7812.5)
+// ToTebibytes converts the supplied Megabytes value to Tebibytes
+func (value Megabytes) ToTebibytes() float64 { 
+	return float64(value / 1099511.627776)
 }
-// ToMebibits converts the supplied Megabytes value to Mebibits
-func (value Megabytes) ToMebibits() float64 { 
-	return float64(value * 7.62939)
+// ToPetabytes converts the supplied Megabytes value to Petabytes
+func (value Megabytes) ToPetabytes() float64 { 
+	return float64(value / 1.0e+9)
+}
+// ToPebibytes converts the supplied Megabytes value to Pebibytes
+func (value Megabytes) ToPebibytes() float64 { 
+	return float64(value / 1125899906.842624)
+}
+
+// Pebibits (Pebibits) conversion functions
+type Pebibits float64
+
+// ToBits converts the supplied Pebibits value to Bits
+func (value Pebibits) ToBits() float64 { 
+	return float64(value * 1125899906842624.0)
+}
+// ToKilobits converts the supplied Pebibits value to Kilobits
+func (value Pebibits) ToKilobits() float64 { 
+	return float64(value * 1125899906842.624)
+}
+// ToKibibits converts the supplied Pebibits value to Kibibits
+func (value Pebibits) ToKibibits() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToMegabits converts the supplied Pebibits value to Megabits
+func (value Pebibits) ToMegabits() float64 { 
+	return float64(value * 1125899906.842624)
+}
+// ToMebibits converts the supplied Pebibits value to Mebibits
+func (value Pebibits) ToMebibits() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToGigabits converts the supplied Pebibits value to Gigabits
+func (value Pebibits) ToGigabits() float64 { 
+	return float64(value * 1125899.906842624)
+}
+// ToGibibits converts the supplied Pebibits value to Gibibits
+func (value Pebibits) ToGibibits() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToTerabits converts the supplied Pebibits value to Terabits
+func (value Pebibits) ToTerabits() float64 { 
+	return float64(value * 1125.899906842624)
+}
+// ToTebibits converts the supplied Pebibits value to Tebibits
+func (value Pebibits) ToTebibits() float64 { 
+	return float64(value * 1024.0)
+}
+// ToPetabits converts the supplied Pebibits value to Petabits
+func (value Pebibits) ToPetabits() float64 { 
+	return float64(value * 1.125899906842624)
+}
+// ToBytes converts the supplied Pebibits value to Bytes
+func (value Pebibits) ToBytes() float64 { 
+	return float64(value * 140737488355328.0)
+}
+// ToKilobytes converts the supplied Pebibits value to Kilobytes
+func (value Pebibits) ToKilobytes() float64 { 
+	return float64(value * 140737488355.328)
+}
+// ToKibibytes converts the supplied Pebibits value to Kibibytes
+func (value Pebibits) ToKibibytes() float64 { 
+	return float64(value * 137438953472.0)
+}
+// ToMegabytes converts the supplied Pebibits value to Megabytes
+func (value Pebibits) ToMegabytes() float64 { 
+	return float64(value * 140737488.355328)
+}
+// ToMebibytes converts the supplied Pebibits value to Mebibytes
+func (value Pebibits) ToMebibytes() float64 { 
+	return float64(value * 134217728.0)
+}
+// ToGigabytes converts the supplied Pebibits value to Gigabytes
+func (value Pebibits) ToGigabytes() float64 { 
+	return float64(value * 140737.488355328)
+}
+// ToGibibytes converts the supplied Pebibits value to Gibibytes
+func (value Pebibits) ToGibibytes() float64 { 
+	return float64(value * 131072.0)
+}
+// ToTerabytes converts the supplied Pebibits value to Terabytes
+func (value Pebibits) ToTerabytes() float64 { 
+	return float64(value * 140.737488355328)
+}
+// ToTebibytes converts the supplied Pebibits value to Tebibytes
+func (value Pebibits) ToTebibytes() float64 { 
+	return float64(value * 128.0)
+}
+// ToPetabytes converts the supplied Pebibits value to Petabytes
+func (value Pebibits) ToPetabytes() float64 { 
+	return float64(value * 0.140737488355328)
+}
+// ToPebibytes converts the supplied Pebibits value to Pebibytes
+func (value Pebibits) ToPebibytes() float64 { 
+	return float64(value / 8.0)
+}
+
+// Pebibytes (Pebibytes) conversion functions
+type Pebibytes float64
+
+// ToBits converts the supplied Pebibytes value to Bits
+func (value Pebibytes) ToBits() float64 { 
+	return float64(value * 9007199254740992.0)
+}
+// ToKilobits converts the supplied Pebibytes value to Kilobits
+func (value Pebibytes) ToKilobits() float64 { 
+	return float64(value * 9007199254740.992)
+}
+// ToKibibits converts the supplied Pebibytes value to Kibibits
+func (value Pebibytes) ToKibibits() float64 { 
+	return float64(value * 8796093022208.0)
+}
+// ToMegabits converts the supplied Pebibytes value to Megabits
+func (value Pebibytes) ToMegabits() float64 { 
+	return float64(value * 9007199254.740992)
+}
+// ToMebibits converts the supplied Pebibytes value to Mebibits
+func (value Pebibytes) ToMebibits() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToGigabits converts the supplied Pebibytes value to Gigabits
+func (value Pebibytes) ToGigabits() float64 { 
+	return float64(value * 9007199.254740992)
+}
+// ToGibibits converts the supplied Pebibytes value to Gibibits
+func (value Pebibytes) ToGibibits() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToTerabits converts the supplied Pebibytes value to Terabits
+func (value Pebibytes) ToTerabits() float64 { 
+	return float64(value * 9007.199254740992)
+}
+// ToTebibits converts the supplied Pebibytes value to Tebibits
+func (value Pebibytes) ToTebibits() float64 { 
+	return float64(value * 8192.0)
+}
+// ToPetabits converts the supplied Pebibytes value to Petabits
+func (value Pebibytes) ToPetabits() float64 { 
+	return float64(value * 9.007199254740992)
+}
+// ToPebibits converts the supplied Pebibytes value to Pebibits
+func (value Pebibytes) ToPebibits() float64 { 
+	return float64(value * 8.0)
+}
+// ToBytes converts the supplied Pebibytes value to Bytes
+func (value Pebibytes) ToBytes() float64 { 
+	return float64(value * 1125899906842624.0)
+}
+// ToKilobytes converts the supplied Pebibytes value to Kilobytes
+func (value Pebibytes) ToKilobytes() float64 { 
+	return float64(value * 1125899906842.624)
+}
+// ToKibibytes converts the supplied Pebibytes value to Kibibytes
+func (value Pebibytes) ToKibibytes() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToMegabytes converts the supplied Pebibytes value to Megabytes
+func (value Pebibytes) ToMegabytes() float64 { 
+	return float64(value * 1125899906.842624)
+}
+// ToMebibytes converts the supplied Pebibytes value to Mebibytes
+func (value Pebibytes) ToMebibytes() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToGigabytes converts the supplied Pebibytes value to Gigabytes
+func (value Pebibytes) ToGigabytes() float64 { 
+	return float64(value * 1125899.906842624)
+}
+// ToGibibytes converts the supplied Pebibytes value to Gibibytes
+func (value Pebibytes) ToGibibytes() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToTerabytes converts the supplied Pebibytes value to Terabytes
+func (value Pebibytes) ToTerabytes() float64 { 
+	return float64(value * 1125.899906842624)
+}
+// ToTebibytes converts the supplied Pebibytes value to Tebibytes
+func (value Pebibytes) ToTebibytes() float64 { 
+	return float64(value * 1024.0)
+}
+// ToPetabytes converts the supplied Pebibytes value to Petabytes
+func (value Pebibytes) ToPetabytes() float64 { 
+	return float64(value * 1.125899906842624)
+}
+
+// Petabits (Petabits) conversion functions
+type Petabits float64
+
+// ToBits converts the supplied Petabits value to Bits
+func (value Petabits) ToBits() float64 { 
+	return float64(value * 1.0e+15)
+}
+// ToKilobits converts the supplied Petabits value to Kilobits
+func (value Petabits) ToKilobits() float64 { 
+	return float64(value * 1.0e+12)
+}
+// ToKibibits converts the supplied Petabits value to Kibibits
+func (value Petabits) ToKibibits() float64 { 
+	return float64(value * 976562500000.0)
+}
+// ToMegabits converts the supplied Petabits value to Megabits
+func (value Petabits) ToMegabits() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToMebibits converts the supplied Petabits value to Mebibits
+func (value Petabits) ToMebibits() float64 { 
+	return float64(value / 1.048576e-9)
+}
+// ToGigabits converts the supplied Petabits value to Gigabits
+func (value Petabits) ToGigabits() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToGibibits converts the supplied Petabits value to Gibibits
+func (value Petabits) ToGibibits() float64 { 
+	return float64(value / 0.000001073741824)
+}
+// ToTerabits converts the supplied Petabits value to Terabits
+func (value Petabits) ToTerabits() float64 { 
+	return float64(value * 1000.0)
+}
+// ToTebibits converts the supplied Petabits value to Tebibits
+func (value Petabits) ToTebibits() float64 { 
+	return float64(value / 0.001099511627776)
+}
+// ToPebibits converts the supplied Petabits value to Pebibits
+func (value Petabits) ToPebibits() float64 { 
+	return float64(value / 1.125899906842624)
+}
+// ToBytes converts the supplied Petabits value to Bytes
+func (value Petabits) ToBytes() float64 { 
+	return float64(value * 1.25e+14)
+}
+// ToKilobytes converts the supplied Petabits value to Kilobytes
+func (value Petabits) ToKilobytes() float64 { 
+	return float64(value * 1.25e+11)
+}
+// ToKibibytes converts the supplied Petabits value to Kibibytes
+func (value Petabits) ToKibibytes() float64 { 
+	return float64(value * 122070312500.0)
+}
+// ToMegabytes converts the supplied Petabits value to Megabytes
+func (value Petabits) ToMegabytes() float64 { 
+	return float64(value * 1.25e+8)
+}
+// ToMebibytes converts the supplied Petabits value to Mebibytes
+func (value Petabits) ToMebibytes() float64 { 
+	return float64(value / 8.388608e-9)
+}
+// ToGigabytes converts the supplied Petabits value to Gigabytes
+func (value Petabits) ToGigabytes() float64 { 
+	return float64(value * 125000.0)
+}
+// ToGibibytes converts the supplied Petabits value to Gibibytes
+func (value Petabits) ToGibibytes() float64 { 
+	return float64(value / 0.000008589934592)
+}
+// ToTerabytes converts the supplied Petabits value to Terabytes
+func (value Petabits) ToTerabytes() float64 { 
+	return float64(value * 125.0)
+}
+// ToTebibytes converts the supplied Petabits value to Tebibytes
+func (value Petabits) ToTebibytes() float64 { 
+	return float64(value / 0.008796093022208)
+}
+// ToPetabytes converts the supplied Petabits value to Petabytes
+func (value Petabits) ToPetabytes() float64 { 
+	return float64(value / 8.0)
+}
+// ToPebibytes converts the supplied Petabits value to Pebibytes
+func (value Petabits) ToPebibytes() float64 { 
+	return float64(value / 9.007199254740992)
+}
+
+// Petabytes (Petabytes) conversion functions
+type Petabytes float64
+
+// ToBits converts the supplied Petabytes value to Bits
+func (value Petabytes) ToBits() float64 { 
+	return float64(value * 8.0e+15)
+}
+// ToKilobits converts the supplied Petabytes value to Kilobits
+func (value Petabytes) ToKilobits() float64 { 
+	return float64(value * 8.0e+12)
+}
+// ToKibibits converts the supplied Petabytes value to Kibibits
+func (value Petabytes) ToKibibits() float64 { 
+	return float64(value * 7812500000000.0)
+}
+// ToMegabits converts the supplied Petabytes value to Megabits
+func (value Petabytes) ToMegabits() float64 { 
+	return float64(value * 8.0e+9)
+}
+// ToMebibits converts the supplied Petabytes value to Mebibits
+func (value Petabytes) ToMebibits() float64 { 
+	return float64(value / 1.31072e-10)
+}
+// ToGigabits converts the supplied Petabytes value to Gigabits
+func (value Petabytes) ToGigabits() float64 { 
+	return float64(value * 8.0e+6)
+}
+// ToGibibits converts the supplied Petabytes value to Gibibits
+func (value Petabytes) ToGibibits() float64 { 
+	return float64(value / 1.34217728e-7)
+}
+// ToTerabits converts the supplied Petabytes value to Terabits
+func (value Petabytes) ToTerabits() float64 { 
+	return float64(value * 8000.0)
+}
+// ToTebibits converts the supplied Petabytes value to Tebibits
+func (value Petabytes) ToTebibits() float64 { 
+	return float64(value / 0.000137438953472)
+}
+// ToPetabits converts the supplied Petabytes value to Petabits
+func (value Petabytes) ToPetabits() float64 { 
+	return float64(value * 8.0)
+}
+// ToPebibits converts the supplied Petabytes value to Pebibits
+func (value Petabytes) ToPebibits() float64 { 
+	return float64(value / 0.140737488355328)
+}
+// ToBytes converts the supplied Petabytes value to Bytes
+func (value Petabytes) ToBytes() float64 { 
+	return float64(value * 1.0e+15)
+}
+// ToKilobytes converts the supplied Petabytes value to Kilobytes
+func (value Petabytes) ToKilobytes() float64 { 
+	return float64(value * 1.0e+12)
+}
+// ToKibibytes converts the supplied Petabytes value to Kibibytes
+func (value Petabytes) ToKibibytes() float64 { 
+	return float64(value * 976562500000.0)
+}
+// ToMegabytes converts the supplied Petabytes value to Megabytes
+func (value Petabytes) ToMegabytes() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToMebibytes converts the supplied Petabytes value to Mebibytes
+func (value Petabytes) ToMebibytes() float64 { 
+	return float64(value / 1.048576e-9)
+}
+// ToGigabytes converts the supplied Petabytes value to Gigabytes
+func (value Petabytes) ToGigabytes() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToGibibytes converts the supplied Petabytes value to Gibibytes
+func (value Petabytes) ToGibibytes() float64 { 
+	return float64(value / 0.000001073741824)
+}
+// ToTerabytes converts the supplied Petabytes value to Terabytes
+func (value Petabytes) ToTerabytes() float64 { 
+	return float64(value * 1000.0)
+}
+// ToTebibytes converts the supplied Petabytes value to Tebibytes
+func (value Petabytes) ToTebibytes() float64 { 
+	return float64(value / 0.001099511627776)
+}
+// ToPebibytes converts the supplied Petabytes value to Pebibytes
+func (value Petabytes) ToPebibytes() float64 { 
+	return float64(value / 1.125899906842624)
+}
+
+// Tebibits (Tebibits) conversion functions
+type Tebibits float64
+
+// ToBits converts the supplied Tebibits value to Bits
+func (value Tebibits) ToBits() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToKilobits converts the supplied Tebibits value to Kilobits
+func (value Tebibits) ToKilobits() float64 { 
+	return float64(value * 1099511627.776)
+}
+// ToKibibits converts the supplied Tebibits value to Kibibits
+func (value Tebibits) ToKibibits() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToMegabits converts the supplied Tebibits value to Megabits
+func (value Tebibits) ToMegabits() float64 { 
+	return float64(value * 1099511.627776)
+}
+// ToMebibits converts the supplied Tebibits value to Mebibits
+func (value Tebibits) ToMebibits() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToGigabits converts the supplied Tebibits value to Gigabits
+func (value Tebibits) ToGigabits() float64 { 
+	return float64(value * 1099.511627776)
+}
+// ToGibibits converts the supplied Tebibits value to Gibibits
+func (value Tebibits) ToGibibits() float64 { 
+	return float64(value * 1024.0)
+}
+// ToTerabits converts the supplied Tebibits value to Terabits
+func (value Tebibits) ToTerabits() float64 { 
+	return float64(value * 1.099511627776)
+}
+// ToPetabits converts the supplied Tebibits value to Petabits
+func (value Tebibits) ToPetabits() float64 { 
+	return float64(value * 0.001099511627776)
+}
+// ToPebibits converts the supplied Tebibits value to Pebibits
+func (value Tebibits) ToPebibits() float64 { 
+	return float64(value / 1024.0)
+}
+// ToBytes converts the supplied Tebibits value to Bytes
+func (value Tebibits) ToBytes() float64 { 
+	return float64(value * 137438953472.0)
+}
+// ToKilobytes converts the supplied Tebibits value to Kilobytes
+func (value Tebibits) ToKilobytes() float64 { 
+	return float64(value * 137438953.472)
+}
+// ToKibibytes converts the supplied Tebibits value to Kibibytes
+func (value Tebibits) ToKibibytes() float64 { 
+	return float64(value * 134217728.0)
+}
+// ToMegabytes converts the supplied Tebibits value to Megabytes
+func (value Tebibits) ToMegabytes() float64 { 
+	return float64(value * 137438.953472)
+}
+// ToMebibytes converts the supplied Tebibits value to Mebibytes
+func (value Tebibits) ToMebibytes() float64 { 
+	return float64(value * 131072.0)
+}
+// ToGigabytes converts the supplied Tebibits value to Gigabytes
+func (value Tebibits) ToGigabytes() float64 { 
+	return float64(value * 137.438953472)
+}
+// ToGibibytes converts the supplied Tebibits value to Gibibytes
+func (value Tebibits) ToGibibytes() float64 { 
+	return float64(value * 128.0)
+}
+// ToTerabytes converts the supplied Tebibits value to Terabytes
+func (value Tebibits) ToTerabytes() float64 { 
+	return float64(value * 0.137438953472)
+}
+// ToTebibytes converts the supplied Tebibits value to Tebibytes
+func (value Tebibits) ToTebibytes() float64 { 
+	return float64(value / 8.0)
+}
+// ToPetabytes converts the supplied Tebibits value to Petabytes
+func (value Tebibits) ToPetabytes() float64 { 
+	return float64(value * 0.000137438953472)
+}
+// ToPebibytes converts the supplied Tebibits value to Pebibytes
+func (value Tebibits) ToPebibytes() float64 { 
+	return float64(value / 8192.0)
+}
+
+// Tebibytes (Tebibytes) conversion functions
+type Tebibytes float64
+
+// ToBits converts the supplied Tebibytes value to Bits
+func (value Tebibytes) ToBits() float64 { 
+	return float64(value * 8796093022208.0)
+}
+// ToKilobits converts the supplied Tebibytes value to Kilobits
+func (value Tebibytes) ToKilobits() float64 { 
+	return float64(value * 8796093022.208)
+}
+// ToKibibits converts the supplied Tebibytes value to Kibibits
+func (value Tebibytes) ToKibibits() float64 { 
+	return float64(value * 8589934592.0)
+}
+// ToMegabits converts the supplied Tebibytes value to Megabits
+func (value Tebibytes) ToMegabits() float64 { 
+	return float64(value * 8796093.022208)
+}
+// ToMebibits converts the supplied Tebibytes value to Mebibits
+func (value Tebibytes) ToMebibits() float64 { 
+	return float64(value * 8388608.0)
+}
+// ToGigabits converts the supplied Tebibytes value to Gigabits
+func (value Tebibytes) ToGigabits() float64 { 
+	return float64(value * 8796.093022208)
+}
+// ToGibibits converts the supplied Tebibytes value to Gibibits
+func (value Tebibytes) ToGibibits() float64 { 
+	return float64(value * 8192.0)
+}
+// ToTerabits converts the supplied Tebibytes value to Terabits
+func (value Tebibytes) ToTerabits() float64 { 
+	return float64(value * 8.796093022208)
+}
+// ToTebibits converts the supplied Tebibytes value to Tebibits
+func (value Tebibytes) ToTebibits() float64 { 
+	return float64(value * 8.0)
+}
+// ToPetabits converts the supplied Tebibytes value to Petabits
+func (value Tebibytes) ToPetabits() float64 { 
+	return float64(value * 0.008796093022208)
+}
+// ToPebibits converts the supplied Tebibytes value to Pebibits
+func (value Tebibytes) ToPebibits() float64 { 
+	return float64(value / 128.0)
+}
+// ToBytes converts the supplied Tebibytes value to Bytes
+func (value Tebibytes) ToBytes() float64 { 
+	return float64(value * 1099511627776.0)
+}
+// ToKilobytes converts the supplied Tebibytes value to Kilobytes
+func (value Tebibytes) ToKilobytes() float64 { 
+	return float64(value * 1099511627.776)
+}
+// ToKibibytes converts the supplied Tebibytes value to Kibibytes
+func (value Tebibytes) ToKibibytes() float64 { 
+	return float64(value * 1073741824.0)
+}
+// ToMegabytes converts the supplied Tebibytes value to Megabytes
+func (value Tebibytes) ToMegabytes() float64 { 
+	return float64(value * 1099511.627776)
+}
+// ToMebibytes converts the supplied Tebibytes value to Mebibytes
+func (value Tebibytes) ToMebibytes() float64 { 
+	return float64(value * 1048576.0)
+}
+// ToGigabytes converts the supplied Tebibytes value to Gigabytes
+func (value Tebibytes) ToGigabytes() float64 { 
+	return float64(value * 1099.511627776)
+}
+// ToGibibytes converts the supplied Tebibytes value to Gibibytes
+func (value Tebibytes) ToGibibytes() float64 { 
+	return float64(value * 1024.0)
+}
+// ToTerabytes converts the supplied Tebibytes value to Terabytes
+func (value Tebibytes) ToTerabytes() float64 { 
+	return float64(value * 1.099511627776)
+}
+// ToPetabytes converts the supplied Tebibytes value to Petabytes
+func (value Tebibytes) ToPetabytes() float64 { 
+	return float64(value * 0.001099511627776)
+}
+// ToPebibytes converts the supplied Tebibytes value to Pebibytes
+func (value Tebibytes) ToPebibytes() float64 { 
+	return float64(value / 1024.0)
 }
 
 // Terabits (Terabits) conversion functions
@@ -407,43 +1771,87 @@ type Terabits float64
 
 // ToBits converts the supplied Terabits value to Bits
 func (value Terabits) ToBits() float64 { 
-	return float64(value * 1e+12)
+	return float64(value * 1.0e+12)
 }
 // ToKilobits converts the supplied Terabits value to Kilobits
 func (value Terabits) ToKilobits() float64 { 
-	return float64(value * 1e+9)
-}
-// ToMegabits converts the supplied Terabits value to Megabits
-func (value Terabits) ToMegabits() float64 { 
-	return float64(value * 1e+6)
-}
-// ToGigabits converts the supplied Terabits value to Gigabits
-func (value Terabits) ToGigabits() float64 { 
-	return float64(value * 1000.0)
-}
-// ToKilobytes converts the supplied Terabits value to Kilobytes
-func (value Terabits) ToKilobytes() float64 { 
-	return float64(value * 1.25e+8)
-}
-// ToMegabytes converts the supplied Terabits value to Megabytes
-func (value Terabits) ToMegabytes() float64 { 
-	return float64(value * 125000.0)
-}
-// ToGigabytes converts the supplied Terabits value to Gigabytes
-func (value Terabits) ToGigabytes() float64 { 
-	return float64(value * 125.0)
-}
-// ToTerabytes converts the supplied Terabits value to Terabytes
-func (value Terabits) ToTerabytes() float64 { 
-	return float64(value / 8.0)
+	return float64(value * 1.0e+9)
 }
 // ToKibibits converts the supplied Terabits value to Kibibits
 func (value Terabits) ToKibibits() float64 { 
 	return float64(value * 976562500.0)
 }
+// ToMegabits converts the supplied Terabits value to Megabits
+func (value Terabits) ToMegabits() float64 { 
+	return float64(value * 1.0e+6)
+}
 // ToMebibits converts the supplied Terabits value to Mebibits
 func (value Terabits) ToMebibits() float64 { 
-	return float64(value * 953674.0)
+	return float64(value / 0.000001048576)
+}
+// ToGigabits converts the supplied Terabits value to Gigabits
+func (value Terabits) ToGigabits() float64 { 
+	return float64(value * 1000.0)
+}
+// ToGibibits converts the supplied Terabits value to Gibibits
+func (value Terabits) ToGibibits() float64 { 
+	return float64(value / 0.001073741824)
+}
+// ToTebibits converts the supplied Terabits value to Tebibits
+func (value Terabits) ToTebibits() float64 { 
+	return float64(value / 1.099511627776)
+}
+// ToPetabits converts the supplied Terabits value to Petabits
+func (value Terabits) ToPetabits() float64 { 
+	return float64(value / 1000.0)
+}
+// ToPebibits converts the supplied Terabits value to Pebibits
+func (value Terabits) ToPebibits() float64 { 
+	return float64(value / 1125.899906842624)
+}
+// ToBytes converts the supplied Terabits value to Bytes
+func (value Terabits) ToBytes() float64 { 
+	return float64(value * 1.25e+11)
+}
+// ToKilobytes converts the supplied Terabits value to Kilobytes
+func (value Terabits) ToKilobytes() float64 { 
+	return float64(value * 1.25e+8)
+}
+// ToKibibytes converts the supplied Terabits value to Kibibytes
+func (value Terabits) ToKibibytes() float64 { 
+	return float64(value / 8.192e-9)
+}
+// ToMegabytes converts the supplied Terabits value to Megabytes
+func (value Terabits) ToMegabytes() float64 { 
+	return float64(value * 125000.0)
+}
+// ToMebibytes converts the supplied Terabits value to Mebibytes
+func (value Terabits) ToMebibytes() float64 { 
+	return float64(value / 0.000008388608)
+}
+// ToGigabytes converts the supplied Terabits value to Gigabytes
+func (value Terabits) ToGigabytes() float64 { 
+	return float64(value * 125.0)
+}
+// ToGibibytes converts the supplied Terabits value to Gibibytes
+func (value Terabits) ToGibibytes() float64 { 
+	return float64(value / 0.008589934592)
+}
+// ToTerabytes converts the supplied Terabits value to Terabytes
+func (value Terabits) ToTerabytes() float64 { 
+	return float64(value / 8.0)
+}
+// ToTebibytes converts the supplied Terabits value to Tebibytes
+func (value Terabits) ToTebibytes() float64 { 
+	return float64(value / 8.796093022208)
+}
+// ToPetabytes converts the supplied Terabits value to Petabytes
+func (value Terabits) ToPetabytes() float64 { 
+	return float64(value / 8000.0)
+}
+// ToPebibytes converts the supplied Terabits value to Pebibytes
+func (value Terabits) ToPebibytes() float64 { 
+	return float64(value / 9007.199254740992)
 }
 
 // Terabytes (Terabytes) conversion functions
@@ -451,41 +1859,85 @@ type Terabytes float64
 
 // ToBits converts the supplied Terabytes value to Bits
 func (value Terabytes) ToBits() float64 { 
-	return float64(value * 8e+12)
+	return float64(value * 8.0e+12)
 }
 // ToKilobits converts the supplied Terabytes value to Kilobits
 func (value Terabytes) ToKilobits() float64 { 
-	return float64(value * 8e+9)
-}
-// ToMegabits converts the supplied Terabytes value to Megabits
-func (value Terabytes) ToMegabits() float64 { 
-	return float64(value * 8e+6)
-}
-// ToGigabits converts the supplied Terabytes value to Gigabits
-func (value Terabytes) ToGigabits() float64 { 
-	return float64(value * 8000.0)
-}
-// ToTerabits converts the supplied Terabytes value to Terabits
-func (value Terabytes) ToTerabits() float64 { 
-	return float64(value * 8.0)
-}
-// ToKilobytes converts the supplied Terabytes value to Kilobytes
-func (value Terabytes) ToKilobytes() float64 { 
-	return float64(value * 1e+9)
-}
-// ToMegabytes converts the supplied Terabytes value to Megabytes
-func (value Terabytes) ToMegabytes() float64 { 
-	return float64(value * 1e+6)
-}
-// ToGigabytes converts the supplied Terabytes value to Gigabytes
-func (value Terabytes) ToGigabytes() float64 { 
-	return float64(value * 1000.0)
+	return float64(value * 8.0e+9)
 }
 // ToKibibits converts the supplied Terabytes value to Kibibits
 func (value Terabytes) ToKibibits() float64 { 
 	return float64(value * 7812500000.0)
 }
+// ToMegabits converts the supplied Terabytes value to Megabits
+func (value Terabytes) ToMegabits() float64 { 
+	return float64(value * 8.0e+6)
+}
 // ToMebibits converts the supplied Terabytes value to Mebibits
 func (value Terabytes) ToMebibits() float64 { 
 	return float64(value / 0.000000131072)
+}
+// ToGigabits converts the supplied Terabytes value to Gigabits
+func (value Terabytes) ToGigabits() float64 { 
+	return float64(value * 8000.0)
+}
+// ToGibibits converts the supplied Terabytes value to Gibibits
+func (value Terabytes) ToGibibits() float64 { 
+	return float64(value / 0.000134217728)
+}
+// ToTerabits converts the supplied Terabytes value to Terabits
+func (value Terabytes) ToTerabits() float64 { 
+	return float64(value * 8.0)
+}
+// ToTebibits converts the supplied Terabytes value to Tebibits
+func (value Terabytes) ToTebibits() float64 { 
+	return float64(value / 0.137438953472)
+}
+// ToPetabits converts the supplied Terabytes value to Petabits
+func (value Terabytes) ToPetabits() float64 { 
+	return float64(value / 125.0)
+}
+// ToPebibits converts the supplied Terabytes value to Pebibits
+func (value Terabytes) ToPebibits() float64 { 
+	return float64(value / 140.737488355328)
+}
+// ToBytes converts the supplied Terabytes value to Bytes
+func (value Terabytes) ToBytes() float64 { 
+	return float64(value * 1.0e+12)
+}
+// ToKilobytes converts the supplied Terabytes value to Kilobytes
+func (value Terabytes) ToKilobytes() float64 { 
+	return float64(value * 1.0e+9)
+}
+// ToKibibytes converts the supplied Terabytes value to Kibibytes
+func (value Terabytes) ToKibibytes() float64 { 
+	return float64(value * 976562500.0)
+}
+// ToMegabytes converts the supplied Terabytes value to Megabytes
+func (value Terabytes) ToMegabytes() float64 { 
+	return float64(value * 1.0e+6)
+}
+// ToMebibytes converts the supplied Terabytes value to Mebibytes
+func (value Terabytes) ToMebibytes() float64 { 
+	return float64(value / 0.000001048576)
+}
+// ToGigabytes converts the supplied Terabytes value to Gigabytes
+func (value Terabytes) ToGigabytes() float64 { 
+	return float64(value * 1000.0)
+}
+// ToGibibytes converts the supplied Terabytes value to Gibibytes
+func (value Terabytes) ToGibibytes() float64 { 
+	return float64(value / 0.001073741824)
+}
+// ToTebibytes converts the supplied Terabytes value to Tebibytes
+func (value Terabytes) ToTebibytes() float64 { 
+	return float64(value / 1.099511627776)
+}
+// ToPetabytes converts the supplied Terabytes value to Petabytes
+func (value Terabytes) ToPetabytes() float64 { 
+	return float64(value / 1000.0)
+}
+// ToPebibytes converts the supplied Terabytes value to Pebibytes
+func (value Terabytes) ToPebibytes() float64 { 
+	return float64(value / 1125.899906842624)
 }

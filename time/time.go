@@ -11,19 +11,19 @@ type Centuries float64
 
 // ToNanoseconds converts the supplied Centuries value to Nanoseconds
 func (value Centuries) ToNanoseconds() float64 { 
-	return float64(value * 3.154e+18)
+	return float64(value * 3.1536e+18)
 }
 // ToMicroseconds converts the supplied Centuries value to Microseconds
 func (value Centuries) ToMicroseconds() float64 { 
-	return float64(value * 3.154e+15)
+	return float64(value * 3153600000000000.0)
 }
 // ToMilliseconds converts the supplied Centuries value to Milliseconds
 func (value Centuries) ToMilliseconds() float64 { 
-	return float64(value * 3.154e+12)
+	return float64(value * 3153600000000.0)
 }
 // ToSeconds converts the supplied Centuries value to Seconds
 func (value Centuries) ToSeconds() float64 { 
-	return float64(value * 3.154e+9)
+	return float64(value * 3153600000.0)
 }
 // ToMinutes converts the supplied Centuries value to Minutes
 func (value Centuries) ToMinutes() float64 { 
@@ -39,7 +39,7 @@ func (value Centuries) ToDays() float64 {
 }
 // ToWeeks converts the supplied Centuries value to Weeks
 func (value Centuries) ToWeeks() float64 { 
-	return float64(value * 5214.29)
+	return float64(value * 5214.2857142857143)
 }
 // ToMonths converts the supplied Centuries value to Months
 func (value Centuries) ToMonths() float64 { 
@@ -87,7 +87,7 @@ func (value Days) ToWeeks() float64 {
 }
 // ToMonths converts the supplied Days value to Months
 func (value Days) ToMonths() float64 { 
-	return float64(value / 30.4167)
+	return float64(value / 30.416666666666667)
 }
 // ToYears converts the supplied Days value to Years
 func (value Days) ToYears() float64 { 
@@ -107,19 +107,19 @@ type Decades float64
 
 // ToNanoseconds converts the supplied Decades value to Nanoseconds
 func (value Decades) ToNanoseconds() float64 { 
-	return float64(value * 3.154e+17)
+	return float64(value * 315360000000000000.0)
 }
 // ToMicroseconds converts the supplied Decades value to Microseconds
 func (value Decades) ToMicroseconds() float64 { 
-	return float64(value * 3.154e+14)
+	return float64(value * 315360000000000.0)
 }
 // ToMilliseconds converts the supplied Decades value to Milliseconds
 func (value Decades) ToMilliseconds() float64 { 
-	return float64(value * 3.154e+11)
+	return float64(value * 315360000000.0)
 }
 // ToSeconds converts the supplied Decades value to Seconds
 func (value Decades) ToSeconds() float64 { 
-	return float64(value * 3.154e+8)
+	return float64(value * 315360000.0)
 }
 // ToMinutes converts the supplied Decades value to Minutes
 func (value Decades) ToMinutes() float64 { 
@@ -135,7 +135,7 @@ func (value Decades) ToDays() float64 {
 }
 // ToWeeks converts the supplied Decades value to Weeks
 func (value Decades) ToWeeks() float64 { 
-	return float64(value * 521.429)
+	return float64(value * 521.42857142857143)
 }
 // ToMonths converts the supplied Decades value to Months
 func (value Decades) ToMonths() float64 { 
@@ -183,7 +183,7 @@ func (value Hours) ToWeeks() float64 {
 }
 // ToMonths converts the supplied Hours value to Months
 func (value Hours) ToMonths() float64 { 
-	return float64(value / 730.001)
+	return float64(value / 730.0)
 }
 // ToYears converts the supplied Hours value to Years
 func (value Hours) ToYears() float64 { 
@@ -211,11 +211,11 @@ func (value Microseconds) ToMilliseconds() float64 {
 }
 // ToSeconds converts the supplied Microseconds value to Seconds
 func (value Microseconds) ToSeconds() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToMinutes converts the supplied Microseconds value to Minutes
 func (value Microseconds) ToMinutes() float64 { 
-	return float64(value / 6e+7)
+	return float64(value / 6.0e+7)
 }
 // ToHours converts the supplied Microseconds value to Hours
 func (value Microseconds) ToHours() float64 { 
@@ -231,19 +231,19 @@ func (value Microseconds) ToWeeks() float64 {
 }
 // ToMonths converts the supplied Microseconds value to Months
 func (value Microseconds) ToMonths() float64 { 
-	return float64(value / 2629746000000.0)
+	return float64(value / 2.628e+12)
 }
 // ToYears converts the supplied Microseconds value to Years
 func (value Microseconds) ToYears() float64 { 
-	return float64(value / 3.154e+13)
+	return float64(value / 31536000000000.0)
 }
 // ToDecades converts the supplied Microseconds value to Decades
 func (value Microseconds) ToDecades() float64 { 
-	return float64(value / 3.154e+14)
+	return float64(value / 315360000000000.0)
 }
 // ToCenturies converts the supplied Microseconds value to Centuries
 func (value Microseconds) ToCenturies() float64 { 
-	return float64(value / 3.154e+15)
+	return float64(value / 3153600000000000.0)
 }
 
 // Milliseconds (Milliseconds) conversion functions
@@ -251,7 +251,7 @@ type Milliseconds float64
 
 // ToNanoseconds converts the supplied Milliseconds value to Nanoseconds
 func (value Milliseconds) ToNanoseconds() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToMicroseconds converts the supplied Milliseconds value to Microseconds
 func (value Milliseconds) ToMicroseconds() float64 { 
@@ -279,19 +279,19 @@ func (value Milliseconds) ToWeeks() float64 {
 }
 // ToMonths converts the supplied Milliseconds value to Months
 func (value Milliseconds) ToMonths() float64 { 
-	return float64(value / 2629746000.0)
+	return float64(value / 2.628e+9)
 }
 // ToYears converts the supplied Milliseconds value to Years
 func (value Milliseconds) ToYears() float64 { 
-	return float64(value / 31556952000.0)
+	return float64(value / 31536000000.0)
 }
 // ToDecades converts the supplied Milliseconds value to Decades
 func (value Milliseconds) ToDecades() float64 { 
-	return float64(value / 3.154e+11)
+	return float64(value / 315360000000.0)
 }
 // ToCenturies converts the supplied Milliseconds value to Centuries
 func (value Milliseconds) ToCenturies() float64 { 
-	return float64(value / 3.154e+12)
+	return float64(value / 3153600000000.0)
 }
 
 // Minutes (Minutes) conversion functions
@@ -299,11 +299,11 @@ type Minutes float64
 
 // ToNanoseconds converts the supplied Minutes value to Nanoseconds
 func (value Minutes) ToNanoseconds() float64 { 
-	return float64(value * 6e+10)
+	return float64(value * 6.0e+10)
 }
 // ToMicroseconds converts the supplied Minutes value to Microseconds
 func (value Minutes) ToMicroseconds() float64 { 
-	return float64(value * 6e+7)
+	return float64(value * 6.0e+7)
 }
 // ToMilliseconds converts the supplied Minutes value to Milliseconds
 func (value Minutes) ToMilliseconds() float64 { 
@@ -347,15 +347,15 @@ type Months float64
 
 // ToNanoseconds converts the supplied Months value to Nanoseconds
 func (value Months) ToNanoseconds() float64 { 
-	return float64(value * 2629746000000000.0)
+	return float64(value * 2.628e+15)
 }
 // ToMicroseconds converts the supplied Months value to Microseconds
 func (value Months) ToMicroseconds() float64 { 
-	return float64(value * 2629746000000.0)
+	return float64(value * 2.628e+12)
 }
 // ToMilliseconds converts the supplied Months value to Milliseconds
 func (value Months) ToMilliseconds() float64 { 
-	return float64(value * 2629746000.0)
+	return float64(value * 2.628e+9)
 }
 // ToSeconds converts the supplied Months value to Seconds
 func (value Months) ToSeconds() float64 { 
@@ -367,15 +367,15 @@ func (value Months) ToMinutes() float64 {
 }
 // ToHours converts the supplied Months value to Hours
 func (value Months) ToHours() float64 { 
-	return float64(value * 730.001)
+	return float64(value * 730.0)
 }
 // ToDays converts the supplied Months value to Days
 func (value Months) ToDays() float64 { 
-	return float64(value * 30.4167)
+	return float64(value * 30.416666666666667)
 }
 // ToWeeks converts the supplied Months value to Weeks
 func (value Months) ToWeeks() float64 { 
-	return float64(value * 4.34524)
+	return float64(value * 4.3452380952380952)
 }
 // ToYears converts the supplied Months value to Years
 func (value Months) ToYears() float64 { 
@@ -399,15 +399,15 @@ func (value Nanoseconds) ToMicroseconds() float64 {
 }
 // ToMilliseconds converts the supplied Nanoseconds value to Milliseconds
 func (value Nanoseconds) ToMilliseconds() float64 { 
-	return float64(value / 1e+6)
+	return float64(value / 1.0e+6)
 }
 // ToSeconds converts the supplied Nanoseconds value to Seconds
 func (value Nanoseconds) ToSeconds() float64 { 
-	return float64(value / 1e+9)
+	return float64(value / 1.0e+9)
 }
 // ToMinutes converts the supplied Nanoseconds value to Minutes
 func (value Nanoseconds) ToMinutes() float64 { 
-	return float64(value / 6e+10)
+	return float64(value / 6.0e+10)
 }
 // ToHours converts the supplied Nanoseconds value to Hours
 func (value Nanoseconds) ToHours() float64 { 
@@ -423,19 +423,19 @@ func (value Nanoseconds) ToWeeks() float64 {
 }
 // ToMonths converts the supplied Nanoseconds value to Months
 func (value Nanoseconds) ToMonths() float64 { 
-	return float64(value / 2629746000000000.0)
+	return float64(value / 2.628e+15)
 }
 // ToYears converts the supplied Nanoseconds value to Years
 func (value Nanoseconds) ToYears() float64 { 
-	return float64(value / 3.154e+16)
+	return float64(value / 31536000000000000.0)
 }
 // ToDecades converts the supplied Nanoseconds value to Decades
 func (value Nanoseconds) ToDecades() float64 { 
-	return float64(value / 3.154e+17)
+	return float64(value / 315360000000000000.0)
 }
 // ToCenturies converts the supplied Nanoseconds value to Centuries
 func (value Nanoseconds) ToCenturies() float64 { 
-	return float64(value / 3.154e+18)
+	return float64(value / 3.1536e+18)
 }
 
 // Seconds (Seconds) conversion functions
@@ -443,11 +443,11 @@ type Seconds float64
 
 // ToNanoseconds converts the supplied Seconds value to Nanoseconds
 func (value Seconds) ToNanoseconds() float64 { 
-	return float64(value * 1e+9)
+	return float64(value * 1.0e+9)
 }
 // ToMicroseconds converts the supplied Seconds value to Microseconds
 func (value Seconds) ToMicroseconds() float64 { 
-	return float64(value * 1e+6)
+	return float64(value * 1.0e+6)
 }
 // ToMilliseconds converts the supplied Seconds value to Milliseconds
 func (value Seconds) ToMilliseconds() float64 { 
@@ -479,11 +479,11 @@ func (value Seconds) ToYears() float64 {
 }
 // ToDecades converts the supplied Seconds value to Decades
 func (value Seconds) ToDecades() float64 { 
-	return float64(value / 3.154e+8)
+	return float64(value / 315360000.0)
 }
 // ToCenturies converts the supplied Seconds value to Centuries
 func (value Seconds) ToCenturies() float64 { 
-	return float64(value / 3.154e+9)
+	return float64(value / 3153600000.0)
 }
 
 // Weeks (Weeks) conversion functions
@@ -519,19 +519,19 @@ func (value Weeks) ToDays() float64 {
 }
 // ToMonths converts the supplied Weeks value to Months
 func (value Weeks) ToMonths() float64 { 
-	return float64(value / 4.34524)
+	return float64(value / 4.3452380952380952)
 }
 // ToYears converts the supplied Weeks value to Years
 func (value Weeks) ToYears() float64 { 
-	return float64(value / 52.143)
+	return float64(value / 52.142857142857143)
 }
 // ToDecades converts the supplied Weeks value to Decades
 func (value Weeks) ToDecades() float64 { 
-	return float64(value / 521.429)
+	return float64(value / 521.42857142857143)
 }
 // ToCenturies converts the supplied Weeks value to Centuries
 func (value Weeks) ToCenturies() float64 { 
-	return float64(value / 5214.29)
+	return float64(value / 5214.2857142857143)
 }
 
 // Years (Years) conversion functions
@@ -539,15 +539,15 @@ type Years float64
 
 // ToNanoseconds converts the supplied Years value to Nanoseconds
 func (value Years) ToNanoseconds() float64 { 
-	return float64(value * 3.154e+16)
+	return float64(value * 31536000000000000.0)
 }
 // ToMicroseconds converts the supplied Years value to Microseconds
 func (value Years) ToMicroseconds() float64 { 
-	return float64(value * 3.154e+13)
+	return float64(value * 31536000000000.0)
 }
 // ToMilliseconds converts the supplied Years value to Milliseconds
 func (value Years) ToMilliseconds() float64 { 
-	return float64(value * 31556952000.0)
+	return float64(value * 31536000000.0)
 }
 // ToSeconds converts the supplied Years value to Seconds
 func (value Years) ToSeconds() float64 { 
@@ -567,7 +567,7 @@ func (value Years) ToDays() float64 {
 }
 // ToWeeks converts the supplied Years value to Weeks
 func (value Years) ToWeeks() float64 { 
-	return float64(value * 52.143)
+	return float64(value * 52.142857142857143)
 }
 // ToMonths converts the supplied Years value to Months
 func (value Years) ToMonths() float64 { 

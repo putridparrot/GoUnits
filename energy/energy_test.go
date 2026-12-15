@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownBtuToKilojoules(t * testing.T) {
+func TestConvertKnownBtuToKilojoules(t *testing.T) {
     if !cmp.Equal(Btu.ToKilojoules(100.0), 105.506, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 105.506, Btu.ToKilojoules(100.0));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownBtuToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToKilocalories(t * testing.T) {
+func TestConvertKnownBtuToKilocalories(t *testing.T) {
     if !cmp.Equal(Btu.ToKilocalories(67.9), 17.12196, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 17.12196, Btu.ToKilocalories(67.9));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownBtuToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToJoules(t * testing.T) {
+func TestConvertKnownBtuToJoules(t *testing.T) {
     if !cmp.Equal(Btu.ToJoules(5.0), 5275.3, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5275.3, Btu.ToJoules(5.0));
     }
@@ -55,7 +55,7 @@ func TestConvertKnownBtuToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToCalories(t * testing.T) {
+func TestConvertKnownBtuToCalories(t *testing.T) {
     if !cmp.Equal(Btu.ToCalories(56.0), 14121.20644042079, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 14121.20644042079, Btu.ToCalories(56.0));
     }
@@ -67,7 +67,7 @@ func TestConvertKnownBtuToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToUSTherms(t * testing.T) {
+func TestConvertKnownBtuToUSTherms(t *testing.T) {
     if !cmp.Equal(Btu.ToUSTherms(12000.0), 0.120028657, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.120028657, Btu.ToUSTherms(12000.0));
     }
@@ -79,7 +79,7 @@ func TestConvertKnownBtuToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToWattHours(t * testing.T) {
+func TestConvertKnownBtuToWattHours(t *testing.T) {
     if !cmp.Equal(Btu.ToWattHours(900.0), 263.764, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 263.764, Btu.ToWattHours(900.0));
     }
@@ -91,7 +91,7 @@ func TestConvertKnownBtuToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToKilowattHours(t * testing.T) {
+func TestConvertKnownBtuToKilowattHours(t *testing.T) {
     if !cmp.Equal(Btu.ToKilowattHours(9000.0), 2.63764, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.63764, Btu.ToKilowattHours(9000.0));
     }
@@ -103,7 +103,7 @@ func TestConvertKnownBtuToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToFootPounds(t * testing.T) {
+func TestConvertKnownBtuToFootPounds(t *testing.T) {
     if !cmp.Equal(Btu.ToFootPounds(189.0), 147073.9409, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 147073.9409, Btu.ToFootPounds(189.0));
     }
@@ -115,7 +115,7 @@ func TestConvertKnownBtuToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownBtuToElectronvolts(t * testing.T) {
+func TestConvertKnownBtuToElectronvolts(t *testing.T) {
     if !cmp.Equal(Btu.ToElectronvolts(0.0000000789), 519567655294184.88, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 519567655294184.88, Btu.ToElectronvolts(0.0000000789));
     }
@@ -127,7 +127,7 @@ func TestConvertKnownBtuToElectronvolts(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToKilojoules(t * testing.T) {
+func TestConvertKnownCaloriesToKilojoules(t *testing.T) {
     if !cmp.Equal(Calories.ToKilojoules(109.0), 0.456056, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.456056, Calories.ToKilojoules(109.0));
     }
@@ -139,7 +139,7 @@ func TestConvertKnownCaloriesToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToKilocalories(t * testing.T) {
+func TestConvertKnownCaloriesToKilocalories(t *testing.T) {
     if !cmp.Equal(Calories.ToKilocalories(900.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, Calories.ToKilocalories(900.0));
     }
@@ -151,7 +151,7 @@ func TestConvertKnownCaloriesToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToJoules(t * testing.T) {
+func TestConvertKnownCaloriesToJoules(t *testing.T) {
     if !cmp.Equal(Calories.ToJoules(98.0), 410.032, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 410.032, Calories.ToJoules(98.0));
     }
@@ -163,7 +163,7 @@ func TestConvertKnownCaloriesToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToBtu(t * testing.T) {
+func TestConvertKnownCaloriesToBtu(t *testing.T) {
     if !cmp.Equal(Calories.ToBtu(550.0), 2.18112, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.18112, Calories.ToBtu(550.0));
     }
@@ -175,19 +175,19 @@ func TestConvertKnownCaloriesToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToUSTherms(t * testing.T) {
+func TestConvertKnownCaloriesToUSTherms(t *testing.T) {
     if !cmp.Equal(Calories.ToUSTherms(9000000.0), 0.356995242, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.356995242, Calories.ToUSTherms(9000000.0));
     }
-    if !cmp.Equal(Calories.ToUSTherms(12e6), 0.475993657, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 0.475993657, Calories.ToUSTherms(12e6));
+    if !cmp.Equal(Calories.ToUSTherms(12.0e6), 0.475993657, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 0.475993657, Calories.ToUSTherms(12.0e6));
     }
     if !cmp.Equal(Calories.ToUSTherms(100200300.0), 3.974558932, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.974558932, Calories.ToUSTherms(100200300.0));
     }
 }
 
-func TestConvertKnownCaloriesToWattHours(t * testing.T) {
+func TestConvertKnownCaloriesToWattHours(t *testing.T) {
     if !cmp.Equal(Calories.ToWattHours(600.0), 0.697333, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.697333, Calories.ToWattHours(600.0));
     }
@@ -199,7 +199,7 @@ func TestConvertKnownCaloriesToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToKilowattHours(t * testing.T) {
+func TestConvertKnownCaloriesToKilowattHours(t *testing.T) {
     if !cmp.Equal(Calories.ToKilowattHours(100900.0), 0.117268222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.117268222, Calories.ToKilowattHours(100900.0));
     }
@@ -211,7 +211,7 @@ func TestConvertKnownCaloriesToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToFootPounds(t * testing.T) {
+func TestConvertKnownCaloriesToFootPounds(t *testing.T) {
     if !cmp.Equal(Calories.ToFootPounds(123.0), 379.573, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 379.573, Calories.ToFootPounds(123.0));
     }
@@ -223,19 +223,19 @@ func TestConvertKnownCaloriesToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaloriesToElectronvolts(t * testing.T) {
-    if !cmp.Equal(Calories.ToElectronvolts(0.0000091), 237800626261534.66, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 237800626261534.66, Calories.ToElectronvolts(0.0000091));
+func TestConvertKnownCaloriesToElectronvolts(t *testing.T) {
+    if !cmp.Equal(Calories.ToElectronvolts(7.89e-15), 206043.1996039, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 206043.1996039, Calories.ToElectronvolts(7.89e-15));
     }
-    if !cmp.Equal(Calories.ToElectronvolts(0.0008), 20905549561453600.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 20905549561453600.0, Calories.ToElectronvolts(0.0008));
+    if !cmp.Equal(Calories.ToElectronvolts(4.5e-15), 117515.1328539, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 117515.1328539, Calories.ToElectronvolts(4.5e-15));
     }
-    if !cmp.Equal(Calories.ToElectronvolts(0.00123), 32142282450734908.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 32142282450734908.0, Calories.ToElectronvolts(0.00123));
+    if !cmp.Equal(Calories.ToElectronvolts(1.999e-14), 522028.3346112, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 522028.3346112, Calories.ToElectronvolts(1.999e-14));
     }
 }
 
-func TestConvertKnownElectronvoltsToKilojoules(t * testing.T) {
+func TestConvertKnownElectronvoltsToKilojoules(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToKilojoules(123456789.0), 1.9779957413e-14, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.9779957413e-14, Electronvolts.ToKilojoules(123456789.0));
     }
@@ -247,19 +247,19 @@ func TestConvertKnownElectronvoltsToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToKilocalories(t * testing.T) {
-    if !cmp.Equal(Electronvolts.ToKilocalories(100200300400.0), 1.6053857310684e-11, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.6053857310684e-11, Electronvolts.ToKilocalories(100200300400.0));
+func TestConvertKnownElectronvoltsToKilocalories(t *testing.T) {
+    if !cmp.Equal(Electronvolts.ToKilocalories(1.5e+23), 5.743941087476, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.743941087476, Electronvolts.ToKilocalories(1.5e+23));
     }
-    if !cmp.Equal(Electronvolts.ToKilocalories(123456789.0), 1.9779957413e-14, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.9779957413e-14, Electronvolts.ToKilocalories(123456789.0));
+    if !cmp.Equal(Electronvolts.ToKilocalories(1.7e+23), 6.50979989914, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.50979989914, Electronvolts.ToKilocalories(1.7e+23));
     }
-    if !cmp.Equal(Electronvolts.ToKilocalories(900800700600.0), 1.4432417722369e-10, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.4432417722369e-10, Electronvolts.ToKilocalories(900800700600.0));
+    if !cmp.Equal(Electronvolts.ToKilocalories(9.09e+22), 3.480828299011, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.480828299011, Electronvolts.ToKilocalories(9.09e+22));
     }
 }
 
-func TestConvertKnownElectronvoltsToJoules(t * testing.T) {
+func TestConvertKnownElectronvoltsToJoules(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToJoules(123456789123.0), 1.9779957432302e-8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.9779957432302e-8, Electronvolts.ToJoules(123456789123.0));
     }
@@ -271,7 +271,7 @@ func TestConvertKnownElectronvoltsToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToBtu(t * testing.T) {
+func TestConvertKnownElectronvoltsToBtu(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToBtu(100020003000100020003000.0), 15.188741377060267723, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15.188741377060267723, Electronvolts.ToBtu(100020003000100020003000.0));
     }
@@ -283,7 +283,7 @@ func TestConvertKnownElectronvoltsToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToCalories(t * testing.T) {
+func TestConvertKnownElectronvoltsToCalories(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToCalories(666333111999.0), 2.5515853167503e-8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.5515853167503e-8, Electronvolts.ToCalories(666333111999.0));
     }
@@ -295,19 +295,19 @@ func TestConvertKnownElectronvoltsToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToUSTherms(t * testing.T) {
-    if !cmp.Equal(Electronvolts.ToUSTherms(666333111999.0), 1.0118737258101e-10, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.0118737258101e-10, Electronvolts.ToUSTherms(666333111999.0));
+func TestConvertKnownElectronvoltsToUSTherms(t *testing.T) {
+    if !cmp.Equal(Electronvolts.ToUSTherms(2.5e+27), 3.79733257079, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.79733257079, Electronvolts.ToUSTherms(2.5e+27));
     }
-    if !cmp.Equal(Electronvolts.ToUSTherms(999888777666555.0), 1.5184014791308327e-7, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.5184014791308327e-7, Electronvolts.ToUSTherms(999888777666555.0));
+    if !cmp.Equal(Electronvolts.ToUSTherms(1.7e+27), 2.582186148137, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.582186148137, Electronvolts.ToUSTherms(1.7e+27));
     }
-    if !cmp.Equal(Electronvolts.ToUSTherms(12345678901234.0), 1.874778227659974e-9, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1.874778227659974e-9, Electronvolts.ToUSTherms(12345678901234.0));
+    if !cmp.Equal(Electronvolts.ToUSTherms(6.4e+27), 9.721171381223, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.721171381223, Electronvolts.ToUSTherms(6.4e+27));
     }
 }
 
-func TestConvertKnownElectronvoltsToWattHours(t * testing.T) {
+func TestConvertKnownElectronvoltsToWattHours(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToWattHours(100900700100.0), 4.490576030342e-12, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.490576030342e-12, Electronvolts.ToWattHours(100900700100.0));
     }
@@ -319,7 +319,7 @@ func TestConvertKnownElectronvoltsToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToKilowattHours(t * testing.T) {
+func TestConvertKnownElectronvoltsToKilowattHours(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToKilowattHours(100900700100.0), 4.490576030342e-15, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4.490576030342e-15, Electronvolts.ToKilowattHours(100900700100.0));
     }
@@ -331,7 +331,7 @@ func TestConvertKnownElectronvoltsToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownElectronvoltsToFootPounds(t * testing.T) {
+func TestConvertKnownElectronvoltsToFootPounds(t *testing.T) {
     if !cmp.Equal(Electronvolts.ToFootPounds(100900700100.0), 1.1923484070355e-8, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.1923484070355e-8, Electronvolts.ToFootPounds(100900700100.0));
     }
@@ -343,7 +343,7 @@ func TestConvertKnownElectronvoltsToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToKilojoules(t * testing.T) {
+func TestConvertKnownFootPoundsToKilojoules(t *testing.T) {
     if !cmp.Equal(FootPounds.ToKilojoules(190.0), 0.257605, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.257605, FootPounds.ToKilojoules(190.0));
     }
@@ -355,7 +355,7 @@ func TestConvertKnownFootPoundsToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToKilocalories(t * testing.T) {
+func TestConvertKnownFootPoundsToKilocalories(t *testing.T) {
     if !cmp.Equal(FootPounds.ToKilocalories(1999.0), 0.6477725, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.6477725, FootPounds.ToKilocalories(1999.0));
     }
@@ -367,7 +367,7 @@ func TestConvertKnownFootPoundsToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToJoules(t * testing.T) {
+func TestConvertKnownFootPoundsToJoules(t *testing.T) {
     if !cmp.Equal(FootPounds.ToJoules(190.0), 257.605, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 257.605, FootPounds.ToJoules(190.0));
     }
@@ -379,7 +379,7 @@ func TestConvertKnownFootPoundsToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToBtu(t * testing.T) {
+func TestConvertKnownFootPoundsToBtu(t *testing.T) {
     if !cmp.Equal(FootPounds.ToBtu(9000.0), 11.56561, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11.56561, FootPounds.ToBtu(9000.0));
     }
@@ -391,7 +391,7 @@ func TestConvertKnownFootPoundsToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToCalories(t * testing.T) {
+func TestConvertKnownFootPoundsToCalories(t *testing.T) {
     if !cmp.Equal(FootPounds.ToCalories(123.0), 39.8579, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 39.8579, FootPounds.ToCalories(123.0));
     }
@@ -403,7 +403,7 @@ func TestConvertKnownFootPoundsToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToUSTherms(t * testing.T) {
+func TestConvertKnownFootPoundsToUSTherms(t *testing.T) {
     if !cmp.Equal(FootPounds.ToUSTherms(19000000.0), 0.24422111613, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.24422111613, FootPounds.ToUSTherms(19000000.0));
     }
@@ -415,7 +415,7 @@ func TestConvertKnownFootPoundsToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToWattHours(t * testing.T) {
+func TestConvertKnownFootPoundsToWattHours(t *testing.T) {
     if !cmp.Equal(FootPounds.ToWattHours(44.0), 0.0165711, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.0165711, FootPounds.ToWattHours(44.0));
     }
@@ -427,7 +427,7 @@ func TestConvertKnownFootPoundsToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToKilowattHours(t * testing.T) {
+func TestConvertKnownFootPoundsToKilowattHours(t *testing.T) {
     if !cmp.Equal(FootPounds.ToKilowattHours(900000.0), 0.338954487, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.338954487, FootPounds.ToKilowattHours(900000.0));
     }
@@ -439,7 +439,7 @@ func TestConvertKnownFootPoundsToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownFootPoundsToElectronvolts(t * testing.T) {
+func TestConvertKnownFootPoundsToElectronvolts(t *testing.T) {
     if !cmp.Equal(FootPounds.ToElectronvolts(0.00123), 10408691651641586.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 10408691651641586.0, FootPounds.ToElectronvolts(0.00123));
     }
@@ -451,7 +451,7 @@ func TestConvertKnownFootPoundsToElectronvolts(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToKilojoules(t * testing.T) {
+func TestConvertKnownJoulesToKilojoules(t *testing.T) {
     if !cmp.Equal(Joules.ToKilojoules(790.0), 0.79, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.79, Joules.ToKilojoules(790.0));
     }
@@ -463,7 +463,7 @@ func TestConvertKnownJoulesToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToKilocalories(t * testing.T) {
+func TestConvertKnownJoulesToKilocalories(t *testing.T) {
     if !cmp.Equal(Joules.ToKilocalories(790.0), 0.188815, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.188815, Joules.ToKilocalories(790.0));
     }
@@ -475,7 +475,7 @@ func TestConvertKnownJoulesToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToBtu(t * testing.T) {
+func TestConvertKnownJoulesToBtu(t *testing.T) {
     if !cmp.Equal(Joules.ToBtu(500.0), 0.473909, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.473909, Joules.ToBtu(500.0));
     }
@@ -487,7 +487,7 @@ func TestConvertKnownJoulesToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToCalories(t * testing.T) {
+func TestConvertKnownJoulesToCalories(t *testing.T) {
     if !cmp.Equal(Joules.ToCalories(67.0), 16.0134, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16.0134, Joules.ToCalories(67.0));
     }
@@ -499,7 +499,7 @@ func TestConvertKnownJoulesToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToUSTherms(t * testing.T) {
+func TestConvertKnownJoulesToUSTherms(t *testing.T) {
     if !cmp.Equal(Joules.ToUSTherms(100090000.0), 0.948896667059, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.948896667059, Joules.ToUSTherms(100090000.0));
     }
@@ -511,7 +511,7 @@ func TestConvertKnownJoulesToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToWattHours(t * testing.T) {
+func TestConvertKnownJoulesToWattHours(t *testing.T) {
     if !cmp.Equal(Joules.ToWattHours(56000.0), 15.555556, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15.555556, Joules.ToWattHours(56000.0));
     }
@@ -523,7 +523,7 @@ func TestConvertKnownJoulesToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToKilowattHours(t * testing.T) {
+func TestConvertKnownJoulesToKilowattHours(t *testing.T) {
     if !cmp.Equal(Joules.ToKilowattHours(560000.8), 0.1555557, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.1555557, Joules.ToKilowattHours(560000.8));
     }
@@ -535,7 +535,7 @@ func TestConvertKnownJoulesToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToFootPounds(t * testing.T) {
+func TestConvertKnownJoulesToFootPounds(t *testing.T) {
     if !cmp.Equal(Joules.ToFootPounds(900.0), 663.806, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 663.806, Joules.ToFootPounds(900.0));
     }
@@ -547,7 +547,7 @@ func TestConvertKnownJoulesToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownJoulesToElectronvolts(t * testing.T) {
+func TestConvertKnownJoulesToElectronvolts(t *testing.T) {
     if !cmp.Equal(Joules.ToElectronvolts(0.00000888), 55424602968504.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 55424602968504.0, Joules.ToElectronvolts(0.00000888));
     }
@@ -559,7 +559,7 @@ func TestConvertKnownJoulesToElectronvolts(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToKilojoules(t * testing.T) {
+func TestConvertKnownKilocaloriesToKilojoules(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToKilojoules(67.0), 280.328, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 280.328, Kilocalories.ToKilojoules(67.0));
     }
@@ -571,7 +571,7 @@ func TestConvertKnownKilocaloriesToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToJoules(t * testing.T) {
+func TestConvertKnownKilocaloriesToJoules(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToJoules(100.3), 419655.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 419655.2, Kilocalories.ToJoules(100.3));
     }
@@ -583,7 +583,7 @@ func TestConvertKnownKilocaloriesToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToBtu(t * testing.T) {
+func TestConvertKnownKilocaloriesToBtu(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToBtu(3.4), 13.4833, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13.4833, Kilocalories.ToBtu(3.4));
     }
@@ -595,7 +595,7 @@ func TestConvertKnownKilocaloriesToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToCalories(t * testing.T) {
+func TestConvertKnownKilocaloriesToCalories(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToCalories(22.8), 22800.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 22800.0, Kilocalories.ToCalories(22.8));
     }
@@ -607,7 +607,7 @@ func TestConvertKnownKilocaloriesToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToUSTherms(t * testing.T) {
+func TestConvertKnownKilocaloriesToUSTherms(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToUSTherms(12345.0), 0.4896388, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.4896388, Kilocalories.ToUSTherms(12345.0));
     }
@@ -619,7 +619,7 @@ func TestConvertKnownKilocaloriesToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToWattHours(t * testing.T) {
+func TestConvertKnownKilocaloriesToWattHours(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToWattHours(89.0), 103.438, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 103.438, Kilocalories.ToWattHours(89.0));
     }
@@ -631,7 +631,7 @@ func TestConvertKnownKilocaloriesToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToKilowattHours(t * testing.T) {
+func TestConvertKnownKilocaloriesToKilowattHours(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToKilowattHours(456.0), 0.529973, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.529973, Kilocalories.ToKilowattHours(456.0));
     }
@@ -643,7 +643,7 @@ func TestConvertKnownKilocaloriesToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToFootPounds(t * testing.T) {
+func TestConvertKnownKilocaloriesToFootPounds(t *testing.T) {
     if !cmp.Equal(Kilocalories.ToFootPounds(109.0), 336369.64, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 336369.64, Kilocalories.ToFootPounds(109.0));
     }
@@ -655,19 +655,19 @@ func TestConvertKnownKilocaloriesToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilocaloriesToElectronvolts(t * testing.T) {
-    if !cmp.Equal(Kilocalories.ToElectronvolts(0.0000000666), 1740388069688132.2, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1740388069688132.2, Kilocalories.ToElectronvolts(0.0000000666));
+func TestConvertKnownKilocaloriesToElectronvolts(t *testing.T) {
+    if !cmp.Equal(Kilocalories.ToElectronvolts(8.1e-18), 211527.2391371, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 211527.2391371, Kilocalories.ToElectronvolts(8.1e-18));
     }
-    if !cmp.Equal(Kilocalories.ToElectronvolts(0.000002), 52263905996640608.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 52263905996640608.0, Kilocalories.ToElectronvolts(0.000002));
+    if !cmp.Equal(Kilocalories.ToElectronvolts(3.33e-17), 869611.9831192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 869611.9831192, Kilocalories.ToElectronvolts(3.33e-17));
     }
-    if !cmp.Equal(Kilocalories.ToElectronvolts(0.000000999), 26105821045321988.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 26105821045321988.0, Kilocalories.ToElectronvolts(0.000000999));
+    if !cmp.Equal(Kilocalories.ToElectronvolts(6.7e-18), 174966.9755825, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 174966.9755825, Kilocalories.ToElectronvolts(6.7e-18));
     }
 }
 
-func TestConvertKnownKilojoulesToKilocalories(t * testing.T) {
+func TestConvertKnownKilojoulesToKilocalories(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToKilocalories(199.0), 47.5621, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 47.5621, Kilojoules.ToKilocalories(199.0));
     }
@@ -679,7 +679,7 @@ func TestConvertKnownKilojoulesToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToJoules(t * testing.T) {
+func TestConvertKnownKilojoulesToJoules(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToJoules(4.7), 4700.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4700.0, Kilojoules.ToJoules(4.7));
     }
@@ -691,7 +691,7 @@ func TestConvertKnownKilojoulesToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToBtu(t * testing.T) {
+func TestConvertKnownKilojoulesToBtu(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToBtu(1800.0), 1706.070, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1706.070, Kilojoules.ToBtu(1800.0));
     }
@@ -703,7 +703,7 @@ func TestConvertKnownKilojoulesToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToCalories(t * testing.T) {
+func TestConvertKnownKilojoulesToCalories(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToCalories(67.0), 16013.381899, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 16013.381899, Kilojoules.ToCalories(67.0));
     }
@@ -715,7 +715,7 @@ func TestConvertKnownKilojoulesToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToUSTherms(t * testing.T) {
+func TestConvertKnownKilojoulesToUSTherms(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToUSTherms(123456.0), 1.17041649, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.17041649, Kilojoules.ToUSTherms(123456.0));
     }
@@ -727,7 +727,7 @@ func TestConvertKnownKilojoulesToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToWattHours(t * testing.T) {
+func TestConvertKnownKilojoulesToWattHours(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToWattHours(98000.0), 27222.222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 27222.222, Kilojoules.ToWattHours(98000.0));
     }
@@ -739,7 +739,7 @@ func TestConvertKnownKilojoulesToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToKilowattHours(t * testing.T) {
+func TestConvertKnownKilojoulesToKilowattHours(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToKilowattHours(8000.0), 2.222222, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.222222, Kilojoules.ToKilowattHours(8000.0));
     }
@@ -751,7 +751,7 @@ func TestConvertKnownKilojoulesToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToFootPounds(t * testing.T) {
+func TestConvertKnownKilojoulesToFootPounds(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToFootPounds(100.9), 74420.00579, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 74420.00579, Kilojoules.ToFootPounds(100.9));
     }
@@ -763,7 +763,7 @@ func TestConvertKnownKilojoulesToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilojoulesToElectronvolts(t * testing.T) {
+func TestConvertKnownKilojoulesToElectronvolts(t *testing.T) {
     if !cmp.Equal(Kilojoules.ToElectronvolts(0.000000999), 6235268234766989.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6235268234766989.0, Kilojoules.ToElectronvolts(0.000000999));
     }
@@ -775,7 +775,7 @@ func TestConvertKnownKilojoulesToElectronvolts(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToKilojoules(t * testing.T) {
+func TestConvertKnownKilowattHoursToKilojoules(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToKilojoules(0.6), 2160.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2160.0, KilowattHours.ToKilojoules(0.6));
     }
@@ -787,7 +787,7 @@ func TestConvertKnownKilowattHoursToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToKilocalories(t * testing.T) {
+func TestConvertKnownKilowattHoursToKilocalories(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToKilocalories(45.6), 39235.1976, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 39235.1976, KilowattHours.ToKilocalories(45.6));
     }
@@ -799,7 +799,7 @@ func TestConvertKnownKilowattHoursToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToJoules(t * testing.T) {
+func TestConvertKnownKilowattHoursToJoules(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToJoules(0.01), 36000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 36000.0, KilowattHours.ToJoules(0.01));
     }
@@ -811,7 +811,7 @@ func TestConvertKnownKilowattHoursToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToBtu(t * testing.T) {
+func TestConvertKnownKilowattHoursToBtu(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToBtu(2.0), 6824.28, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6824.28, KilowattHours.ToBtu(2.0));
     }
@@ -823,7 +823,7 @@ func TestConvertKnownKilowattHoursToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToCalories(t * testing.T) {
+func TestConvertKnownKilowattHoursToCalories(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToCalories(0.1), 86042.1, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 86042.1, KilowattHours.ToCalories(0.1));
     }
@@ -835,7 +835,7 @@ func TestConvertKnownKilowattHoursToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToUSTherms(t * testing.T) {
+func TestConvertKnownKilowattHoursToUSTherms(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToUSTherms(5.0), 0.170648, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.170648, KilowattHours.ToUSTherms(5.0));
     }
@@ -847,7 +847,7 @@ func TestConvertKnownKilowattHoursToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToWattHours(t * testing.T) {
+func TestConvertKnownKilowattHoursToWattHours(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToWattHours(123.0), 123000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 123000.0, KilowattHours.ToWattHours(123.0));
     }
@@ -859,7 +859,7 @@ func TestConvertKnownKilowattHoursToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToFootPounds(t * testing.T) {
+func TestConvertKnownKilowattHoursToFootPounds(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToFootPounds(0.001), 2655.196219, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2655.196219, KilowattHours.ToFootPounds(0.001));
     }
@@ -871,7 +871,7 @@ func TestConvertKnownKilowattHoursToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilowattHoursToElectronvolts(t * testing.T) {
+func TestConvertKnownKilowattHoursToElectronvolts(t *testing.T) {
     if !cmp.Equal(KilowattHours.ToElectronvolts(0.000008), 179755440000000000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 179755440000000000000.0, KilowattHours.ToElectronvolts(0.000008));
     }
@@ -883,19 +883,19 @@ func TestConvertKnownKilowattHoursToElectronvolts(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToKilojoules(t * testing.T) {
+func TestConvertKnownUSThermsToKilojoules(t *testing.T) {
     if !cmp.Equal(USTherms.ToKilojoules(0.009), 949.3236, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 949.3236, USTherms.ToKilojoules(0.009));
     }
-    if !cmp.Equal(USTherms.ToKilojoules(3.0), 316440.12, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 316440.12, USTherms.ToKilojoules(3.0));
+    if !cmp.Equal(USTherms.ToKilojoules(4.2195), 445074.5478, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 445074.5478, USTherms.ToKilojoules(4.2195));
     }
-    if !cmp.Equal(USTherms.ToKilojoules(1.9), 200412.075, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 200412.075, USTherms.ToKilojoules(1.9));
+    if !cmp.Equal(USTherms.ToKilojoules(1.1), 116028.44, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 116028.44, USTherms.ToKilojoules(1.1));
     }
 }
 
-func TestConvertKnownUSThermsToKilocalories(t * testing.T) {
+func TestConvertKnownUSThermsToKilocalories(t *testing.T) {
     if !cmp.Equal(USTherms.ToKilocalories(1.1), 27731.484079398004, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 27731.484079398004, USTherms.ToKilocalories(1.1));
     }
@@ -907,7 +907,7 @@ func TestConvertKnownUSThermsToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToJoules(t * testing.T) {
+func TestConvertKnownUSThermsToJoules(t *testing.T) {
     if !cmp.Equal(USTherms.ToJoules(0.008), 843843.2, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 843843.2, USTherms.ToJoules(0.008));
     }
@@ -919,7 +919,7 @@ func TestConvertKnownUSThermsToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToBtu(t * testing.T) {
+func TestConvertKnownUSThermsToBtu(t *testing.T) {
     if !cmp.Equal(USTherms.ToBtu(0.00666), 665.8409891, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 665.8409891, USTherms.ToBtu(0.00666));
     }
@@ -931,7 +931,7 @@ func TestConvertKnownUSThermsToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToCalories(t * testing.T) {
+func TestConvertKnownUSThermsToCalories(t *testing.T) {
     if !cmp.Equal(USTherms.ToCalories(0.003), 75631.262, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 75631.262, USTherms.ToCalories(0.003));
     }
@@ -943,7 +943,7 @@ func TestConvertKnownUSThermsToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToWattHours(t * testing.T) {
+func TestConvertKnownUSThermsToWattHours(t *testing.T) {
     if !cmp.Equal(USTherms.ToWattHours(6.0), 175800.59, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 175800.59, USTherms.ToWattHours(6.0));
     }
@@ -955,7 +955,7 @@ func TestConvertKnownUSThermsToWattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToKilowattHours(t * testing.T) {
+func TestConvertKnownUSThermsToKilowattHours(t *testing.T) {
     if !cmp.Equal(USTherms.ToKilowattHours(0.9), 26.3701, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 26.3701, USTherms.ToKilowattHours(0.9));
     }
@@ -967,31 +967,31 @@ func TestConvertKnownUSThermsToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownUSThermsToFootPounds(t * testing.T) {
-    if !cmp.Equal(USTherms.ToFootPounds(0.009), 700352.43389267, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 700352.43389267, USTherms.ToFootPounds(0.009));
+func TestConvertKnownUSThermsToFootPounds(t *testing.T) {
+    if !cmp.Equal(USTherms.ToFootPounds(0.0081), 630166.6392981, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 630166.6392981, USTherms.ToFootPounds(0.0081));
     }
-    if !cmp.Equal(USTherms.ToFootPounds(0.02), 1556338.74198, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 1556338.74198, USTherms.ToFootPounds(0.02));
+    if !cmp.Equal(USTherms.ToFootPounds(0.0025), 194495.8763266, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 194495.8763266, USTherms.ToFootPounds(0.0025));
     }
-    if !cmp.Equal(USTherms.ToFootPounds(0.0003), 23345.081129, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 23345.081129, USTherms.ToFootPounds(0.0003));
-    }
-}
-
-func TestConvertKnownUSThermsToElectronvolts(t * testing.T) {
-    if !cmp.Equal(USTherms.ToElectronvolts(0.0000009), 592520940098199000000.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 592520940098199000000.0, USTherms.ToElectronvolts(0.0000009));
-    }
-    if !cmp.Equal(USTherms.ToElectronvolts(0.000000001339), 8.815394875460983E+17, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 8.815394875460983E+17, USTherms.ToElectronvolts(0.000000001339));
-    }
-    if !cmp.Equal(USTherms.ToElectronvolts(0.0000000000666), 43846549567266728.0, withinTolerance()) {
-        t.Fatalf("Expected %f, was %f", 43846549567266728.0, USTherms.ToElectronvolts(0.0000000000666));
+    if !cmp.Equal(USTherms.ToFootPounds(0.0015), 116697.5257959, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 116697.5257959, USTherms.ToFootPounds(0.0015));
     }
 }
 
-func TestConvertKnownWattHoursToKilojoules(t * testing.T) {
+func TestConvertKnownUSThermsToElectronvolts(t *testing.T) {
+    if !cmp.Equal(USTherms.ToElectronvolts(1.999e-22), 131605.5390682, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 131605.5390682, USTherms.ToElectronvolts(1.999e-22));
+    }
+    if !cmp.Equal(USTherms.ToElectronvolts(9.09e-22), 598446.398264, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 598446.398264, USTherms.ToElectronvolts(9.09e-22));
+    }
+    if !cmp.Equal(USTherms.ToElectronvolts(1.1e-21), 724192.5611555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 724192.5611555, USTherms.ToElectronvolts(1.1e-21));
+    }
+}
+
+func TestConvertKnownWattHoursToKilojoules(t *testing.T) {
     if !cmp.Equal(WattHours.ToKilojoules(1.6), 5.76, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.76, WattHours.ToKilojoules(1.6));
     }
@@ -1003,7 +1003,7 @@ func TestConvertKnownWattHoursToKilojoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToKilocalories(t * testing.T) {
+func TestConvertKnownWattHoursToKilocalories(t *testing.T) {
     if !cmp.Equal(WattHours.ToKilocalories(8.12), 6.986616, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.986616, WattHours.ToKilocalories(8.12));
     }
@@ -1015,7 +1015,7 @@ func TestConvertKnownWattHoursToKilocalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToJoules(t * testing.T) {
+func TestConvertKnownWattHoursToJoules(t *testing.T) {
     if !cmp.Equal(WattHours.ToJoules(6.7), 24120.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 24120.0, WattHours.ToJoules(6.7));
     }
@@ -1027,7 +1027,7 @@ func TestConvertKnownWattHoursToJoules(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToBtu(t * testing.T) {
+func TestConvertKnownWattHoursToBtu(t *testing.T) {
     if !cmp.Equal(WattHours.ToBtu(34.0), 116.013, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 116.013, WattHours.ToBtu(34.0));
     }
@@ -1039,7 +1039,7 @@ func TestConvertKnownWattHoursToBtu(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToCalories(t * testing.T) {
+func TestConvertKnownWattHoursToCalories(t *testing.T) {
     if !cmp.Equal(WattHours.ToCalories(0.2), 172.084, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 172.084, WattHours.ToCalories(0.2));
     }
@@ -1051,7 +1051,7 @@ func TestConvertKnownWattHoursToCalories(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToUSTherms(t * testing.T) {
+func TestConvertKnownWattHoursToUSTherms(t *testing.T) {
     if !cmp.Equal(WattHours.ToUSTherms(1090.0), 0.03720122, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.03720122, WattHours.ToUSTherms(1090.0));
     }
@@ -1063,7 +1063,7 @@ func TestConvertKnownWattHoursToUSTherms(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToKilowattHours(t * testing.T) {
+func TestConvertKnownWattHoursToKilowattHours(t *testing.T) {
     if !cmp.Equal(WattHours.ToKilowattHours(98.0), 0.098, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.098, WattHours.ToKilowattHours(98.0));
     }
@@ -1075,7 +1075,7 @@ func TestConvertKnownWattHoursToKilowattHours(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToFootPounds(t * testing.T) {
+func TestConvertKnownWattHoursToFootPounds(t *testing.T) {
     if !cmp.Equal(WattHours.ToFootPounds(1.5), 3982.829, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3982.829, WattHours.ToFootPounds(1.5));
     }
@@ -1087,7 +1087,7 @@ func TestConvertKnownWattHoursToFootPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownWattHoursToElectronvolts(t * testing.T) {
+func TestConvertKnownWattHoursToElectronvolts(t *testing.T) {
     if !cmp.Equal(WattHours.ToElectronvolts(0.0000000000666), 1496463565615.39, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1496463565615.39, WattHours.ToElectronvolts(0.0000000000666));
     }

@@ -19,7 +19,7 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownDegreesToRadians(t * testing.T) {
+func TestConvertKnownDegreesToRadians(t *testing.T) {
     if !cmp.Equal(Degrees.ToRadians(98.8), 1.724385, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.724385, Degrees.ToRadians(98.8));
     }
@@ -31,7 +31,7 @@ func TestConvertKnownDegreesToRadians(t * testing.T) {
     }
 }
 
-func TestConvertKnownDegreesToGradians(t * testing.T) {
+func TestConvertKnownDegreesToGradians(t *testing.T) {
     if !cmp.Equal(Degrees.ToGradians(123.0), 136.667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 136.667, Degrees.ToGradians(123.0));
     }
@@ -43,7 +43,7 @@ func TestConvertKnownDegreesToGradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownDegreesToMilliradians(t * testing.T) {
+func TestConvertKnownDegreesToMilliradians(t *testing.T) {
     if !cmp.Equal(Degrees.ToMilliradians(900.0), 15707.969, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15707.969, Degrees.ToMilliradians(900.0));
     }
@@ -58,7 +58,7 @@ func TestConvertKnownDegreesToMilliradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownDegreesToMinuteOfArc(t * testing.T) {
+func TestConvertKnownDegreesToMinuteOfArc(t *testing.T) {
     if !cmp.Equal(Degrees.ToMinuteOfArc(97.0), 5820.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5820.0, Degrees.ToMinuteOfArc(97.0));
     }
@@ -70,7 +70,7 @@ func TestConvertKnownDegreesToMinuteOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownDegreesToSecondsOfArc(t * testing.T) {
+func TestConvertKnownDegreesToSecondsOfArc(t *testing.T) {
     if !cmp.Equal(Degrees.ToSecondsOfArc(12.0), 43200.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 43200.0, Degrees.ToSecondsOfArc(12.0));
     }
@@ -82,7 +82,19 @@ func TestConvertKnownDegreesToSecondsOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownGradiansToDegrees(t * testing.T) {
+func TestConvertKnownDegreesToTurns(t *testing.T) {
+    if !cmp.Equal(Degrees.ToTurns(1100.0), 3.055555555556, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.055555555556, Degrees.ToTurns(1100.0));
+    }
+    if !cmp.Equal(Degrees.ToTurns(2500.0), 6.944444444444, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.944444444444, Degrees.ToTurns(2500.0));
+    }
+    if !cmp.Equal(Degrees.ToTurns(987.6), 2.743333333333, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.743333333333, Degrees.ToTurns(987.6));
+    }
+}
+
+func TestConvertKnownGradiansToDegrees(t *testing.T) {
     if !cmp.Equal(Gradians.ToDegrees(5.6), 5.04, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.04, Gradians.ToDegrees(5.6));
     }
@@ -94,7 +106,7 @@ func TestConvertKnownGradiansToDegrees(t * testing.T) {
     }
 }
 
-func TestConvertKnownGradiansToRadians(t * testing.T) {
+func TestConvertKnownGradiansToRadians(t *testing.T) {
     if !cmp.Equal(Gradians.ToRadians(67.9), 1.066571, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.066571, Gradians.ToRadians(67.9));
     }
@@ -106,7 +118,7 @@ func TestConvertKnownGradiansToRadians(t * testing.T) {
     }
 }
 
-func TestConvertKnownGradiansToMilliradians(t * testing.T) {
+func TestConvertKnownGradiansToMilliradians(t *testing.T) {
     if !cmp.Equal(Gradians.ToMilliradians(8.1), 127.2348, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 127.2348, Gradians.ToMilliradians(8.1));
     }
@@ -118,7 +130,7 @@ func TestConvertKnownGradiansToMilliradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownGradiansToMinuteOfArc(t * testing.T) {
+func TestConvertKnownGradiansToMinuteOfArc(t *testing.T) {
     if !cmp.Equal(Gradians.ToMinuteOfArc(80.9), 4368.6, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 4368.6, Gradians.ToMinuteOfArc(80.9));
     }
@@ -130,7 +142,7 @@ func TestConvertKnownGradiansToMinuteOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownGradiansToSecondsOfArc(t * testing.T) {
+func TestConvertKnownGradiansToSecondsOfArc(t *testing.T) {
     if !cmp.Equal(Gradians.ToSecondsOfArc(0.9), 2916.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2916.0, Gradians.ToSecondsOfArc(0.9));
     }
@@ -142,7 +154,19 @@ func TestConvertKnownGradiansToSecondsOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilliradiansToDegrees(t * testing.T) {
+func TestConvertKnownGradiansToTurns(t *testing.T) {
+    if !cmp.Equal(Gradians.ToTurns(2500.0), 6.25, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.25, Gradians.ToTurns(2500.0));
+    }
+    if !cmp.Equal(Gradians.ToTurns(3660.0), 9.15, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.15, Gradians.ToTurns(3660.0));
+    }
+    if !cmp.Equal(Gradians.ToTurns(789.0), 1.9725, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.9725, Gradians.ToTurns(789.0));
+    }
+}
+
+func TestConvertKnownMilliradiansToDegrees(t *testing.T) {
     if !cmp.Equal(Milliradians.ToDegrees(5.9), 0.338045, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.338045, Milliradians.ToDegrees(5.9));
     }
@@ -157,7 +181,7 @@ func TestConvertKnownMilliradiansToDegrees(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilliradiansToRadians(t * testing.T) {
+func TestConvertKnownMilliradiansToRadians(t *testing.T) {
     if !cmp.Equal(Milliradians.ToRadians(8011.0), 8.011, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.011, Milliradians.ToRadians(8011.0));
     }
@@ -169,7 +193,7 @@ func TestConvertKnownMilliradiansToRadians(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilliradiansToGradians(t * testing.T) {
+func TestConvertKnownMilliradiansToGradians(t *testing.T) {
     if !cmp.Equal(Milliradians.ToGradians(129.0), 8.2124, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 8.2124, Milliradians.ToGradians(129.0));
     }
@@ -181,7 +205,7 @@ func TestConvertKnownMilliradiansToGradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilliradiansToMinuteOfArc(t * testing.T) {
+func TestConvertKnownMilliradiansToMinuteOfArc(t *testing.T) {
     if !cmp.Equal(Milliradians.ToMinuteOfArc(12.0), 41.253, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 41.253, Milliradians.ToMinuteOfArc(12.0));
     }
@@ -193,7 +217,7 @@ func TestConvertKnownMilliradiansToMinuteOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilliradiansToSecondsOfArc(t * testing.T) {
+func TestConvertKnownMilliradiansToSecondsOfArc(t *testing.T) {
     if !cmp.Equal(Milliradians.ToSecondsOfArc(67.0), 13819.742, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 13819.742, Milliradians.ToSecondsOfArc(67.0));
     }
@@ -205,7 +229,19 @@ func TestConvertKnownMilliradiansToSecondsOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinuteOfArcToDegrees(t * testing.T) {
+func TestConvertKnownMilliradiansToTurns(t *testing.T) {
+    if !cmp.Equal(Milliradians.ToTurns(17000.0), 2.705634032562, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.705634032562, Milliradians.ToTurns(17000.0));
+    }
+    if !cmp.Equal(Milliradians.ToTurns(7130.0), 1.134774744245, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.134774744245, Milliradians.ToTurns(7130.0));
+    }
+    if !cmp.Equal(Milliradians.ToTurns(8125.0), 1.293133912622, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.293133912622, Milliradians.ToTurns(8125.0));
+    }
+}
+
+func TestConvertKnownMinuteOfArcToDegrees(t *testing.T) {
     if !cmp.Equal(MinuteOfArc.ToDegrees(89.0), 1.48333, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.48333, MinuteOfArc.ToDegrees(89.0));
     }
@@ -217,7 +253,7 @@ func TestConvertKnownMinuteOfArcToDegrees(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinuteOfArcToRadians(t * testing.T) {
+func TestConvertKnownMinuteOfArcToRadians(t *testing.T) {
     if !cmp.Equal(MinuteOfArc.ToRadians(1790.0), 0.5206899, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.5206899, MinuteOfArc.ToRadians(1790.0));
     }
@@ -229,7 +265,7 @@ func TestConvertKnownMinuteOfArcToRadians(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinuteOfArcToGradians(t * testing.T) {
+func TestConvertKnownMinuteOfArcToGradians(t *testing.T) {
     if !cmp.Equal(MinuteOfArc.ToGradians(300.0), 5.55556, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.55556, MinuteOfArc.ToGradians(300.0));
     }
@@ -241,7 +277,7 @@ func TestConvertKnownMinuteOfArcToGradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinuteOfArcToMilliradians(t * testing.T) {
+func TestConvertKnownMinuteOfArcToMilliradians(t *testing.T) {
     if !cmp.Equal(MinuteOfArc.ToMilliradians(600.0), 174.533, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 174.533, MinuteOfArc.ToMilliradians(600.0));
     }
@@ -253,7 +289,7 @@ func TestConvertKnownMinuteOfArcToMilliradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownMinuteOfArcToSecondsOfArc(t * testing.T) {
+func TestConvertKnownMinuteOfArcToSecondsOfArc(t *testing.T) {
     if !cmp.Equal(MinuteOfArc.ToSecondsOfArc(0.9), 54.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 54.0, MinuteOfArc.ToSecondsOfArc(0.9));
     }
@@ -265,7 +301,19 @@ func TestConvertKnownMinuteOfArcToSecondsOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownRadiansToDegrees(t * testing.T) {
+func TestConvertKnownMinuteOfArcToTurns(t *testing.T) {
+    if !cmp.Equal(MinuteOfArc.ToTurns(81250.0), 3.761574074074, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.761574074074, MinuteOfArc.ToTurns(81250.0));
+    }
+    if !cmp.Equal(MinuteOfArc.ToTurns(55550.0), 2.571759259259, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.571759259259, MinuteOfArc.ToTurns(55550.0));
+    }
+    if !cmp.Equal(MinuteOfArc.ToTurns(78900.0), 3.652777777778, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.652777777778, MinuteOfArc.ToTurns(78900.0));
+    }
+}
+
+func TestConvertKnownRadiansToDegrees(t *testing.T) {
     if !cmp.Equal(Radians.ToDegrees(4.5), 257.831, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 257.831, Radians.ToDegrees(4.5));
     }
@@ -277,7 +325,7 @@ func TestConvertKnownRadiansToDegrees(t * testing.T) {
     }
 }
 
-func TestConvertKnownRadiansToGradians(t * testing.T) {
+func TestConvertKnownRadiansToGradians(t *testing.T) {
     if !cmp.Equal(Radians.ToGradians(5.0), 318.31, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 318.31, Radians.ToGradians(5.0));
     }
@@ -289,7 +337,7 @@ func TestConvertKnownRadiansToGradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownRadiansToMilliradians(t * testing.T) {
+func TestConvertKnownRadiansToMilliradians(t *testing.T) {
     if !cmp.Equal(Radians.ToMilliradians(5.0), 5000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5000.0, Radians.ToMilliradians(5.0));
     }
@@ -304,7 +352,7 @@ func TestConvertKnownRadiansToMilliradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownRadiansToMinuteOfArc(t * testing.T) {
+func TestConvertKnownRadiansToMinuteOfArc(t *testing.T) {
     if !cmp.Equal(Radians.ToMinuteOfArc(6.0), 20626.480624709635, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 20626.480624709635, Radians.ToMinuteOfArc(6.0));
     }
@@ -316,7 +364,7 @@ func TestConvertKnownRadiansToMinuteOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownRadiansToSecondsOfArc(t * testing.T) {
+func TestConvertKnownRadiansToSecondsOfArc(t *testing.T) {
     if !cmp.Equal(Radians.ToSecondsOfArc(0.8), 165011.84499767708, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 165011.84499767708, Radians.ToSecondsOfArc(0.8));
     }
@@ -328,7 +376,19 @@ func TestConvertKnownRadiansToSecondsOfArc(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsOfArcToDegrees(t * testing.T) {
+func TestConvertKnownRadiansToTurns(t *testing.T) {
+    if !cmp.Equal(Radians.ToTurns(7.0), 1.114084601643, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.114084601643, Radians.ToTurns(7.0));
+    }
+    if !cmp.Equal(Radians.ToTurns(8.1), 1.289155039044, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.289155039044, Radians.ToTurns(8.1));
+    }
+    if !cmp.Equal(Radians.ToTurns(812.5), 129.3133912622, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 129.3133912622, Radians.ToTurns(812.5));
+    }
+}
+
+func TestConvertKnownSecondsOfArcToDegrees(t *testing.T) {
     if !cmp.Equal(SecondsOfArc.ToDegrees(900.0), 0.25, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.25, SecondsOfArc.ToDegrees(900.0));
     }
@@ -340,7 +400,7 @@ func TestConvertKnownSecondsOfArcToDegrees(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsOfArcToRadians(t * testing.T) {
+func TestConvertKnownSecondsOfArcToRadians(t *testing.T) {
     if !cmp.Equal(SecondsOfArc.ToRadians(190000.0), 0.921145994, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.921145994, SecondsOfArc.ToRadians(190000.0));
     }
@@ -352,7 +412,7 @@ func TestConvertKnownSecondsOfArcToRadians(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsOfArcToGradians(t * testing.T) {
+func TestConvertKnownSecondsOfArcToGradians(t *testing.T) {
     if !cmp.Equal(SecondsOfArc.ToGradians(1000.0), 0.308642, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.308642, SecondsOfArc.ToGradians(1000.0));
     }
@@ -364,7 +424,7 @@ func TestConvertKnownSecondsOfArcToGradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsOfArcToMilliradians(t * testing.T) {
+func TestConvertKnownSecondsOfArcToMilliradians(t *testing.T) {
     if !cmp.Equal(SecondsOfArc.ToMilliradians(1234.0), 5.982601, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.982601, SecondsOfArc.ToMilliradians(1234.0));
     }
@@ -376,7 +436,7 @@ func TestConvertKnownSecondsOfArcToMilliradians(t * testing.T) {
     }
 }
 
-func TestConvertKnownSecondsOfArcToMinuteOfArc(t * testing.T) {
+func TestConvertKnownSecondsOfArcToMinuteOfArc(t *testing.T) {
     if !cmp.Equal(SecondsOfArc.ToMinuteOfArc(100.0), 1.66667, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.66667, SecondsOfArc.ToMinuteOfArc(100.0));
     }
@@ -385,6 +445,90 @@ func TestConvertKnownSecondsOfArcToMinuteOfArc(t * testing.T) {
     }
     if !cmp.Equal(SecondsOfArc.ToMinuteOfArc(8091.0), 134.85, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 134.85, SecondsOfArc.ToMinuteOfArc(8091.0));
+    }
+}
+
+func TestConvertKnownSecondsOfArcToTurns(t *testing.T) {
+    if !cmp.Equal(SecondsOfArc.ToTurns(1.2e+7), 9.259259259259, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.259259259259, SecondsOfArc.ToTurns(1.2e+7));
+    }
+    if !cmp.Equal(SecondsOfArc.ToTurns(5.555e+6), 4.286265432099, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.286265432099, SecondsOfArc.ToTurns(5.555e+6));
+    }
+    if !cmp.Equal(SecondsOfArc.ToTurns(1.1e+7), 8.487654320988, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.487654320988, SecondsOfArc.ToTurns(1.1e+7));
+    }
+}
+
+func TestConvertKnownTurnsToDegrees(t *testing.T) {
+    if !cmp.Equal(Turns.ToDegrees(19.99), 7196.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7196.4, Turns.ToDegrees(19.99));
+    }
+    if !cmp.Equal(Turns.ToDegrees(5.08), 1828.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1828.8, Turns.ToDegrees(5.08));
+    }
+    if !cmp.Equal(Turns.ToDegrees(98.76), 35553.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 35553.6, Turns.ToDegrees(98.76));
+    }
+}
+
+func TestConvertKnownTurnsToRadians(t *testing.T) {
+    if !cmp.Equal(Turns.ToRadians(90.9), 571.1415444226, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 571.1415444226, Turns.ToRadians(90.9));
+    }
+    if !cmp.Equal(Turns.ToRadians(12.0), 75.39822368616, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 75.39822368616, Turns.ToRadians(12.0));
+    }
+    if !cmp.Equal(Turns.ToRadians(3.3), 20.73451151369, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 20.73451151369, Turns.ToRadians(3.3));
+    }
+}
+
+func TestConvertKnownTurnsToGradians(t *testing.T) {
+    if !cmp.Equal(Turns.ToGradians(55.55), 22220.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22220.0, Turns.ToGradians(55.55));
+    }
+    if !cmp.Equal(Turns.ToGradians(8.1), 3240.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3240.0, Turns.ToGradians(8.1));
+    }
+    if !cmp.Equal(Turns.ToGradians(1.1), 440.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 440.0, Turns.ToGradians(1.1));
+    }
+}
+
+func TestConvertKnownTurnsToMilliradians(t *testing.T) {
+    if !cmp.Equal(Turns.ToMilliradians(12.0), 75398.22368616, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 75398.22368616, Turns.ToMilliradians(12.0));
+    }
+    if !cmp.Equal(Turns.ToMilliradians(81.25), 510508.8062083, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 510508.8062083, Turns.ToMilliradians(81.25));
+    }
+    if !cmp.Equal(Turns.ToMilliradians(36.6), 229964.5822428, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 229964.5822428, Turns.ToMilliradians(36.6));
+    }
+}
+
+func TestConvertKnownTurnsToMinuteOfArc(t *testing.T) {
+    if !cmp.Equal(Turns.ToMinuteOfArc(7.13), 154008.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 154008.0, Turns.ToMinuteOfArc(7.13));
+    }
+    if !cmp.Equal(Turns.ToMinuteOfArc(8.125), 175500.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 175500.0, Turns.ToMinuteOfArc(8.125));
+    }
+    if !cmp.Equal(Turns.ToMinuteOfArc(12.0), 259200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 259200.0, Turns.ToMinuteOfArc(12.0));
+    }
+}
+
+func TestConvertKnownTurnsToSecondsOfArc(t *testing.T) {
+    if !cmp.Equal(Turns.ToSecondsOfArc(0.1999), 259070.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 259070.4, Turns.ToSecondsOfArc(0.1999));
+    }
+    if !cmp.Equal(Turns.ToSecondsOfArc(0.08125), 105300.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 105300.0, Turns.ToSecondsOfArc(0.08125));
+    }
+    if !cmp.Equal(Turns.ToSecondsOfArc(0.333), 431568.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 431568.0, Turns.ToSecondsOfArc(0.333));
     }
 }
 

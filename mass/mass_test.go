@@ -19,7 +19,127 @@ func withinTolerance() cmp.Option {
 		return delta / mean < 0.01
 	})
 }
-func TestConvertKnownCaratsToMilligrams(t * testing.T) {
+func TestConvertKnownAtomicMassUnitsToMilligrams(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToMilligrams(8.125e+20), 1.349187993498, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.349187993498, AtomicMassUnits.ToMilligrams(8.125e+20));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToMilligrams(7.13e+20), 1.18396435614, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.18396435614, AtomicMassUnits.ToMilligrams(7.13e+20));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToMilligrams(2.5e+21), 4.1513476723, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.1513476723, AtomicMassUnits.ToMilligrams(2.5e+21));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToGrams(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToGrams(9.09e+23), 1.509430013648, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.509430013648, AtomicMassUnits.ToGrams(9.09e+23));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToGrams(2.5e+24), 4.1513476723, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.1513476723, AtomicMassUnits.ToGrams(2.5e+24));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToGrams(4.5e+24), 7.47242581014, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.47242581014, AtomicMassUnits.ToGrams(4.5e+24));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToKilograms(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToKilograms(7.0e+26), 1.162377348244, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.162377348244, AtomicMassUnits.ToKilograms(7.0e+26));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToKilograms(5.08e+27), 8.435538470114, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.435538470114, AtomicMassUnits.ToKilograms(5.08e+27));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToKilograms(1.1e+27), 1.826592975812, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.826592975812, AtomicMassUnits.ToKilograms(1.1e+27));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToTonnes(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToTonnes(3.3e+30), 5.479778927436, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.479778927436, AtomicMassUnits.ToTonnes(3.3e+30));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToTonnes(7.0e+29), 1.162377348244, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.162377348244, AtomicMassUnits.ToTonnes(7.0e+29));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToTonnes(3.66e+30), 6.077572992247, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.077572992247, AtomicMassUnits.ToTonnes(3.66e+30));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToOunces(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToOunces(4.2195e+25), 2.471521150608, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.471521150608, AtomicMassUnits.ToOunces(4.2195e+25));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToOunces(5.555e+25), 3.253774141871, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.253774141871, AtomicMassUnits.ToOunces(5.555e+25));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToOunces(5.08e+25), 2.97554863019, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.97554863019, AtomicMassUnits.ToOunces(5.08e+25));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToPounds(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToPounds(8.1e+26), 2.965298216602, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.965298216602, AtomicMassUnits.ToPounds(8.1e+26));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToPounds(3.66e+26), 1.339875490465, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.339875490465, AtomicMassUnits.ToPounds(3.66e+26));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToPounds(4.5e+26), 1.647387898112, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.647387898112, AtomicMassUnits.ToPounds(4.5e+26));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToStones(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToStones(1.999e+28), 5.227187949724, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.227187949724, AtomicMassUnits.ToStones(1.999e+28));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToStones(5.08e+27), 1.328369924192, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.328369924192, AtomicMassUnits.ToStones(5.08e+27));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToStones(2.5e+28), 6.537253563937, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.537253563937, AtomicMassUnits.ToStones(2.5e+28));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToCarats(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToCarats(2.5e+23), 2.07567383615, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.07567383615, AtomicMassUnits.ToCarats(2.5e+23));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToCarats(9.876e+23), 8.199741922327, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.199741922327, AtomicMassUnits.ToCarats(9.876e+23));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToCarats(1.2e+24), 9.96323441352, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.96323441352, AtomicMassUnits.ToCarats(1.2e+24));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToUSTons(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToUSTons(7.13e+29), 1.305097301504, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.305097301504, AtomicMassUnits.ToUSTons(7.13e+29));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToUSTons(2.5e+30), 4.576077494756, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.576077494756, AtomicMassUnits.ToUSTons(2.5e+30));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToUSTons(3.33e+30), 6.095335223015, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.095335223015, AtomicMassUnits.ToUSTons(3.33e+30));
+    }
+}
+
+func TestConvertKnownAtomicMassUnitsToImperialTons(t *testing.T) {
+    if !cmp.Equal(AtomicMassUnits.ToImperialTons(9.876e+29), 1.614047904936, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.614047904936, AtomicMassUnits.ToImperialTons(9.876e+29));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToImperialTons(9.09e+29), 1.485590872405, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.485590872405, AtomicMassUnits.ToImperialTons(9.09e+29));
+    }
+    if !cmp.Equal(AtomicMassUnits.ToImperialTons(5.555e+30), 9.078610886918, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.078610886918, AtomicMassUnits.ToImperialTons(5.555e+30));
+    }
+}
+
+func TestConvertKnownCaratsToMilligrams(t *testing.T) {
     if !cmp.Equal(Carats.ToMilligrams(2.1), 420.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 420.0, Carats.ToMilligrams(2.1));
     }
@@ -31,7 +151,7 @@ func TestConvertKnownCaratsToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToGrams(t * testing.T) {
+func TestConvertKnownCaratsToGrams(t *testing.T) {
     if !cmp.Equal(Carats.ToGrams(0.8), 0.16, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.16, Carats.ToGrams(0.8));
     }
@@ -43,7 +163,7 @@ func TestConvertKnownCaratsToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToKilograms(t * testing.T) {
+func TestConvertKnownCaratsToKilograms(t *testing.T) {
     if !cmp.Equal(Carats.ToKilograms(1009.0), 0.2018, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2018, Carats.ToKilograms(1009.0));
     }
@@ -55,7 +175,7 @@ func TestConvertKnownCaratsToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToTonnes(t * testing.T) {
+func TestConvertKnownCaratsToTonnes(t *testing.T) {
     if !cmp.Equal(Carats.ToTonnes(1234567.0), 0.2469134, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2469134, Carats.ToTonnes(1234567.0));
     }
@@ -67,7 +187,7 @@ func TestConvertKnownCaratsToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToOunces(t * testing.T) {
+func TestConvertKnownCaratsToOunces(t *testing.T) {
     if !cmp.Equal(Carats.ToOunces(900.0), 6.34931, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.34931, Carats.ToOunces(900.0));
     }
@@ -79,7 +199,7 @@ func TestConvertKnownCaratsToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToPounds(t * testing.T) {
+func TestConvertKnownCaratsToPounds(t *testing.T) {
     if !cmp.Equal(Carats.ToPounds(1000.0), 0.440925, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.440925, Carats.ToPounds(1000.0));
     }
@@ -91,7 +211,7 @@ func TestConvertKnownCaratsToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownCaratsToStones(t * testing.T) {
+func TestConvertKnownCaratsToStones(t *testing.T) {
     if !cmp.Equal(Carats.ToStones(9000.0), 0.2834515, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2834515, Carats.ToStones(9000.0));
     }
@@ -103,7 +223,43 @@ func TestConvertKnownCaratsToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToMilligrams(t * testing.T) {
+func TestConvertKnownCaratsToUSTons(t *testing.T) {
+    if !cmp.Equal(Carats.ToUSTons(9.876e+6), 2.177285301338, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.177285301338, Carats.ToUSTons(9.876e+6));
+    }
+    if !cmp.Equal(Carats.ToUSTons(3.3e+7), 7.275254652101, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.275254652101, Carats.ToUSTons(3.3e+7));
+    }
+    if !cmp.Equal(Carats.ToUSTons(5.08e+6), 1.119948291899, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.119948291899, Carats.ToUSTons(5.08e+6));
+    }
+}
+
+func TestConvertKnownCaratsToImperialTons(t *testing.T) {
+    if !cmp.Equal(Carats.ToImperialTons(1.2e+7), 2.362095666267, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.362095666267, Carats.ToImperialTons(1.2e+7));
+    }
+    if !cmp.Equal(Carats.ToImperialTons(5.08e+7), 9.999538320528, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.999538320528, Carats.ToImperialTons(5.08e+7));
+    }
+    if !cmp.Equal(Carats.ToImperialTons(8.1e+6), 1.59441457473, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.59441457473, Carats.ToImperialTons(8.1e+6));
+    }
+}
+
+func TestConvertKnownCaratsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Carats.ToAtomicMassUnits(4.2195e-18), 508208.458202, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 508208.458202, Carats.ToAtomicMassUnits(4.2195e-18));
+    }
+    if !cmp.Equal(Carats.ToAtomicMassUnits(1.5e-18), 180664.22261, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 180664.22261, Carats.ToAtomicMassUnits(1.5e-18));
+    }
+    if !cmp.Equal(Carats.ToAtomicMassUnits(8.1e-18), 975586.8020941, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 975586.8020941, Carats.ToAtomicMassUnits(8.1e-18));
+    }
+}
+
+func TestConvertKnownGramsToMilligrams(t *testing.T) {
     if !cmp.Equal(Grams.ToMilligrams(1.2), 1200.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1200.0, Grams.ToMilligrams(1.2));
     }
@@ -115,7 +271,7 @@ func TestConvertKnownGramsToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToKilograms(t * testing.T) {
+func TestConvertKnownGramsToKilograms(t *testing.T) {
     if !cmp.Equal(Grams.ToKilograms(900.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, Grams.ToKilograms(900.0));
     }
@@ -127,7 +283,7 @@ func TestConvertKnownGramsToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToTonnes(t * testing.T) {
+func TestConvertKnownGramsToTonnes(t *testing.T) {
     if !cmp.Equal(Grams.ToTonnes(6700000.0), 6.7, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.7, Grams.ToTonnes(6700000.0));
     }
@@ -139,7 +295,7 @@ func TestConvertKnownGramsToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToOunces(t * testing.T) {
+func TestConvertKnownGramsToOunces(t *testing.T) {
     if !cmp.Equal(Grams.ToOunces(4.3), 0.151678, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.151678, Grams.ToOunces(4.3));
     }
@@ -151,7 +307,7 @@ func TestConvertKnownGramsToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToPounds(t * testing.T) {
+func TestConvertKnownGramsToPounds(t *testing.T) {
     if !cmp.Equal(Grams.ToPounds(80.0), 0.17637, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.17637, Grams.ToPounds(80.0));
     }
@@ -163,7 +319,7 @@ func TestConvertKnownGramsToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToStones(t * testing.T) {
+func TestConvertKnownGramsToStones(t *testing.T) {
     if !cmp.Equal(Grams.ToStones(8000.0), 1.259784, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.259784, Grams.ToStones(8000.0));
     }
@@ -175,7 +331,7 @@ func TestConvertKnownGramsToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownGramsToCarats(t * testing.T) {
+func TestConvertKnownGramsToCarats(t *testing.T) {
     if !cmp.Equal(Grams.ToCarats(123.0), 615.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 615.0, Grams.ToCarats(123.0));
     }
@@ -187,7 +343,163 @@ func TestConvertKnownGramsToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToMilligrams(t * testing.T) {
+func TestConvertKnownGramsToUSTons(t *testing.T) {
+    if !cmp.Equal(Grams.ToUSTons(7.89e+6), 8.697236243193, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.697236243193, Grams.ToUSTons(7.89e+6));
+    }
+    if !cmp.Equal(Grams.ToUSTons(1.5e+6), 1.653466966387, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.653466966387, Grams.ToUSTons(1.5e+6));
+    }
+    if !cmp.Equal(Grams.ToUSTons(4219500.0), 4.651202576445, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.651202576445, Grams.ToUSTons(4219500.0));
+    }
+}
+
+func TestConvertKnownGramsToImperialTons(t *testing.T) {
+    if !cmp.Equal(Grams.ToImperialTons(7.13e+6), 7.017392541867, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.017392541867, Grams.ToImperialTons(7.13e+6));
+    }
+    if !cmp.Equal(Grams.ToImperialTons(1.234e+6), 1.214510855072, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.214510855072, Grams.ToImperialTons(1.234e+6));
+    }
+    if !cmp.Equal(Grams.ToImperialTons(1.999e+6), 1.967428848695, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.967428848695, Grams.ToImperialTons(1.999e+6));
+    }
+}
+
+func TestConvertKnownGramsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Grams.ToAtomicMassUnits(6.4e-19), 385417.0082347, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 385417.0082347, Grams.ToAtomicMassUnits(6.4e-19));
+    }
+    if !cmp.Equal(Grams.ToAtomicMassUnits(3.33e-19), 200537.2870971, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200537.2870971, Grams.ToAtomicMassUnits(3.33e-19));
+    }
+    if !cmp.Equal(Grams.ToAtomicMassUnits(5.555e-19), 334529.9188662, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 334529.9188662, Grams.ToAtomicMassUnits(5.555e-19));
+    }
+}
+
+func TestConvertKnownImperialTonsToMilligrams(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToMilligrams(0.00017), 172727.974496, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 172727.974496, ImperialTons.ToMilligrams(0.00017));
+    }
+    if !cmp.Equal(ImperialTons.ToMilligrams(0.00025), 254011.7272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 254011.7272, ImperialTons.ToMilligrams(0.00025));
+    }
+    if !cmp.Equal(ImperialTons.ToMilligrams(0.000333), 338343.6206304, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 338343.6206304, ImperialTons.ToMilligrams(0.000333));
+    }
+}
+
+func TestConvertKnownImperialTonsToGrams(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToGrams(0.64), 650270.021632, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 650270.021632, ImperialTons.ToGrams(0.64));
+    }
+    if !cmp.Equal(ImperialTons.ToGrams(0.713), 724441.4459744, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 724441.4459744, ImperialTons.ToGrams(0.713));
+    }
+    if !cmp.Equal(ImperialTons.ToGrams(0.333), 338343.6206304, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 338343.6206304, ImperialTons.ToGrams(0.333));
+    }
+}
+
+func TestConvertKnownImperialTonsToKilograms(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToKilograms(42.195), 42872.09931682, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 42872.09931682, ImperialTons.ToKilograms(42.195));
+    }
+    if !cmp.Equal(ImperialTons.ToKilograms(12.0), 12192.5629056, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 12192.5629056, ImperialTons.ToKilograms(12.0));
+    }
+    if !cmp.Equal(ImperialTons.ToKilograms(25.0), 25401.17272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 25401.17272, ImperialTons.ToKilograms(25.0));
+    }
+}
+
+func TestConvertKnownImperialTonsToTonnes(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToTonnes(90.9), 92.35866400992, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 92.35866400992, ImperialTons.ToTonnes(90.9));
+    }
+    if !cmp.Equal(ImperialTons.ToTonnes(36.6), 37.18731686208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 37.18731686208, ImperialTons.ToTonnes(36.6));
+    }
+    if !cmp.Equal(ImperialTons.ToTonnes(2.5), 2.540117272, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.540117272, ImperialTons.ToTonnes(2.5));
+    }
+}
+
+func TestConvertKnownImperialTonsToOunces(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToOunces(5.555), 199091.2, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 199091.2, ImperialTons.ToOunces(5.555));
+    }
+    if !cmp.Equal(ImperialTons.ToOunces(9.09), 325785.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 325785.6, ImperialTons.ToOunces(9.09));
+    }
+    if !cmp.Equal(ImperialTons.ToOunces(2.5), 89600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 89600.0, ImperialTons.ToOunces(2.5));
+    }
+}
+
+func TestConvertKnownImperialTonsToPounds(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToPounds(6.7), 15008.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 15008.0, ImperialTons.ToPounds(6.7));
+    }
+    if !cmp.Equal(ImperialTons.ToPounds(36.6), 81984.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 81984.0, ImperialTons.ToPounds(36.6));
+    }
+    if !cmp.Equal(ImperialTons.ToPounds(123.4), 276416.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 276416.0, ImperialTons.ToPounds(123.4));
+    }
+}
+
+func TestConvertKnownImperialTonsToStones(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToStones(333.0), 53280.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 53280.0, ImperialTons.ToStones(333.0));
+    }
+    if !cmp.Equal(ImperialTons.ToStones(98.76), 15801.6, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 15801.6, ImperialTons.ToStones(98.76));
+    }
+    if !cmp.Equal(ImperialTons.ToStones(2.5), 400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 400.0, ImperialTons.ToStones(2.5));
+    }
+}
+
+func TestConvertKnownImperialTonsToCarats(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToCarats(0.045), 228610.55448, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 228610.55448, ImperialTons.ToCarats(0.045));
+    }
+    if !cmp.Equal(ImperialTons.ToCarats(0.033), 167647.739952, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 167647.739952, ImperialTons.ToCarats(0.033));
+    }
+    if !cmp.Equal(ImperialTons.ToCarats(0.0713), 362220.7229872, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 362220.7229872, ImperialTons.ToCarats(0.0713));
+    }
+}
+
+func TestConvertKnownImperialTonsToUSTons(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToUSTons(123.4), 138.208, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 138.208, ImperialTons.ToUSTons(123.4));
+    }
+    if !cmp.Equal(ImperialTons.ToUSTons(2.5), 2.8, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.8, ImperialTons.ToUSTons(2.5));
+    }
+    if !cmp.Equal(ImperialTons.ToUSTons(1.1), 1.232, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.232, ImperialTons.ToUSTons(1.1));
+    }
+}
+
+func TestConvertKnownImperialTonsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(ImperialTons.ToAtomicMassUnits(8.1e-25), 495620.9772669, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 495620.9772669, ImperialTons.ToAtomicMassUnits(8.1e-25));
+    }
+    if !cmp.Equal(ImperialTons.ToAtomicMassUnits(6.7e-25), 409958.0923072, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 409958.0923072, ImperialTons.ToAtomicMassUnits(6.7e-25));
+    }
+    if !cmp.Equal(ImperialTons.ToAtomicMassUnits(3.33e-25), 203755.2906542, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 203755.2906542, ImperialTons.ToAtomicMassUnits(3.33e-25));
+    }
+}
+
+func TestConvertKnownKilogramsToMilligrams(t *testing.T) {
     if !cmp.Equal(Kilograms.ToMilligrams(0.9), 900000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 900000.0, Kilograms.ToMilligrams(0.9));
     }
@@ -199,7 +511,7 @@ func TestConvertKnownKilogramsToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToGrams(t * testing.T) {
+func TestConvertKnownKilogramsToGrams(t *testing.T) {
     if !cmp.Equal(Kilograms.ToGrams(0.8), 800.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 800.0, Kilograms.ToGrams(0.8));
     }
@@ -211,7 +523,7 @@ func TestConvertKnownKilogramsToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToTonnes(t * testing.T) {
+func TestConvertKnownKilogramsToTonnes(t *testing.T) {
     if !cmp.Equal(Kilograms.ToTonnes(123.0), 0.123, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.123, Kilograms.ToTonnes(123.0));
     }
@@ -223,7 +535,7 @@ func TestConvertKnownKilogramsToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToOunces(t * testing.T) {
+func TestConvertKnownKilogramsToOunces(t *testing.T) {
     if !cmp.Equal(Kilograms.ToOunces(2300.0), 81130.19, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 81130.19, Kilograms.ToOunces(2300.0));
     }
@@ -235,7 +547,7 @@ func TestConvertKnownKilogramsToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToPounds(t * testing.T) {
+func TestConvertKnownKilogramsToPounds(t *testing.T) {
     if !cmp.Equal(Kilograms.ToPounds(3.4), 7.49572, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7.49572, Kilograms.ToPounds(3.4));
     }
@@ -247,7 +559,7 @@ func TestConvertKnownKilogramsToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToStones(t * testing.T) {
+func TestConvertKnownKilogramsToStones(t *testing.T) {
     if !cmp.Equal(Kilograms.ToStones(3.0), 0.472419, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.472419, Kilograms.ToStones(3.0));
     }
@@ -259,7 +571,7 @@ func TestConvertKnownKilogramsToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownKilogramsToCarats(t * testing.T) {
+func TestConvertKnownKilogramsToCarats(t *testing.T) {
     if !cmp.Equal(Kilograms.ToCarats(0.1), 500.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 500.0, Kilograms.ToCarats(0.1));
     }
@@ -271,7 +583,43 @@ func TestConvertKnownKilogramsToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToGrams(t * testing.T) {
+func TestConvertKnownKilogramsToUSTons(t *testing.T) {
+    if !cmp.Equal(Kilograms.ToUSTons(1700.0), 1.873929228571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.873929228571, Kilograms.ToUSTons(1700.0));
+    }
+    if !cmp.Equal(Kilograms.ToUSTons(6700.0), 7.385485783193, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.385485783193, Kilograms.ToUSTons(6700.0));
+    }
+    if !cmp.Equal(Kilograms.ToUSTons(8125.0), 8.956279401261, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.956279401261, Kilograms.ToUSTons(8125.0));
+    }
+}
+
+func TestConvertKnownKilogramsToImperialTons(t *testing.T) {
+    if !cmp.Equal(Kilograms.ToImperialTons(4219.5), 4.152859443255, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.152859443255, Kilograms.ToImperialTons(4219.5));
+    }
+    if !cmp.Equal(Kilograms.ToImperialTons(1700.0), 1.673151096939, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.673151096939, Kilograms.ToImperialTons(1700.0));
+    }
+    if !cmp.Equal(Kilograms.ToImperialTons(1999.0), 1.967428848695, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.967428848695, Kilograms.ToImperialTons(1999.0));
+    }
+}
+
+func TestConvertKnownKilogramsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Kilograms.ToAtomicMassUnits(6.7e-22), 403483.4304957, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 403483.4304957, Kilograms.ToAtomicMassUnits(6.7e-22));
+    }
+    if !cmp.Equal(Kilograms.ToAtomicMassUnits(1.5e-21), 903321.1130501, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 903321.1130501, Kilograms.ToAtomicMassUnits(1.5e-21));
+    }
+    if !cmp.Equal(Kilograms.ToAtomicMassUnits(9.876e-22), 594746.6208322, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 594746.6208322, Kilograms.ToAtomicMassUnits(9.876e-22));
+    }
+}
+
+func TestConvertKnownMilligramsToGrams(t *testing.T) {
     if !cmp.Equal(Milligrams.ToGrams(190.0), 0.19, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.19, Milligrams.ToGrams(190.0));
     }
@@ -283,7 +631,7 @@ func TestConvertKnownMilligramsToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToKilograms(t * testing.T) {
+func TestConvertKnownMilligramsToKilograms(t *testing.T) {
     if !cmp.Equal(Milligrams.ToKilograms(1234567.0), 1.234567, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.234567, Milligrams.ToKilograms(1234567.0));
     }
@@ -295,7 +643,7 @@ func TestConvertKnownMilligramsToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToTonnes(t * testing.T) {
+func TestConvertKnownMilligramsToTonnes(t *testing.T) {
     if !cmp.Equal(Milligrams.ToTonnes(900000000.0), 0.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.9, Milligrams.ToTonnes(900000000.0));
     }
@@ -307,7 +655,7 @@ func TestConvertKnownMilligramsToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToOunces(t * testing.T) {
+func TestConvertKnownMilligramsToOunces(t *testing.T) {
     if !cmp.Equal(Milligrams.ToOunces(6000.0), 0.2116438, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2116438, Milligrams.ToOunces(6000.0));
     }
@@ -319,7 +667,7 @@ func TestConvertKnownMilligramsToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToPounds(t * testing.T) {
+func TestConvertKnownMilligramsToPounds(t *testing.T) {
     if !cmp.Equal(Milligrams.ToPounds(123456.0), 0.27217389, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.27217389, Milligrams.ToPounds(123456.0));
     }
@@ -331,7 +679,7 @@ func TestConvertKnownMilligramsToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToStones(t * testing.T) {
+func TestConvertKnownMilligramsToStones(t *testing.T) {
     if !cmp.Equal(Milligrams.ToStones(900000.0), 0.14172574, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.14172574, Milligrams.ToStones(900000.0));
     }
@@ -343,7 +691,7 @@ func TestConvertKnownMilligramsToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownMilligramsToCarats(t * testing.T) {
+func TestConvertKnownMilligramsToCarats(t *testing.T) {
     if !cmp.Equal(Milligrams.ToCarats(600.0), 3.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 3.0, Milligrams.ToCarats(600.0));
     }
@@ -355,7 +703,43 @@ func TestConvertKnownMilligramsToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToMilligrams(t * testing.T) {
+func TestConvertKnownMilligramsToUSTons(t *testing.T) {
+    if !cmp.Equal(Milligrams.ToUSTons(1.2e+9), 1.322773573109, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.322773573109, Milligrams.ToUSTons(1.2e+9));
+    }
+    if !cmp.Equal(Milligrams.ToUSTons(7.0e+9), 7.716179176471, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7.716179176471, Milligrams.ToUSTons(7.0e+9));
+    }
+    if !cmp.Equal(Milligrams.ToUSTons(5.555e+9), 6.123339332185, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.123339332185, Milligrams.ToUSTons(5.555e+9));
+    }
+}
+
+func TestConvertKnownMilligramsToImperialTons(t *testing.T) {
+    if !cmp.Equal(Milligrams.ToImperialTons(6.7e+9), 6.594183734994, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.594183734994, Milligrams.ToImperialTons(6.7e+9));
+    }
+    if !cmp.Equal(Milligrams.ToImperialTons(5.08e+9), 4.999769160264, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.999769160264, Milligrams.ToImperialTons(5.08e+9));
+    }
+    if !cmp.Equal(Milligrams.ToImperialTons(1.5e+9), 1.476309791417, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.476309791417, Milligrams.ToImperialTons(1.5e+9));
+    }
+}
+
+func TestConvertKnownMilligramsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Milligrams.ToAtomicMassUnits(1.999e-16), 120382.5936658, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 120382.5936658, Milligrams.ToAtomicMassUnits(1.999e-16));
+    }
+    if !cmp.Equal(Milligrams.ToAtomicMassUnits(3.33e-16), 200537.2870971, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 200537.2870971, Milligrams.ToAtomicMassUnits(3.33e-16));
+    }
+    if !cmp.Equal(Milligrams.ToAtomicMassUnits(9.09e-16), 547412.5945084, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 547412.5945084, Milligrams.ToAtomicMassUnits(9.09e-16));
+    }
+}
+
+func TestConvertKnownOuncesToMilligrams(t *testing.T) {
     if !cmp.Equal(Ounces.ToMilligrams(0.2), 5669.9, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5669.9, Ounces.ToMilligrams(0.2));
     }
@@ -367,7 +751,7 @@ func TestConvertKnownOuncesToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToGrams(t * testing.T) {
+func TestConvertKnownOuncesToGrams(t *testing.T) {
     if !cmp.Equal(Ounces.ToGrams(2.0), 56.699, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 56.699, Ounces.ToGrams(2.0));
     }
@@ -379,7 +763,7 @@ func TestConvertKnownOuncesToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToKilograms(t * testing.T) {
+func TestConvertKnownOuncesToKilograms(t *testing.T) {
     if !cmp.Equal(Ounces.ToKilograms(56.0), 1.58757, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1.58757, Ounces.ToKilograms(56.0));
     }
@@ -391,7 +775,7 @@ func TestConvertKnownOuncesToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToTonnes(t * testing.T) {
+func TestConvertKnownOuncesToTonnes(t *testing.T) {
     if !cmp.Equal(Ounces.ToTonnes(8000.0), 0.2267962, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.2267962, Ounces.ToTonnes(8000.0));
     }
@@ -403,7 +787,7 @@ func TestConvertKnownOuncesToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToPounds(t * testing.T) {
+func TestConvertKnownOuncesToPounds(t *testing.T) {
     if !cmp.Equal(Ounces.ToPounds(90.0), 5.625, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 5.625, Ounces.ToPounds(90.0));
     }
@@ -415,7 +799,7 @@ func TestConvertKnownOuncesToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToStones(t * testing.T) {
+func TestConvertKnownOuncesToStones(t *testing.T) {
     if !cmp.Equal(Ounces.ToStones(167.0), 0.745536, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.745536, Ounces.ToStones(167.0));
     }
@@ -427,7 +811,7 @@ func TestConvertKnownOuncesToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownOuncesToCarats(t * testing.T) {
+func TestConvertKnownOuncesToCarats(t *testing.T) {
     if !cmp.Equal(Ounces.ToCarats(0.0012), 0.170097139, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.170097139, Ounces.ToCarats(0.0012));
     }
@@ -439,7 +823,43 @@ func TestConvertKnownOuncesToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToMilligrams(t * testing.T) {
+func TestConvertKnownOuncesToUSTons(t *testing.T) {
+    if !cmp.Equal(Ounces.ToUSTons(67000.0), 2.09375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.09375, Ounces.ToUSTons(67000.0));
+    }
+    if !cmp.Equal(Ounces.ToUSTons(78900.0), 2.465625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.465625, Ounces.ToUSTons(78900.0));
+    }
+    if !cmp.Equal(Ounces.ToUSTons(123400.0), 3.85625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.85625, Ounces.ToUSTons(123400.0));
+    }
+}
+
+func TestConvertKnownOuncesToImperialTons(t *testing.T) {
+    if !cmp.Equal(Ounces.ToImperialTons(98760.0), 2.755580357143, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.755580357143, Ounces.ToImperialTons(98760.0));
+    }
+    if !cmp.Equal(Ounces.ToImperialTons(67000.0), 1.869419642857, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.869419642857, Ounces.ToImperialTons(67000.0));
+    }
+    if !cmp.Equal(Ounces.ToImperialTons(81250.0), 2.267020089286, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.267020089286, Ounces.ToImperialTons(81250.0));
+    }
+}
+
+func TestConvertKnownOuncesToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Ounces.ToAtomicMassUnits(8.125e-21), 138713.9150785, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 138713.9150785, Ounces.ToAtomicMassUnits(8.125e-21));
+    }
+    if !cmp.Equal(Ounces.ToAtomicMassUnits(7.89e-21), 134701.8818423, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 134701.8818423, Ounces.ToAtomicMassUnits(7.89e-21));
+    }
+    if !cmp.Equal(Ounces.ToAtomicMassUnits(4.5e-20), 768261.6835114, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 768261.6835114, Ounces.ToAtomicMassUnits(4.5e-20));
+    }
+}
+
+func TestConvertKnownPoundsToMilligrams(t *testing.T) {
     if !cmp.Equal(Pounds.ToMilligrams(2.2), 997903.214, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 997903.214, Pounds.ToMilligrams(2.2));
     }
@@ -451,7 +871,7 @@ func TestConvertKnownPoundsToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToGrams(t * testing.T) {
+func TestConvertKnownPoundsToGrams(t *testing.T) {
     if !cmp.Equal(Pounds.ToGrams(0.3), 136.078, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 136.078, Pounds.ToGrams(0.3));
     }
@@ -463,7 +883,7 @@ func TestConvertKnownPoundsToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToKilograms(t * testing.T) {
+func TestConvertKnownPoundsToKilograms(t *testing.T) {
     if !cmp.Equal(Pounds.ToKilograms(5.0), 2.26796, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2.26796, Pounds.ToKilograms(5.0));
     }
@@ -475,7 +895,7 @@ func TestConvertKnownPoundsToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToTonnes(t * testing.T) {
+func TestConvertKnownPoundsToTonnes(t *testing.T) {
     if !cmp.Equal(Pounds.ToTonnes(1233.0), 0.5592794, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.5592794, Pounds.ToTonnes(1233.0));
     }
@@ -487,7 +907,7 @@ func TestConvertKnownPoundsToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToOunces(t * testing.T) {
+func TestConvertKnownPoundsToOunces(t *testing.T) {
     if !cmp.Equal(Pounds.ToOunces(45.0), 720.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 720.0, Pounds.ToOunces(45.0));
     }
@@ -499,7 +919,7 @@ func TestConvertKnownPoundsToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToStones(t * testing.T) {
+func TestConvertKnownPoundsToStones(t *testing.T) {
     if !cmp.Equal(Pounds.ToStones(89.1), 6.364286, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6.364286, Pounds.ToStones(89.1));
     }
@@ -511,7 +931,7 @@ func TestConvertKnownPoundsToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownPoundsToCarats(t * testing.T) {
+func TestConvertKnownPoundsToCarats(t *testing.T) {
     if !cmp.Equal(Pounds.ToCarats(80.0), 181436.7522, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 181436.7522, Pounds.ToCarats(80.0));
     }
@@ -523,7 +943,43 @@ func TestConvertKnownPoundsToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToMilligrams(t * testing.T) {
+func TestConvertKnownPoundsToUSTons(t *testing.T) {
+    if !cmp.Equal(Pounds.ToUSTons(7130.0), 3.565, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 3.565, Pounds.ToUSTons(7130.0));
+    }
+    if !cmp.Equal(Pounds.ToUSTons(4219.5), 2.10975, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.10975, Pounds.ToUSTons(4219.5));
+    }
+    if !cmp.Equal(Pounds.ToUSTons(3300.0), 1.65, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.65, Pounds.ToUSTons(3300.0));
+    }
+}
+
+func TestConvertKnownPoundsToImperialTons(t *testing.T) {
+    if !cmp.Equal(Pounds.ToImperialTons(2500.0), 1.116071428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.116071428571, Pounds.ToImperialTons(2500.0));
+    }
+    if !cmp.Equal(Pounds.ToImperialTons(19990.0), 8.924107142857, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.924107142857, Pounds.ToImperialTons(19990.0));
+    }
+    if !cmp.Equal(Pounds.ToImperialTons(9876.0), 4.408928571429, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.408928571429, Pounds.ToImperialTons(9876.0));
+    }
+}
+
+func TestConvertKnownPoundsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Pounds.ToAtomicMassUnits(2.5e-21), 682899.2742324, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 682899.2742324, Pounds.ToAtomicMassUnits(2.5e-21));
+    }
+    if !cmp.Equal(Pounds.ToAtomicMassUnits(4.2195e-22), 115259.7395049, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 115259.7395049, Pounds.ToAtomicMassUnits(4.2195e-22));
+    }
+    if !cmp.Equal(Pounds.ToAtomicMassUnits(1.5e-21), 409739.5645394, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 409739.5645394, Pounds.ToAtomicMassUnits(1.5e-21));
+    }
+}
+
+func TestConvertKnownStonesToMilligrams(t *testing.T) {
     if !cmp.Equal(Stones.ToMilligrams(0.009), 57152.63861, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 57152.63861, Stones.ToMilligrams(0.009));
     }
@@ -535,7 +991,7 @@ func TestConvertKnownStonesToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToGrams(t * testing.T) {
+func TestConvertKnownStonesToGrams(t *testing.T) {
     if !cmp.Equal(Stones.ToGrams(1.2), 7620.35, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7620.35, Stones.ToGrams(1.2));
     }
@@ -547,7 +1003,7 @@ func TestConvertKnownStonesToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToKilograms(t * testing.T) {
+func TestConvertKnownStonesToKilograms(t *testing.T) {
     if !cmp.Equal(Stones.ToKilograms(90.0), 571.526, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 571.526, Stones.ToKilograms(90.0));
     }
@@ -559,7 +1015,7 @@ func TestConvertKnownStonesToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToTonnes(t * testing.T) {
+func TestConvertKnownStonesToTonnes(t *testing.T) {
     if !cmp.Equal(Stones.ToTonnes(100.0), 0.635029, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 0.635029, Stones.ToTonnes(100.0));
     }
@@ -571,7 +1027,7 @@ func TestConvertKnownStonesToTonnes(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToOunces(t * testing.T) {
+func TestConvertKnownStonesToOunces(t *testing.T) {
     if !cmp.Equal(Stones.ToOunces(34.0), 7616.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 7616.0, Stones.ToOunces(34.0));
     }
@@ -583,7 +1039,7 @@ func TestConvertKnownStonesToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToPounds(t * testing.T) {
+func TestConvertKnownStonesToPounds(t *testing.T) {
     if !cmp.Equal(Stones.ToPounds(800.0), 11200.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 11200.0, Stones.ToPounds(800.0));
     }
@@ -595,7 +1051,7 @@ func TestConvertKnownStonesToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownStonesToCarats(t * testing.T) {
+func TestConvertKnownStonesToCarats(t *testing.T) {
     if !cmp.Equal(Stones.ToCarats(0.01), 317.5147, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 317.5147, Stones.ToCarats(0.01));
     }
@@ -607,7 +1063,43 @@ func TestConvertKnownStonesToCarats(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToMilligrams(t * testing.T) {
+func TestConvertKnownStonesToUSTons(t *testing.T) {
+    if !cmp.Equal(Stones.ToUSTons(1200.0), 8.4, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 8.4, Stones.ToUSTons(1200.0));
+    }
+    if !cmp.Equal(Stones.ToUSTons(330.0), 2.31, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2.31, Stones.ToUSTons(330.0));
+    }
+    if !cmp.Equal(Stones.ToUSTons(150.0), 1.05, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.05, Stones.ToUSTons(150.0));
+    }
+}
+
+func TestConvertKnownStonesToImperialTons(t *testing.T) {
+    if !cmp.Equal(Stones.ToImperialTons(1500.0), 9.375, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 9.375, Stones.ToImperialTons(1500.0));
+    }
+    if !cmp.Equal(Stones.ToImperialTons(250.0), 1.5625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1.5625, Stones.ToImperialTons(250.0));
+    }
+    if !cmp.Equal(Stones.ToImperialTons(713.0), 4.45625, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 4.45625, Stones.ToImperialTons(713.0));
+    }
+}
+
+func TestConvertKnownStonesToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Stones.ToAtomicMassUnits(1.7e-22), 650120.1090692, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 650120.1090692, Stones.ToAtomicMassUnits(1.7e-22));
+    }
+    if !cmp.Equal(Stones.ToAtomicMassUnits(6.7e-23), 256223.807692, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 256223.807692, Stones.ToAtomicMassUnits(6.7e-23));
+    }
+    if !cmp.Equal(Stones.ToAtomicMassUnits(5.555e-23), 212436.3062282, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 212436.3062282, Stones.ToAtomicMassUnits(5.555e-23));
+    }
+}
+
+func TestConvertKnownTonnesToMilligrams(t *testing.T) {
     if !cmp.Equal(Tonnes.ToMilligrams(0.009), 9000000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 9000000.0, Tonnes.ToMilligrams(0.009));
     }
@@ -619,7 +1111,7 @@ func TestConvertKnownTonnesToMilligrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToGrams(t * testing.T) {
+func TestConvertKnownTonnesToGrams(t *testing.T) {
     if !cmp.Equal(Tonnes.ToGrams(0.00123), 1230.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1230.0, Tonnes.ToGrams(0.00123));
     }
@@ -631,7 +1123,7 @@ func TestConvertKnownTonnesToGrams(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToKilograms(t * testing.T) {
+func TestConvertKnownTonnesToKilograms(t *testing.T) {
     if !cmp.Equal(Tonnes.ToKilograms(0.03), 30.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 30.0, Tonnes.ToKilograms(0.03));
     }
@@ -643,7 +1135,7 @@ func TestConvertKnownTonnesToKilograms(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToOunces(t * testing.T) {
+func TestConvertKnownTonnesToOunces(t *testing.T) {
     if !cmp.Equal(Tonnes.ToOunces(1.2), 42328.754376824065, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 42328.754376824065, Tonnes.ToOunces(1.2));
     }
@@ -655,7 +1147,7 @@ func TestConvertKnownTonnesToOunces(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToPounds(t * testing.T) {
+func TestConvertKnownTonnesToPounds(t *testing.T) {
     if !cmp.Equal(Tonnes.ToPounds(1.2), 2645.55, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 2645.55, Tonnes.ToPounds(1.2));
     }
@@ -667,7 +1159,7 @@ func TestConvertKnownTonnesToPounds(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToStones(t * testing.T) {
+func TestConvertKnownTonnesToStones(t *testing.T) {
     if !cmp.Equal(Tonnes.ToStones(12.0), 1889.68, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 1889.68, Tonnes.ToStones(12.0));
     }
@@ -679,7 +1171,7 @@ func TestConvertKnownTonnesToStones(t * testing.T) {
     }
 }
 
-func TestConvertKnownTonnesToCarats(t * testing.T) {
+func TestConvertKnownTonnesToCarats(t *testing.T) {
     if !cmp.Equal(Tonnes.ToCarats(0.003), 15000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 15000.0, Tonnes.ToCarats(0.003));
     }
@@ -688,6 +1180,162 @@ func TestConvertKnownTonnesToCarats(t * testing.T) {
     }
     if !cmp.Equal(Tonnes.ToCarats(0.0012), 6000.0, withinTolerance()) {
         t.Fatalf("Expected %f, was %f", 6000.0, Tonnes.ToCarats(0.0012));
+    }
+}
+
+func TestConvertKnownTonnesToUSTons(t *testing.T) {
+    if !cmp.Equal(Tonnes.ToUSTons(71.3), 78.59479646891, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 78.59479646891, Tonnes.ToUSTons(71.3));
+    }
+    if !cmp.Equal(Tonnes.ToUSTons(19.99), 22.03520310538, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22.03520310538, Tonnes.ToUSTons(19.99));
+    }
+    if !cmp.Equal(Tonnes.ToUSTons(123.4), 136.0252157681, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 136.0252157681, Tonnes.ToUSTons(123.4));
+    }
+}
+
+func TestConvertKnownTonnesToImperialTons(t *testing.T) {
+    if !cmp.Equal(Tonnes.ToImperialTons(42.195), 41.52859443255, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 41.52859443255, Tonnes.ToImperialTons(42.195));
+    }
+    if !cmp.Equal(Tonnes.ToImperialTons(55.55), 54.67267260879, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 54.67267260879, Tonnes.ToImperialTons(55.55));
+    }
+    if !cmp.Equal(Tonnes.ToImperialTons(12.0), 11.81047833133, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 11.81047833133, Tonnes.ToImperialTons(12.0));
+    }
+}
+
+func TestConvertKnownTonnesToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(Tonnes.ToAtomicMassUnits(5.08e-25), 305924.7502863, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 305924.7502863, Tonnes.ToAtomicMassUnits(5.08e-25));
+    }
+    if !cmp.Equal(Tonnes.ToAtomicMassUnits(3.3e-25), 198730.644871, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 198730.644871, Tonnes.ToAtomicMassUnits(3.3e-25));
+    }
+    if !cmp.Equal(Tonnes.ToAtomicMassUnits(7.0e-25), 421549.8527567, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 421549.8527567, Tonnes.ToAtomicMassUnits(7.0e-25));
+    }
+}
+
+func TestConvertKnownUSTonsToMilligrams(t *testing.T) {
+    if !cmp.Equal(USTons.ToMilligrams(0.0008125), 737087.60125, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 737087.60125, USTons.ToMilligrams(0.0008125));
+    }
+    if !cmp.Equal(USTons.ToMilligrams(0.0007), 635029.318, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 635029.318, USTons.ToMilligrams(0.0007));
+    }
+    if !cmp.Equal(USTons.ToMilligrams(0.00012), 108862.1688, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 108862.1688, USTons.ToMilligrams(0.00012));
+    }
+}
+
+func TestConvertKnownUSTonsToGrams(t *testing.T) {
+    if !cmp.Equal(USTons.ToGrams(0.7), 635029.318, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 635029.318, USTons.ToGrams(0.7));
+    }
+    if !cmp.Equal(USTons.ToGrams(0.42195), 382786.601043, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 382786.601043, USTons.ToGrams(0.42195));
+    }
+    if !cmp.Equal(USTons.ToGrams(0.366), 332029.61484, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 332029.61484, USTons.ToGrams(0.366));
+    }
+}
+
+func TestConvertKnownUSTonsToKilograms(t *testing.T) {
+    if !cmp.Equal(USTons.ToKilograms(2.5), 2267.96185, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2267.96185, USTons.ToKilograms(2.5));
+    }
+    if !cmp.Equal(USTons.ToKilograms(25.0), 22679.6185, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 22679.6185, USTons.ToKilograms(25.0));
+    }
+    if !cmp.Equal(USTons.ToKilograms(7.89), 7157.6875986, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 7157.6875986, USTons.ToKilograms(7.89));
+    }
+}
+
+func TestConvertKnownUSTonsToTonnes(t *testing.T) {
+    if !cmp.Equal(USTons.ToTonnes(6.7), 6.078137758, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 6.078137758, USTons.ToTonnes(6.7));
+    }
+    if !cmp.Equal(USTons.ToTonnes(36.6), 33.202961484, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 33.202961484, USTons.ToTonnes(36.6));
+    }
+    if !cmp.Equal(USTons.ToTonnes(19.99), 18.1346229526, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 18.1346229526, USTons.ToTonnes(19.99));
+    }
+}
+
+func TestConvertKnownUSTonsToOunces(t *testing.T) {
+    if !cmp.Equal(USTons.ToOunces(12.0), 384000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 384000.0, USTons.ToOunces(12.0));
+    }
+    if !cmp.Equal(USTons.ToOunces(15.0), 480000.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 480000.0, USTons.ToOunces(15.0));
+    }
+    if !cmp.Equal(USTons.ToOunces(8.1), 259200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 259200.0, USTons.ToOunces(8.1));
+    }
+}
+
+func TestConvertKnownUSTonsToPounds(t *testing.T) {
+    if !cmp.Equal(USTons.ToPounds(6.7), 13400.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 13400.0, USTons.ToPounds(6.7));
+    }
+    if !cmp.Equal(USTons.ToPounds(36.6), 73200.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 73200.0, USTons.ToPounds(36.6));
+    }
+    if !cmp.Equal(USTons.ToPounds(71.3), 142600.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 142600.0, USTons.ToPounds(71.3));
+    }
+}
+
+func TestConvertKnownUSTonsToStones(t *testing.T) {
+    if !cmp.Equal(USTons.ToStones(8.1), 1157.142857143, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 1157.142857143, USTons.ToStones(8.1));
+    }
+    if !cmp.Equal(USTons.ToStones(0.7), 100.0, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 100.0, USTons.ToStones(0.7));
+    }
+    if !cmp.Equal(USTons.ToStones(19.99), 2855.714285714, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 2855.714285714, USTons.ToStones(19.99));
+    }
+}
+
+func TestConvertKnownUSTonsToCarats(t *testing.T) {
+    if !cmp.Equal(USTons.ToCarats(0.15), 680388.555, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 680388.555, USTons.ToCarats(0.15));
+    }
+    if !cmp.Equal(USTons.ToCarats(0.1999), 906731.14763, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 906731.14763, USTons.ToCarats(0.1999));
+    }
+    if !cmp.Equal(USTons.ToCarats(0.0508), 230424.92396, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 230424.92396, USTons.ToCarats(0.0508));
+    }
+}
+
+func TestConvertKnownUSTonsToImperialTons(t *testing.T) {
+    if !cmp.Equal(USTons.ToImperialTons(6.7), 5.982142857143, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 5.982142857143, USTons.ToImperialTons(6.7));
+    }
+    if !cmp.Equal(USTons.ToImperialTons(812.5), 725.4464285714, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 725.4464285714, USTons.ToImperialTons(812.5));
+    }
+    if !cmp.Equal(USTons.ToImperialTons(55.55), 49.59821428571, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 49.59821428571, USTons.ToImperialTons(55.55));
+    }
+}
+
+func TestConvertKnownUSTonsToAtomicMassUnits(t *testing.T) {
+    if !cmp.Equal(USTons.ToAtomicMassUnits(1.1e-24), 600951.3613245, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 600951.3613245, USTons.ToAtomicMassUnits(1.1e-24));
+    }
+    if !cmp.Equal(USTons.ToAtomicMassUnits(4.5e-25), 245843.7387237, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 245843.7387237, USTons.ToAtomicMassUnits(4.5e-25));
+    }
+    if !cmp.Equal(USTons.ToAtomicMassUnits(2.5e-25), 136579.8548465, withinTolerance()) {
+        t.Fatalf("Expected %f, was %f", 136579.8548465, USTons.ToAtomicMassUnits(2.5e-25));
     }
 }
 
